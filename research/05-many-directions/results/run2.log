@@ -1,0 +1,5 @@
+multi_mosaic 1 66120 40.864 0.99862 False [[408, 0, 0, 0]]
+multi_mosaic 2 66033 40.892 0.99863 False [[394, 14, 0, 0]]
+multi_mosaic 3 52543 40.842 0.99862 True [[380, 4, 0, 0]]
+multi_mosaic 4 43708 40.796 0.99861 True [[359, 1, 0, 0]]
+baseline multi_mosaic 63512 40.797 0.9986 best 4

@@ -1,0 +1,726 @@
+{
+  "rows": [
+    {
+      "scene": "pan",
+      "level": 0,
+      "bytes": 9607,
+      "selected": true,
+      "ms": 26.899999998509884,
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912
+    },
+    {
+      "level": 1,
+      "bytes": 34481,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 34419,
+          "legacy": false,
+          "stats": [
+            672,
+            0,
+            0,
+            0
+          ],
+          "map": 1880,
+          "uses": {
+            "0": 27,
+            "1": 28
+          },
+          "anchors": [
+            0,
+            29
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            34419
+          ]
+        }
+      ],
+      "enc": 1217,
+      "ms": 39,
+      "scene": "pan",
+      "psnr": 41.146670901982986,
+      "de": 1.6887864296635005,
+      "temporal": 2.8280795213950918,
+      "ssim": 0.9955739241871127
+    },
+    {
+      "level": 2,
+      "bytes": 29492,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 29430,
+          "legacy": false,
+          "stats": [
+            487,
+            185,
+            0,
+            0
+          ],
+          "map": 2692,
+          "uses": {
+            "0": 28,
+            "1": 28
+          },
+          "anchors": [
+            0,
+            29
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            29430
+          ]
+        }
+      ],
+      "enc": 1513.199999999255,
+      "ms": 39.600000001490116,
+      "scene": "pan",
+      "psnr": 41.557940354063916,
+      "de": 1.6400336398413775,
+      "temporal": 2.6172505371404315,
+      "ssim": 0.9960174188297821
+    },
+    {
+      "level": 3,
+      "bytes": 22598,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 22536,
+          "legacy": false,
+          "stats": [
+            525,
+            123,
+            0,
+            0
+          ],
+          "map": 2080,
+          "uses": {
+            "0": 24,
+            "1": 26,
+            "2": 23
+          },
+          "anchors": [
+            0,
+            15,
+            29
+          ],
+          "dictids": [],
+          "model": 1,
+          "attempts": [
+            22536
+          ]
+        }
+      ],
+      "enc": 2459.400000002235,
+      "ms": 42.400000002235174,
+      "scene": "pan",
+      "psnr": 41.764130749778126,
+      "de": 1.612527829523713,
+      "temporal": 2.5004366087854732,
+      "ssim": 0.9963102139861358
+    },
+    {
+      "level": 4,
+      "bytes": 24113,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 24051,
+          "legacy": false,
+          "stats": [
+            434,
+            128,
+            39,
+            23
+          ],
+          "map": 3044,
+          "uses": {
+            "0": 22,
+            "1": 26,
+            "2": 25,
+            "3": 22,
+            "4": 9
+          },
+          "anchors": [
+            0,
+            10,
+            20,
+            29
+          ],
+          "dictids": [],
+          "model": 1,
+          "attempts": [
+            24051
+          ]
+        }
+      ],
+      "enc": 3077.699999999255,
+      "ms": 43,
+      "scene": "pan",
+      "psnr": 41.87158294756092,
+      "de": 1.6085293414943662,
+      "temporal": 2.4611022207385718,
+      "ssim": 0.9964096332657962
+    },
+    {
+      "scene": "overlay",
+      "level": 0,
+      "bytes": 5969,
+      "selected": true,
+      "ms": 16.899999998509884,
+      "psnr": 42.352875540218015,
+      "de": 1.6617407305557077,
+      "temporal": 1.4748487547465314,
+      "ssim": 0.9937706639420497
+    },
+    {
+      "level": 1,
+      "bytes": 5969,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 5909,
+          "legacy": true,
+          "stats": null,
+          "map": null,
+          "uses": null,
+          "anchors": null,
+          "dictids": null,
+          "model": null,
+          "attempts": [
+            null
+          ]
+        }
+      ],
+      "enc": 277.20000000298023,
+      "ms": 15.100000001490116,
+      "scene": "overlay",
+      "psnr": 42.352875540218015,
+      "de": 1.6617407305557077,
+      "temporal": 1.4748487547465314,
+      "ssim": 0.9937706639420497
+    },
+    {
+      "level": 2,
+      "bytes": 5969,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 5909,
+          "legacy": true,
+          "stats": null,
+          "map": null,
+          "uses": null,
+          "anchors": null,
+          "dictids": null,
+          "model": null,
+          "attempts": [
+            null
+          ]
+        }
+      ],
+      "enc": 334.30000000074506,
+      "ms": 15.899999998509884,
+      "scene": "overlay",
+      "psnr": 42.352875540218015,
+      "de": 1.6617407305557077,
+      "temporal": 1.4748487547465314,
+      "ssim": 0.9937706639420497
+    },
+    {
+      "level": 3,
+      "bytes": 12266,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 12204,
+          "legacy": false,
+          "stats": [
+            644,
+            4,
+            0,
+            0
+          ],
+          "map": 212,
+          "uses": {
+            "0": 1,
+            "1": 9,
+            "2": 3,
+            "3": 27
+          },
+          "anchors": [
+            0,
+            15,
+            29
+          ],
+          "dictids": [],
+          "model": 2,
+          "attempts": [
+            12204
+          ]
+        }
+      ],
+      "enc": 2575.099999997765,
+      "ms": 35.099999997764826,
+      "scene": "overlay",
+      "psnr": 42.68273995777178,
+      "de": 1.5999291935603195,
+      "temporal": 1.4310643252381594,
+      "ssim": 0.9940273775384038
+    },
+    {
+      "level": 4,
+      "bytes": 5969,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 30,
+          "bytes": 5909,
+          "legacy": true,
+          "stats": null,
+          "map": null,
+          "uses": null,
+          "anchors": null,
+          "dictids": null,
+          "model": null,
+          "attempts": [
+            null
+          ]
+        }
+      ],
+      "enc": 1117.5999999977648,
+      "ms": 14.199999999254942,
+      "scene": "overlay",
+      "psnr": 42.352875540218015,
+      "de": 1.6617407305557077,
+      "temporal": 1.4748487547465314,
+      "ssim": 0.9937706639420497
+    },
+    {
+      "scene": "cuts",
+      "level": 0,
+      "bytes": 4960,
+      "selected": true,
+      "ms": 26.099999997764826,
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836
+    },
+    {
+      "level": 1,
+      "bytes": 19268,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 10,
+          "bytes": 5413,
+          "legacy": false,
+          "stats": [
+            192,
+            0,
+            0,
+            0
+          ],
+          "map": 32,
+          "uses": {
+            "0": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            5413
+          ]
+        },
+        {
+          "start": 10,
+          "n": 10,
+          "bytes": 219,
+          "legacy": false,
+          "stats": [
+            192,
+            0,
+            0,
+            0
+          ],
+          "map": 32,
+          "uses": {
+            "0": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            219
+          ]
+        },
+        {
+          "start": 20,
+          "n": 10,
+          "bytes": 11495,
+          "legacy": false,
+          "stats": [
+            192,
+            0,
+            0,
+            0
+          ],
+          "map": 488,
+          "uses": {
+            "0": 8,
+            "1": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            11495
+          ]
+        }
+      ],
+      "enc": 878.1999999992549,
+      "ms": 26.899999998509884,
+      "scene": "cuts",
+      "psnr": 42.44359946218127,
+      "de": 1.3915061509192213,
+      "temporal": 1.6844090865657229,
+      "ssim": 0.9967410143947341
+    },
+    {
+      "level": 2,
+      "bytes": 17977,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 10,
+          "bytes": 5413,
+          "legacy": false,
+          "stats": [
+            192,
+            0,
+            0,
+            0
+          ],
+          "map": 32,
+          "uses": {
+            "0": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            5413
+          ]
+        },
+        {
+          "start": 10,
+          "n": 10,
+          "bytes": 219,
+          "legacy": false,
+          "stats": [
+            192,
+            0,
+            0,
+            0
+          ],
+          "map": 32,
+          "uses": {
+            "0": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            219
+          ]
+        },
+        {
+          "start": 20,
+          "n": 10,
+          "bytes": 10204,
+          "legacy": false,
+          "stats": [
+            156,
+            36,
+            0,
+            0
+          ],
+          "map": 637,
+          "uses": {
+            "0": 8,
+            "1": 8
+          },
+          "anchors": [
+            0,
+            9
+          ],
+          "dictids": [],
+          "model": 0,
+          "attempts": [
+            10204
+          ]
+        }
+      ],
+      "enc": 910.6999999992549,
+      "ms": 27.800000000745058,
+      "scene": "cuts",
+      "psnr": 42.56807095397612,
+      "de": 1.3732114945063538,
+      "temporal": 1.593396047578773,
+      "ssim": 0.9968496632290452
+    },
+    {
+      "level": 3,
+      "bytes": 20986,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 10,
+          "bytes": 8024,
+          "legacy": false,
+          "stats": [
+            168,
+            0,
+            0,
+            0
+          ],
+          "map": 28,
+          "uses": {
+            "0": 7
+          },
+          "anchors": [
+            0,
+            5,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            8024
+          ]
+        },
+        {
+          "start": 10,
+          "n": 10,
+          "bytes": 233,
+          "legacy": false,
+          "stats": [
+            168,
+            0,
+            0,
+            0
+          ],
+          "map": 28,
+          "uses": {
+            "0": 7
+          },
+          "anchors": [
+            0,
+            5,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            233
+          ]
+        },
+        {
+          "start": 20,
+          "n": 10,
+          "bytes": 10588,
+          "legacy": false,
+          "stats": [
+            124,
+            44,
+            0,
+            0
+          ],
+          "map": 659,
+          "uses": {
+            "0": 7,
+            "1": 7,
+            "2": 7,
+            "3": 1
+          },
+          "anchors": [
+            0,
+            5,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            10588
+          ]
+        }
+      ],
+      "enc": 1738.5,
+      "ms": 31,
+      "scene": "cuts",
+      "psnr": 42.59340792038885,
+      "de": 1.3689660554413448,
+      "temporal": 1.5741442315308587,
+      "ssim": 0.9968678735354037
+    },
+    {
+      "level": 4,
+      "bytes": 26249,
+      "selected": false,
+      "modes": [
+        {
+          "start": 0,
+          "n": 10,
+          "bytes": 10633,
+          "legacy": false,
+          "stats": [
+            144,
+            0,
+            0,
+            0
+          ],
+          "map": 24,
+          "uses": {
+            "0": 6
+          },
+          "anchors": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            10633
+          ]
+        },
+        {
+          "start": 10,
+          "n": 10,
+          "bytes": 245,
+          "legacy": false,
+          "stats": [
+            144,
+            0,
+            0,
+            0
+          ],
+          "map": 24,
+          "uses": {
+            "0": 6
+          },
+          "anchors": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            245
+          ]
+        },
+        {
+          "start": 20,
+          "n": 10,
+          "bytes": 13230,
+          "legacy": false,
+          "stats": [
+            100,
+            35,
+            7,
+            2
+          ],
+          "map": 666,
+          "uses": {
+            "0": 6,
+            "1": 5,
+            "2": 6,
+            "3": 6,
+            "4": 2,
+            "5": 2
+          },
+          "anchors": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "dictids": [
+            0
+          ],
+          "model": 1,
+          "attempts": [
+            13230
+          ]
+        }
+      ],
+      "enc": 1986.3999999985099,
+      "ms": 26.5,
+      "scene": "cuts",
+      "psnr": 42.540638580524146,
+      "de": 1.3636162854115566,
+      "temporal": 1.6331712979311188,
+      "ssim": 0.9967952198884856
+    }
+  ],
+  "totals": {
+    "parity": 360,
+    "seek": 360,
+    "malformed": 60
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "kernel": {
+    "checks": 2160,
+    "rejects": 5
+  },
+  "auto": {
+    "bytes": 43708,
+    "counts": [
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4
+    ]
+  },
+  "mixed_dictionary": {
+    "checks": 30
+  },
+  "gui": true
+}

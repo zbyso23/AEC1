@@ -1,0 +1,10 @@
+crowd_mono 1 69928 41.475 0.98952 False [[816, 0, 0, 0]]
+crowd_mono 2 69978 41.5 0.98958 False [[777, 39, 0, 0]]
+crowd_mono 3 66539 41.623 0.9898 False [[745, 23, 0, 0]]
+crowd_mono 4 64930 41.705 0.98991 False [[688, 25, 5, 2]]
+baseline crowd_mono 53057 39.436 0.9849 best 0
+crowd_color 1 94619 30.732 0.93058 False [[816, 0, 0, 0]]
+crowd_color 2 94505 30.729 0.93054 False [[781, 35, 0, 0]]
+crowd_color 3 88201 30.727 0.93056 False [[733, 35, 0, 0]]
+crowd_color 4 86748 30.724 0.93063 False [[651, 56, 10, 3]]
+baseline crowd_color 64439 30.181 0.91445 best 0
