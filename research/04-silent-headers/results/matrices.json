@@ -1,0 +1,1922 @@
+[
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 3574,
+    "psnr": 59.31285714817242
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 3407,
+    "psnr": 51.556161539402424
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 2958,
+    "psnr": 51.6077986741218
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 3221,
+    "psnr": 51.05155513878965
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 2529,
+    "psnr": 51.454693434364145
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 2395,
+    "psnr": 51.12417198512446
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 3109,
+    "psnr": 50.436636063233436
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 2308,
+    "psnr": 50.91120619881189
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 2260,
+    "psnr": 49.63541787106681
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 2188,
+    "psnr": 50.75192290501522
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 1986,
+    "psnr": 48.62592536687886
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 1883,
+    "psnr": 47.661581154213565
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 2040,
+    "psnr": 48.16700389766897
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 1797,
+    "psnr": 47.025871010248565
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 1594,
+    "psnr": 46.052388493500445
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 1672,
+    "psnr": 45.82789472128984
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 1433,
+    "psnr": 44.71841675692065
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 1358,
+    "psnr": 43.79335521589646
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 1389,
+    "psnr": 44.31211168017987
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 1273,
+    "psnr": 42.85960033276913
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 1197,
+    "psnr": 41.923595488999624
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 1144,
+    "psnr": 41.54295990886607
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 1045,
+    "psnr": 40.317013620882705
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 970,
+    "psnr": 39.157987839068184
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 996,
+    "psnr": 39.49798171280984
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 885,
+    "psnr": 38.340417575544365
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 820,
+    "psnr": 37.39961315775531
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 764,
+    "psnr": 36.98599041190515
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 690,
+    "psnr": 35.92739837875117
+  },
+  {
+    "name": "overlay",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 640,
+    "psnr": 35.15884279594509
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 1859,
+    "psnr": 59.008278507463466
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 1804,
+    "psnr": 51.88231803810115
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 1463,
+    "psnr": 51.565504558034206
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 1721,
+    "psnr": 50.755802266433534
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 1170,
+    "psnr": 51.9346128200418
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 824,
+    "psnr": 52.77043334583709
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 1673,
+    "psnr": 50.57587625408459
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 678,
+    "psnr": 52.99200639206966
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 667,
+    "psnr": 52.62080126584925
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 654,
+    "psnr": 52.77867032283265
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 606,
+    "psnr": 51.67601802282902
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 519,
+    "psnr": 51.330365433842964
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 614,
+    "psnr": 51.495916985262625
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 463,
+    "psnr": 51.119949384092706
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 441,
+    "psnr": 50.46316162765293
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 444,
+    "psnr": 50.07028524071277
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 374,
+    "psnr": 49.21014758510111
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 359,
+    "psnr": 48.653741926182335
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 372,
+    "psnr": 49.36232068391469
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 322,
+    "psnr": 48.08999805990059
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 321,
+    "psnr": 46.99528676540637
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 283,
+    "psnr": 46.85077619341441
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 254,
+    "psnr": 45.566391844170056
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 243,
+    "psnr": 44.28170450997135
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 218,
+    "psnr": 45.55895696813146
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 206,
+    "psnr": 44.11872846842159
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 196,
+    "psnr": 42.58911525338018
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 177,
+    "psnr": 43.46283190929509
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 160,
+    "psnr": 41.606224858261484
+  },
+  {
+    "name": "overlay",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 145,
+    "psnr": 40.37694649226821
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 3469,
+    "psnr": 59.30358725176283
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 3307,
+    "psnr": 51.546838577355565
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 2841,
+    "psnr": 51.615676319704605
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 3122,
+    "psnr": 51.06264823503555
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 2407,
+    "psnr": 51.51898917421291
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 2269,
+    "psnr": 51.19372872480089
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 3006,
+    "psnr": 50.46316162765293
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 2177,
+    "psnr": 50.962458937472334
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 2135,
+    "psnr": 49.739609037108224
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 2058,
+    "psnr": 50.802626922929804
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 1867,
+    "psnr": 48.72042798711804
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 1772,
+    "psnr": 47.82119256682041
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 1911,
+    "psnr": 48.22584839922749
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 1678,
+    "psnr": 47.12061783921858
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 1474,
+    "psnr": 46.267436356778084
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 1563,
+    "psnr": 45.916983892828036
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 1324,
+    "psnr": 44.88290335458767
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 1252,
+    "psnr": 44.08184311504904
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 1278,
+    "psnr": 44.46104429251568
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 1162,
+    "psnr": 43.102071260989455
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 1093,
+    "psnr": 42.308334753157894
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 1036,
+    "psnr": 41.70280413196211
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 943,
+    "psnr": 40.6831893804011
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 873,
+    "psnr": 39.65224247195455
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 886,
+    "psnr": 39.69246407860775
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 791,
+    "psnr": 38.7179997260433
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 741,
+    "psnr": 37.8376132841218
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 665,
+    "psnr": 37.204380601839695
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 612,
+    "psnr": 36.293333595421196
+  },
+  {
+    "name": "pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 568,
+    "psnr": 35.61241810769822
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 3092,
+    "psnr": 59.06049891401168
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 2943,
+    "psnr": 50.635866085998785
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 2355,
+    "psnr": 50.885804879188754
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 2690,
+    "psnr": 50.06918058731267
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 1932,
+    "psnr": 51.173741435259856
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 1687,
+    "psnr": 50.76875855533589
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 2571,
+    "psnr": 49.82020847052867
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 1580,
+    "psnr": 50.67251562686285
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 1536,
+    "psnr": 49.742681513231446
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 1461,
+    "psnr": 50.532650227206204
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 1243,
+    "psnr": 48.992734047292714
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 1129,
+    "psnr": 48.41259907349303
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 1358,
+    "psnr": 48.422415348670626
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 1066,
+    "psnr": 48.157036478955
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 985,
+    "psnr": 47.11110549090452
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 970,
+    "psnr": 46.85815229945372
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 842,
+    "psnr": 45.661418586926885
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 750,
+    "psnr": 44.998875824010526
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 792,
+    "psnr": 45.09267207103018
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 680,
+    "psnr": 44.29191394266552
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 640,
+    "psnr": 43.388669432151104
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 590,
+    "psnr": 42.73682412986158
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 523,
+    "psnr": 41.93681964412225
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 493,
+    "psnr": 41.40844160979681
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 485,
+    "psnr": 41.15101089036932
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 448,
+    "psnr": 40.201964289723804
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 404,
+    "psnr": 39.62393849521272
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 360,
+    "psnr": 38.52421644279721
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 343,
+    "psnr": 37.85330052422435
+  },
+  {
+    "name": "pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 335,
+    "psnr": 37.15882044895467
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 5255,
+    "psnr": 58.84693844591841
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 4863,
+    "psnr": 51.19229800667923
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 4513,
+    "psnr": 50.32860589881469
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 4683,
+    "psnr": 50.817035741156474
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 4295,
+    "psnr": 49.89808259884025
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 4030,
+    "psnr": 48.634648531138964
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 4469,
+    "psnr": 49.819165621485595
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 3932,
+    "psnr": 48.61484843839872
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 3725,
+    "psnr": 46.93583046279094
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 3818,
+    "psnr": 49.14627298323189
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 3470,
+    "psnr": 45.959221225310856
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 3257,
+    "psnr": 43.94247361979168
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 3545,
+    "psnr": 46.28588559785798
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 3146,
+    "psnr": 43.87987249353699
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 2950,
+    "psnr": 41.93410371215552
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 3029,
+    "psnr": 43.47588105222108
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 2655,
+    "psnr": 40.78956935200189
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 2436,
+    "psnr": 39.044243331144315
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 2704,
+    "psnr": 41.32918424261544
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 2334,
+    "psnr": 38.81165506813375
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 2122,
+    "psnr": 37.010169680366204
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 2236,
+    "psnr": 38.260012151044215
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 1893,
+    "psnr": 35.855936970633415
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 1706,
+    "psnr": 34.16684046196233
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 1912,
+    "psnr": 36.15692104172141
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 1634,
+    "psnr": 33.882768578421356
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 1442,
+    "psnr": 32.35678704322528
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 1528,
+    "psnr": 33.21351711200505
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 1265,
+    "psnr": 31.220210396498057
+  },
+  {
+    "name": "photo_pan",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 1131,
+    "psnr": 29.979574456001746
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "photo_pan",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 13,
+    "psnr": 99
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 3470,
+    "psnr": 59.31285714817242
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 3307,
+    "psnr": 51.545286694252034
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 2841,
+    "psnr": 51.61252354655778
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 3123,
+    "psnr": 51.05432575758795
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 2408,
+    "psnr": 51.51590579118028
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 2267,
+    "psnr": 51.18943798364598
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 3007,
+    "psnr": 50.46316162765293
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 2175,
+    "psnr": 50.971966560889015
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 2134,
+    "psnr": 49.73040462924243
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 2056,
+    "psnr": 50.802626922929804
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 1868,
+    "psnr": 48.72447810847754
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 1772,
+    "psnr": 47.82185083810913
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 1910,
+    "psnr": 48.22007224566576
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 1678,
+    "psnr": 47.12229865385056
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 1474,
+    "psnr": 46.26513570258483
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 1563,
+    "psnr": 45.91571036420768
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 1324,
+    "psnr": 44.88256875427015
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 1252,
+    "psnr": 44.08156487275667
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 1278,
+    "psnr": 44.45952636414434
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 1162,
+    "psnr": 43.10140514812959
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 1093,
+    "psnr": 42.30962969124314
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 1036,
+    "psnr": 41.70360866408109
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 943,
+    "psnr": 40.68458907842554
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 873,
+    "psnr": 39.65214213244507
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 886,
+    "psnr": 39.69256535406555
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 791,
+    "psnr": 38.71791880738559
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 741,
+    "psnr": 37.837547213138805
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 665,
+    "psnr": 37.20455192679395
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 612,
+    "psnr": 36.29171337861041
+  },
+  {
+    "name": "translate",
+    "kind": "INTRA",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 568,
+    "psnr": 35.61229936419112
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 0,
+    "bytes": 2254,
+    "psnr": 58.74804358864794
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 1,
+    "bytes": 2207,
+    "psnr": 51.11011258528017
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 4,
+    "alpha": 2,
+    "bytes": 1722,
+    "psnr": 51.24410313171704
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 0,
+    "bytes": 2006,
+    "psnr": 50.339171251605215
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 1,
+    "bytes": 1341,
+    "psnr": 51.62672908470804
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 6,
+    "alpha": 2,
+    "bytes": 1006,
+    "psnr": 52.10596460787987
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 0,
+    "bytes": 1947,
+    "psnr": 50.19127269872338
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 1,
+    "bytes": 951,
+    "psnr": 51.696855221926405
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 8,
+    "alpha": 2,
+    "bytes": 928,
+    "psnr": 51.49284993370928
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 0,
+    "bytes": 858,
+    "psnr": 51.5826858043267
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 1,
+    "bytes": 797,
+    "psnr": 50.19127269872338
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 12,
+    "alpha": 2,
+    "bytes": 659,
+    "psnr": 50.09243751939235
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 0,
+    "bytes": 798,
+    "psnr": 49.861076150054224
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 1,
+    "bytes": 623,
+    "psnr": 49.663495192350986
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 16,
+    "alpha": 2,
+    "bytes": 586,
+    "psnr": 49.037792937236105
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 0,
+    "bytes": 559,
+    "psnr": 48.555204601394394
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 1,
+    "bytes": 479,
+    "psnr": 48.0267383614388
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 24,
+    "alpha": 2,
+    "bytes": 440,
+    "psnr": 47.44500769618742
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 0,
+    "bytes": 453,
+    "psnr": 47.12285906998386
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 1,
+    "bytes": 407,
+    "psnr": 46.49902674054728
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 32,
+    "alpha": 2,
+    "bytes": 379,
+    "psnr": 45.97597361717658
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 0,
+    "bytes": 340,
+    "psnr": 44.64209111791021
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 1,
+    "bytes": 283,
+    "psnr": 44.06351725459462
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 48,
+    "alpha": 2,
+    "bytes": 268,
+    "psnr": 43.72900262901662
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 0,
+    "bytes": 256,
+    "psnr": 43.08921115053045
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 1,
+    "bytes": 233,
+    "psnr": 42.64092274622135
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 64,
+    "alpha": 2,
+    "bytes": 214,
+    "psnr": 42.327799483468105
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 0,
+    "bytes": 175,
+    "psnr": 40.97387058583
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 1,
+    "bytes": 166,
+    "psnr": 40.5634819967596
+  },
+  {
+    "name": "translate",
+    "kind": "RESIDUAL",
+    "q": 96,
+    "alpha": 2,
+    "bytes": 167,
+    "psnr": 40.34022920192568
+  }
+]

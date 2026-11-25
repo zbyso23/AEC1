@@ -1,0 +1,8 @@
+overlay INTRA {'name': 'overlay', 'kind': 'INTRA', 'q': 32, 'alpha': 0, 'bytes': 1389, 'psnr': 44.31211168017987} {'name': 'overlay', 'kind': 'INTRA', 'q': 24, 'alpha': 1, 'bytes': 1433, 'psnr': 44.71841675692065}
+overlay RESIDUAL {'name': 'overlay', 'kind': 'RESIDUAL', 'q': 32, 'alpha': 0, 'bytes': 372, 'psnr': 49.36232068391469} {'name': 'overlay', 'kind': 'RESIDUAL', 'q': 16, 'alpha': 2, 'bytes': 441, 'psnr': 50.46316162765293}
+pan INTRA {'name': 'pan', 'kind': 'INTRA', 'q': 32, 'alpha': 0, 'bytes': 1278, 'psnr': 44.46104429251568} {'name': 'pan', 'kind': 'INTRA', 'q': 24, 'alpha': 1, 'bytes': 1324, 'psnr': 44.88290335458767}
+pan RESIDUAL {'name': 'pan', 'kind': 'RESIDUAL', 'q': 32, 'alpha': 0, 'bytes': 792, 'psnr': 45.09267207103018} {'name': 'pan', 'kind': 'RESIDUAL', 'q': 24, 'alpha': 1, 'bytes': 842, 'psnr': 45.661418586926885}
+photo_pan INTRA {'name': 'photo_pan', 'kind': 'INTRA', 'q': 32, 'alpha': 0, 'bytes': 2704, 'psnr': 41.32918424261544} {'name': 'photo_pan', 'kind': 'INTRA', 'q': 16, 'alpha': 2, 'bytes': 2950, 'psnr': 41.93410371215552}
+photo_pan RESIDUAL {'name': 'photo_pan', 'kind': 'RESIDUAL', 'q': 32, 'alpha': 0, 'bytes': 13, 'psnr': 99} {'name': 'photo_pan', 'kind': 'RESIDUAL', 'q': 4, 'alpha': 1, 'bytes': 13, 'psnr': 99}
+translate INTRA {'name': 'translate', 'kind': 'INTRA', 'q': 32, 'alpha': 0, 'bytes': 1278, 'psnr': 44.45952636414434} {'name': 'translate', 'kind': 'INTRA', 'q': 24, 'alpha': 1, 'bytes': 1324, 'psnr': 44.88256875427015}
+translate RESIDUAL {'name': 'translate', 'kind': 'RESIDUAL', 'q': 32, 'alpha': 0, 'bytes': 453, 'psnr': 47.12285906998386} {'name': 'translate', 'kind': 'RESIDUAL', 'q': 24, 'alpha': 2, 'bytes': 440, 'psnr': 47.44500769618742}
