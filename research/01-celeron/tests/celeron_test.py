@@ -1,0 +1,14 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json, subprocess, struct, os, base64
+root=Path(__file__).resolve().parents[1]; html=next(root.glob('Autoencoder_2_11_2*.html'),None) or next(root.glob('Autoencoder_2_11_1*.html')); exe=root/'native/celeron'; fixture=root/'fixtures'; report=[]
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox']); pg=b.new_page(); errors=[];pg.on('pageerror',lambda e:errors.append(str(e)));pg.set_content(html.read_text(),wait_until='load')
+ for w,h,nc,kind in [(320,180,2,'cartoon'),(640,360,2,'landscape'),(64,48,1,'cartoon')]:
+  tag=f'{w}x{h}_{nc}ch'; print('encode',tag,flush=True)
+  d=pg.evaluate('''async ([w,h,nc,kind])=>{let m=tmMeta(w,h,30,8,nc,12,6),ch=Array.from({length:nc},(_,c)=>Float32Array.from({length:m.n*m.spf},(_,i)=>.22*Math.sin(2*Math.PI*(220+c*110)*i/48000)+.08*Math.sin(2*Math.PI*1100*i/48000)));let a=await tmEncode(m,i=>btiScene(kind,w,h,i*.13),ch);let f=tmParse(a);let p=tmPacket(f,0);let pc=tmAudio(f,p);return {a:btoa(Array.from({length:Math.ceil(a.length/16384)},(_,i)=>String.fromCharCode(...a.subarray(i*16384,(i+1)*16384))).join("")),rgb:Array.from(tmVideo(f,p,0)),pcm:Array.from({length:p.e.frames*m.spf*nc},(_,i)=>pc[i%nc][Math.floor(i/nc)])}}''',[w,h,nc,kind]); path=fixture/(tag+'.atm1');path.write_bytes(base64.b64decode(d['a'])); out=fixture/(tag+'.rgb'); subprocess.run([str(exe),'frame',str(path),'0',str(out)],check=True); assert out.read_bytes()==bytes(d['rgb']);out.unlink(); out=fixture/(tag+'.f32'); subprocess.run([str(exe),'pcm',str(path),'0',str(out)],check=True); v=struct.unpack('<%df'%(out.stat().st_size//4),out.read_bytes());out.unlink(); err=max(abs(x-y) for x,y in zip(v,d['pcm'])); assert len(v)==len(d['pcm']) and err<1e-6,err
+  r=subprocess.run([str(exe),'bench',str(path),'9'],check=True,capture_output=True,text=True);print(r.stdout,r.stderr, 'pcm max abs',err,flush=True); (root/'tests'/f'bench_{tag}.csv').write_text(r.stdout); report.append({'case':tag,'bytes':path.stat().st_size,'pcm_max_abs':err,'stats':r.stderr.strip(),'csv':r.stdout});
+  run=subprocess.run([str(exe),'run',str(path),'30'],check=True,capture_output=True,text=True).stdout.strip();print(run,flush=True);report[-1]['run']=run
+  if w!=64:path.unlink()
+ p=fixture/'time_fixture.atm1'; a=bytearray(p.read_bytes()); off=struct.unpack_from('<I',a,56)[0];bad=fixture/'bad.atm1';a[off+8]^=1;bad.write_bytes(a);o=fixture/'test.rgb';assert subprocess.run([str(exe),'frame',str(bad),'0',str(o)],capture_output=True).returncode!=0;subprocess.run([str(exe),'frame',str(bad),'12000',str(o)],check=True);bad.write_bytes(a[:-1]);assert subprocess.run([str(exe),'info',str(bad)],capture_output=True).returncode!=0;bad.unlink();o.unlink();print('corruption checks PASS',flush=True);assert not errors,errors;b.close()
+(root/'tests'/'celeron_report.json').write_text(json.dumps(report,indent=2))

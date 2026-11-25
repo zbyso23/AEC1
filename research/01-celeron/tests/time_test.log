@@ -1,0 +1,6 @@
+loaded []
+[{"fps": 12, "step": 3, "n": 13, "nc": 2, "bytes": 70733, "frames": 13, "audio": 5, "corrupt": 5, "index": 5, "headerReject": 2}, {"fps": 24, "step": 6, "n": 13, "nc": 1, "bytes": 64554, "frames": 13, "audio": 3, "corrupt": 3, "index": 3, "headerReject": 2}, {"fps": 30, "step": 12, "n": 13, "nc": 0, "bytes": 61238, "frames": 13, "audio": 2, "corrupt": 2, "index": 2, "headerReject": 2}, {"fps": 12, "step": 6, "n": 12, "nc": 2, "bytes": 63838, "frames": 12, "audio": 2, "corrupt": 2, "index": 2, "headerReject": 2}]
+play 0.363 / 1.083 s | frame 4 | checkpoint 2/5 | audio underruns 0
+seek 0.826 / 1.083 s | frame 9 | checkpoint 4/5 | audio underruns 0
+Verified 13 frames / 5 checkpoints (CRC + decode)
+demo ATM1 511643 B | 160×96 12 fps | audio 2 ch | 6 independent checkpoints | index 192 B

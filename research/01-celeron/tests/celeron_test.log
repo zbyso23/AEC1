@@ -1,0 +1,34 @@
+encode 320x180_2ch
+stage,count,p50_ms,p95_ms,sum_ms
+packet_io_crc,18,0.464302,0.917367,9.191597
+entropy,108,0.533644,0.657315,59.640740
+inverse,108,0.178972,0.251389,20.844128
+reference_frame,108,0.893171,1.180353,102.392612
+audio_bridge,18,0.168578,0.520665,3.461243
+pcm,18,0.216197,0.314832,4.065456
+ frames verified=108 packet capacity=392136 coeff+scratch+rgb=864000
+ pcm max abs 0.0
+media_ms=12000.000 wall_ms=321.258 cpu_ms=321.171 single_core_realtime_pct=2.676 wall_realtime_factor=37.353 checksum=60477216480
+encode 640x360_2ch
+stage,count,p50_ms,p95_ms,sum_ms
+packet_io_crc,18,4.851362,10.907363,96.644118
+entropy,108,8.765528,10.777672,978.632674
+inverse,108,1.194313,1.915442,140.482346
+reference_frame,108,9.792185,12.283284,1087.798600
+audio_bridge,18,0.182067,0.523699,3.883581
+pcm,18,0.228746,1.499952,5.894391
+ frames verified=108 packet capacity=3771130 coeff+scratch+rgb=2597888
+ pcm max abs 0.0
+media_ms=12000.000 wall_ms=3844.029 cpu_ms=3829.115 single_core_realtime_pct=31.909 wall_realtime_factor=3.122 checksum=60477214740
+encode 64x48_1ch
+stage,count,p50_ms,p95_ms,sum_ms
+packet_io_crc,18,0.069612,0.227043,1.604915
+entropy,108,0.070374,0.151313,9.356593
+inverse,108,0.012218,0.026949,1.458814
+reference_frame,108,0.073738,0.161667,9.558280
+audio_bridge,18,0.111644,0.213113,2.302539
+pcm,18,0.131223,0.289225,2.824327
+ frames verified=108 packet capacity=59332 coeff+scratch+rgb=46080
+ pcm max abs 0.0
+media_ms=12000.000 wall_ms=58.663 cpu_ms=58.664 single_core_realtime_pct=0.489 wall_realtime_factor=204.558 checksum=60545193120
+corruption checks PASS

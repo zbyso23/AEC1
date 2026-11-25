@@ -1,0 +1,43 @@
+#include <map>
+#include <cstdlib>
+#include <set>
+#define main ecs_lab_main
+#include "ecs.cpp"
+#undef main
+#define ECS_EMBEDDED
+#define main sherlock_lab_main
+#include "sherlock.cpp"
+#undef main
+#define main lecture_lab_main
+#include "lecture.cpp"
+#undef main
+constexpr int ZERO=250; constexpr size_t LIMIT=10000000;
+static string label(int m){return m==ZERO?"ZERO":m==0?"RAW16":m==20?"RLE+CtxHuff":m==21?"ECS-X":m==22?"ECS-F256":methods.at(m).name;}
+// Encoder-side quarantine. ZERO and RAW16 are mandatory structural fallbacks.
+static set<int> disabled;
+static void configure_modes(){const char* e=getenv("ECS_DISABLE");if(!e||!*e)return;string s=e;size_t off=0;while(off<s.size()){size_t end=s.find(',',off);string name=s.substr(off,end==string::npos?string::npos:end-off);int id=-1;for(int m:{7,8,11,12,13,14,15,16,17,18,19,20,21,22})if(label(m)==name)id=m;check(id>=0,"unknown or mandatory ECS_DISABLE mode");disabled.insert(id);if(end==string::npos)break;off=end+1;}}
+static bool allowed(int m){return m==ZERO||m==0||m==7||m==8||m==11||m==12||(m>=13&&m<=19)||m==21||m==22;}
+static vector<B> raw16(const vector<int16_t>&v){vector<B>b;b.reserve(v.size()*2);for(uint16_t x:v){b.push_back(x);b.push_back(x>>8);}return b;}
+static vector<int16_t> fromraw(const vector<B>&b){check(b.size()%2==0,"raw alignment");vector<int16_t>v(b.size()/2);for(size_t i=0;i<v.size();i++){unsigned x=b[2*i]|(unsigned(b[2*i+1])<<8);v[i]=x<32768?int(x):int(x)-65536;}return v;}
+struct Stats{size_t nz=0,zb=0,blocks=0,repeat=0;};
+static Stats statistics(const vector<int16_t>&v){Stats s;U prev=0;for(size_t off=0;off<v.size();off+=64){U m=0;for(size_t j=0;j<min(size_t(64),v.size()-off);j++)m|=U(v[off+j]!=0)<<j;s.nz+=popcount(m);s.zb+=!m;s.repeat+=s.blocks&&m==prev;s.blocks++;prev=m;}return s;}
+static vector<int> candidates(int l){vector<int>a={7,8,11,12,13,16,17,19,21};if(l==1)a.push_back(14);if(l==2)a.push_back(22);if(l==3){a.push_back(15);a.push_back(18);}return a;}
+// Cost is deterministic heuristic, not runtime measurement.
+static int cost(int m,const Stats&s,size_t n){bool sparse=s.nz*20<=n,runs=s.zb*2>=s.blocks,repeat=s.repeat*2>=s.blocks;switch(m){case 0:return 0;case 21:return sparse?1:5;case 13:return runs?1:3;case 19:return sparse?6:5;case 17:case 18:return (runs||repeat)?2:5;case 16:return repeat?2:5;case 7:return 3;case 8:case 11:case 14:case 22:return 4;default:return 6;}}
+struct Choice{int m;vector<B>b;size_t minimum;};
+// FASTSCAN shortlist. SIZE retains full R3 search.
+static vector<int> shortlist(const Stats&s,size_t n,int l,int p){if(p==2)return candidates(l);vector<int>a;auto add=[&](int m){if(find(a.begin(),a.end(),m)==a.end())a.push_back(m);};
+ if(s.nz*20<=n){add(21);add(13);add(19);if(l==3)add(18);if(l==1||l==2)add(17);if(l==2&&p==1)add(22);}
+ else{add(7);add(8);if(s.zb*5>=s.blocks)add(13);if(l==1){add(14);add(11);}if(l==2){add(22);add(11);}if(l==3){add(13);add(18);}if(s.repeat*4>=s.blocks||s.nz*10>=n*9){add(17);add(19);}if(p==1){add(12);add(16);}}
+ return a;}
+static Choice choose(const vector<int16_t>&v,int l,int p){auto s=statistics(v);if(!s.nz)return {ZERO,{},0};vector<pair<int,vector<B>>>a;a.emplace_back(0,raw16(v));size_t best=a[0].second.size();for(int m:shortlist(s,v.size(),l,p)){if(disabled.count(m))continue;auto b=m>=21?extenc(v,m-20):encode(v,m);best=min(best,b.size());a.emplace_back(m,move(b));}size_t ceiling=best+best*(p==0?12:p==1?4:0)/100;int k=-1;for(int j=0;j<int(a.size());j++){auto &[m,b]=a[j];if(b.size()>ceiling||b.size()>2*v.size())continue;if(k<0||make_tuple(cost(m,s,v.size()),b.size(),m)<make_tuple(cost(a[k].first,s,v.size()),a[k].second.size(),a[k].first))k=j;}check(k>=0,"selector");return {a[k].first,move(a[k].second),best};}
+static bool validchunk(size_t c){return c>=16384&&c<=262144&&c%16384==0;}
+static vector<B> autoenc(const vector<int16_t>&v,int l,int p,size_t chunk=65536,map<int,size_t>*used=nullptr,size_t*oracle=nullptr){check(v.size()<=LIMIT&&validchunk(chunk),"size/chunk");vector<B>o={'E','C','A','1'};put32(o,v.size());put32(o,chunk);if(oracle)*oracle=12;for(size_t off=0;off<v.size();off+=chunk){vector<int16_t>x(v.begin()+off,v.begin()+min(off+chunk,v.size()));auto c=choose(x,l,p);o.push_back(c.m);put32(o,c.b.size());o.insert(o.end(),c.b.begin(),c.b.end());if(used)++(*used)[c.m];if(oracle)*oracle+=5+c.minimum;}return o;}
+static vector<int16_t> autodec(const vector<B>&b){check(b.size()>=12&&b[0]=='E'&&b[1]=='C'&&b[2]=='A'&&b[3]=='1',"magic");size_t i=4,n=get32(b,i),chunk=get32(b,i);check(n<=LIMIT&&validchunk(chunk),"limits");vector<int16_t>v;v.reserve(n);while(v.size()<n){size_t k=min(chunk,n-v.size());check(i<b.size(),"mode");int m=b[i++];size_t z=get32(b,i);check(allowed(m)&&z<=b.size()-i&&z<=k*2,"chunk bounds");if(m==ZERO){check(!z,"zero payload");v.resize(v.size()+k);}else if(m==0){check(z==k*2,"raw payload");for(size_t j=0;j<z;j+=2){unsigned x=b[i+j]|(unsigned(b[i+j+1])<<8);v.push_back(x<32768?int(x):int(x)-65536);}}else{vector<B>p(b.begin()+i,b.begin()+i+z);check(p.size()>=9&&p[4]==(m>=21?m-20:m),"nested mode");size_t h=5;check(get32(p,h)==k,"nested count");auto x=m>=21?extdec(p):decode(p);check(x.size()==k,"decoded count");v.insert(v.end(),x.begin(),x.end());}i+=z;}check(i==b.size(),"trailing");return v;}
+static string counts(const map<int,size_t>&m){string s;for(auto[k,v]:m){if(!s.empty())s+=';';s+=label(k)+":"+to_string(v);}return s;}
+static void autotest(){mt19937 r(313);size_t checks=0;auto bad=[&](vector<B>b){bool fail=false;try{autodec(b);}catch(exception&){fail=true;}check(fail,"invalid accepted");checks++;};for(size_t n:{0,1,63,64,65,16383,16384,16385,65537,131089})for(int type=0;type<4;type++){vector<int16_t>v(n);for(size_t i=0;i<n;i++)v[i]=type==0?0:type==1?(r()%100?0:128):type==2?int(r()%65536)-32768:(i%64<16?int(r()%9)-4:0);for(int p=0;p<3;p++){auto b=autoenc(v,2,p,16384);check(autodec(b)==v,"roundtrip");check(b.size()<=12+5*((n+16383)/16384)+2*n,"raw bound");checks+=2;auto t=b;t.pop_back();bad(t);t=b;t.push_back(0);bad(t);if(n){t=b;t[12]=2;bad(t);t=b;t[13]=255;t[14]=255;t[15]=255;t[16]=255;bad(t);}}}vector<int16_t>mixed(65536*3);for(size_t i=65536;i<131072;i++)mixed[i]=int(r()%65536)-32768;for(size_t i=131072;i<mixed.size();i+=1000)mixed[i]=1;map<int,size_t>u;auto b=autoenc(mixed,0,0,65536,&u);check(autodec(b)==mixed&&u[ZERO]==1&&u[0]==1&&u.size()>=3,"mixed switch");checks++;cerr<<"PASS "<<checks<<" auto checks; mixed "<<counts(u)<<'\n';}
+static void bench(){auto d=datasets(4096);auto e=extra();auto f=lecture();d.insert(d.end(),make_move_iterator(e.begin()),make_move_iterator(e.end()));d.insert(d.end(),make_move_iterator(f.begin()),make_move_iterator(f.end()));Data mix{"mixed_regimes",{}};for(int j:{0,1,2,3}){auto &x=d[j].v;mix.v.insert(mix.v.end(),x.begin(),x.begin()+65536);}d.push_back(move(mix));cout<<"dataset,method,coefficients,bytes,encode_ms,decode_Mcoeff_s,candidate_min_bytes,modes\n";for(auto&a:d){int l=a.name.starts_with("mdct256")?2:(a.name.starts_with("audio_")||a.name=="lecture_speech_pauses")?1:(a.name.starts_with("video_")||a.name.starts_with("lecture_"))?3:0;for(int m:{-4,-3,-2,-1,2,20,7,13,18,21,22}){if((m==18&&l!=3)||(m==22&&l!=2))continue;map<int,size_t>u;size_t oracle=0;auto t=Clock::now();auto b=m<0?autoenc(a.v,l,m==-4?0:m+3,m==-4?262144:65536,&u,&oracle):m>=20?extenc(a.v,m-20):encode(a.v,m);double et=ms(t,Clock::now());auto dec=[&](){return m<0?autodec(b):m>=20?extdec(b):decode(b);};check(dec()==a.v,"warmup");vector<double>ts;for(int j=0;j<7;j++){auto t=Clock::now();auto v=dec();ts.push_back(ms(t,Clock::now()));check(v==a.v,"bench compare");}sort(ts.begin(),ts.end());cout<<a.name<<','<<(m==-4?"AUTO-fast-large":m==-3?"AUTO-fast":m==-2?"AUTO-balanced":m==-1?"AUTO-size":label(m))<<','<<a.v.size()<<','<<b.size()<<','<<et<<','<<a.v.size()/ts[3]/1000<<','<<oracle<<','<<counts(u)<<endl;}}}
+#ifdef ECS_R5_EMBED
+#define main r4_main
+#endif
+int main(int argc,char**argv){try{configure_modes();init();string cmd=argc>1?argv[1]:"bench";if(cmd=="test")autotest();else if(cmd=="bench")bench();else if(cmd=="encode"){check(argc==6||argc==7,"encode POLICY LAYOUT input.i16le output.eca [chunk]");vector<string>ps={"fast","balanced","size"},ls={"generic","audio128","audio256","video16"};int p=find(ps.begin(),ps.end(),argv[2])-ps.begin(),l=find(ls.begin(),ls.end(),argv[3])-ls.begin();check(p<3&&l<4,"policy/layout");map<int,size_t>u;auto b=autoenc(fromraw(readfile(argv[4])),l,p,argc==7?stoul(argv[6]):65536,&u);writefile(argv[5],b);cerr<<counts(u)<<'\n';}else if(cmd=="decode"){check(argc==4,"decode input.eca output.i16le");writefile(argv[3],raw16(autodec(readfile(argv[2]))));}else throw runtime_error("command");}catch(exception&e){cerr<<"FAIL "<<e.what()<<'\n';return 1;}}
