@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "name": "voiced_synthetic",
+      "samples": 16000,
+      "raw": 32000,
+      "fixed": 18618,
+      "lpc": 14413,
+      "fixed_modes": {
+        "D2": 16
+      },
+      "lpc_modes": {
+        "LPC4": 14,
+        "LPC12": 2
+      },
+      "decode_ms": 46.49515799974324
+    },
+    {
+      "name": "tone",
+      "samples": 16000,
+      "raw": 32000,
+      "fixed": 22073,
+      "lpc": 5346,
+      "fixed_modes": {
+        "D2": 16
+      },
+      "lpc_modes": {
+        "LPC4": 9,
+        "LPC12": 2,
+        "LPC8": 5
+      },
+      "decode_ms": 22.339139999530744
+    },
+    {
+      "name": "noise",
+      "samples": 16000,
+      "raw": 32000,
+      "fixed": 32152,
+      "lpc": 32152,
+      "fixed_modes": {
+        "RAW": 16
+      },
+      "lpc_modes": {
+        "RAW": 16
+      },
+      "decode_ms": 0.6622920009249356
+    },
+    {
+      "name": "silence",
+      "samples": 16000,
+      "raw": 32000,
+      "fixed": 2232,
+      "lpc": 2232,
+      "fixed_modes": {
+        "RICE0": 16
+      },
+      "lpc_modes": {
+        "RICE0": 16
+      },
+      "decode_ms": 10.742959002527641
+    },
+    {
+      "name": "bti_speech_active",
+      "samples": 16000,
+      "raw": 32000,
+      "fixed": 13832,
+      "lpc": 11050,
+      "fixed_modes": {
+        "D2": 13,
+        "D1": 3
+      },
+      "lpc_modes": {
+        "LPC8": 4,
+        "LPC12": 2,
+        "LPC4": 10
+      },
+      "decode_ms": 29.982669999299105
+    }
+  ],
+  "corruptions": 20
+}

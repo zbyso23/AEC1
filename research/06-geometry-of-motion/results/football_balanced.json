@@ -1,0 +1,125 @@
+{
+  "old": 31740,
+  "bytes": 31475,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 19,
+      "old": 31680,
+      "bytes": 31413,
+      "mode": "spatial-anchor",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 31826,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 31654,
+          "ok": true,
+          "q": 4,
+          "splits": 38,
+          "modes": [
+            0,
+            6,
+            33,
+            31,
+            34,
+            16,
+            8,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 31529,
+          "ok": true,
+          "q": 8,
+          "splits": 41,
+          "modes": [
+            0,
+            16,
+            26,
+            37,
+            43,
+            13,
+            3,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 31413,
+          "ok": true,
+          "q": 16,
+          "splits": 41,
+          "modes": [
+            0,
+            22,
+            17,
+            39,
+            49,
+            10,
+            2,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 37466,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 34483,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 35602,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "fallback": false,
+  "trialBytes": null,
+  "enc": 3579.900000002235,
+  "metric": {
+    "psnr": 30.055535152472295,
+    "de": 8.854366050303453,
+    "temporal": 9.514140114789281
+  },
+  "oldMetric": {
+    "psnr": 30.055535152472295,
+    "de": 8.854366050303453,
+    "temporal": 9.514140114789281
+  },
+  "parity": 19,
+  "exactOld": 19,
+  "seek": 3,
+  "oldms": 38.900000002235174,
+  "newms": 42.80000000074506,
+  "scene": "football",
+  "magic": "YCLC"
+}

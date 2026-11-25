@@ -1,0 +1,120 @@
+{
+  "old": 4960,
+  "bytes": 4960,
+  "profile": "eco",
+  "stats": [
+    {
+      "start": 0,
+      "n": 10,
+      "old": 13,
+      "bytes": 13,
+      "mode": "legacy",
+      "attempts": []
+    },
+    {
+      "start": 10,
+      "n": 10,
+      "old": 153,
+      "bytes": 153,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "n": 10,
+      "old": 2653,
+      "bytes": 2653,
+      "mode": "legacy",
+      "attempts": []
+    }
+  ],
+  "fallback": false,
+  "trialBytes": null,
+  "enc": 121.90000000223517,
+  "metric": {
+    "psnr": 38.73938896186776,
+    "de": 1.7482148994128288,
+    "temporal": 2.33052101467298
+  },
+  "oldMetric": {
+    "psnr": 38.73938896186776,
+    "de": 1.7482148994128288,
+    "temporal": 2.33052101467298
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 15.900000002235174,
+  "newms": 15.5,
+  "scene": "cuts",
+  "magic": "YCLA"
+}

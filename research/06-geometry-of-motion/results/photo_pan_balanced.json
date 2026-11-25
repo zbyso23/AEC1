@@ -1,0 +1,125 @@
+{
+  "old": 9593,
+  "bytes": 9593,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 30,
+      "old": 9533,
+      "bytes": 9533,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 10198,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 10167,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            2,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 10074,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            6,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 9945,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            7,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 12458,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 11567,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 13094,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "fallback": false,
+  "trialBytes": null,
+  "enc": 1229.699999999255,
+  "metric": {
+    "psnr": 35.09856483223524,
+    "de": 4.270811932957943,
+    "temporal": 3.100825436044088
+  },
+  "oldMetric": {
+    "psnr": 35.09856483223524,
+    "de": 4.270811932957943,
+    "temporal": 3.100825436044088
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 20.600000001490116,
+  "newms": 21.099999997764826,
+  "scene": "photo_pan",
+  "magic": "YCL9"
+}

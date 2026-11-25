@@ -1,0 +1,125 @@
+{
+  "old": 3745,
+  "bytes": 3745,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 30,
+      "old": 3685,
+      "bytes": 3685,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 3771,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 3771,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 3771,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 3771,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 3869,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 4373,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 3959,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "fallback": false,
+  "trialBytes": null,
+  "enc": 930,
+  "metric": {
+    "psnr": 30.426623994157826,
+    "de": 6.567730246759879,
+    "temporal": 3.7620401580289657
+  },
+  "oldMetric": {
+    "psnr": 30.426623994157826,
+    "de": 6.567730246759879,
+    "temporal": 3.7620401580289657
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 11.899999998509884,
+  "newms": 9.199999999254942,
+  "scene": "repeat",
+  "magic": "YCL9"
+}
