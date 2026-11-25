@@ -1,0 +1,6 @@
+{'mixed': 1, 'guide': 15, 'independent': True, 'keys': [0, 5, 10]}
+Old AUTO: 16354 B | I 3 | local 0 | PSNR 40.57 | ΔE 1.782 | temporal RMS 3.009 | encode 117 ms
+Frame repair: 10790 B | I 1 | local 0 | PSNR 40.74 | ΔE 2.082 | temporal RMS 2.524 | encode 228 ms
+Local + guard: 11291 B | I 1 | local 0 | PSNR 41.13 | ΔE 1.914 | temporal RMS 2.490 | encode 816 ms
+Local ablation: 10790 B | I 1 | local 0 | PSNR 40.74 | ΔE 2.082 | temporal RMS 2.524 | encode 729 ms []
+UI export/import OK
