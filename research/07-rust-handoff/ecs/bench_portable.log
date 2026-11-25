@@ -1,0 +1,23 @@
+mdct_music_main PASS
+mdct_music_extra PASS
+mdct_transient_main PASS
+mdct_transient_extra PASS
+mdct_tone_main PASS
+mdct_tone_extra PASS
+mdct_burst_main PASS
+mdct_burst_extra PASS
+mdct_masktest_main PASS
+mdct_masktest_extra PASS
+asp_pure_program_0_main PASS
+asp_harm_program_0_extra PASS
+asp_music_program_0_main PASS
+asp_music_program_0_extra PASS
+asp_transient_program_0_main PASS
+asp_transient_program_0_extra PASS
+video_static_layer1 PASS
+video_static_layer2 PASS
+video_fade_layer1 PASS
+video_fade_layer2 PASS
+video_sprite_layer1 PASS
+video_sprite_layer2 PASS
+PASS 1072 candidate rows

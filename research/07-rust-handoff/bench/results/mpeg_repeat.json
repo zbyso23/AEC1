@@ -1,0 +1,162 @@
+[
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 1,
+    "bytes": 12767,
+    "psnr": 30.221518624125927,
+    "ssim": 0.9263701912824309
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 2,
+    "bytes": 12766,
+    "psnr": 30.22132072639529,
+    "ssim": 0.9263599910588464
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 3,
+    "bytes": 9035,
+    "psnr": 29.619025839071476,
+    "ssim": 0.9089305540465082
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 4,
+    "bytes": 6970,
+    "psnr": 29.110602461864787,
+    "ssim": 0.8988383049398986
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 6,
+    "bytes": 4726,
+    "psnr": 28.12260432190562,
+    "ssim": 0.8762644755505918
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 8,
+    "bytes": 3678,
+    "psnr": 27.25316621322536,
+    "ssim": 0.8570498440773054
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 12,
+    "bytes": 2414,
+    "psnr": 25.799284524170666,
+    "ssim": 0.8185342945952695
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 16,
+    "bytes": 1852,
+    "psnr": 24.907805402359365,
+    "ssim": 0.8010446352407529
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 24,
+    "bytes": 1385,
+    "psnr": 23.720845861858088,
+    "ssim": 0.7582177833630436
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF0",
+    "q": 31,
+    "bytes": 1137,
+    "psnr": 22.854007076745493,
+    "ssim": 0.7276070475277411
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 1,
+    "bytes": 12612,
+    "psnr": 30.23418910514996,
+    "ssim": 0.9266086611511494
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 2,
+    "bytes": 12605,
+    "psnr": 30.235217705015003,
+    "ssim": 0.926565379472425
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 3,
+    "bytes": 8765,
+    "psnr": 29.644047025388698,
+    "ssim": 0.9094638836999339
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 4,
+    "bytes": 6746,
+    "psnr": 29.13646132146995,
+    "ssim": 0.8995650418964058
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 6,
+    "bytes": 4552,
+    "psnr": 28.16913768146091,
+    "ssim": 0.877365413298898
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 8,
+    "bytes": 3703,
+    "psnr": 27.320684882224565,
+    "ssim": 0.858433404740616
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 12,
+    "bytes": 2644,
+    "psnr": 25.88707690802081,
+    "ssim": 0.8208541395612556
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 16,
+    "bytes": 2067,
+    "psnr": 24.97265081702161,
+    "ssim": 0.8052480568845868
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 24,
+    "bytes": 1569,
+    "psnr": 23.793666888047923,
+    "ssim": 0.761305641481535
+  },
+  {
+    "scene": "repeat",
+    "codec": "MPEG1 BF2",
+    "q": 31,
+    "bytes": 1298,
+    "psnr": 22.992154430941575,
+    "ssim": 0.7313097483715184
+  }
+]

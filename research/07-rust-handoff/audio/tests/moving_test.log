@@ -1,0 +1,12 @@
+case cartoon
+{"stats": [2, 0, 0, 0, 10], "tiles": 7787, "total": 43200, "moved": 330, "resid": 587, "checked": 12, "plain_bytes": 93156, "case": "cartoon", "atm1_bytes": 391922, "atm2_bytes": 93156, "atm3_bytes": 84328, "native_checks": 24, "pcm_checks": 4, "median_cpu_pct": {"sleeping": 0.764, "moving": 0.788, "moving_fast": 0.795}}
+case shift
+{"stats": [2, 0, 0, 4, 6], "tiles": 7650, "total": 43200, "moved": 21330, "resid": 251, "checked": 12, "plain_bytes": 191551, "case": "shift", "atm1_bytes": 1064013, "atm2_bytes": 191551, "atm3_bytes": 191214, "native_checks": 24, "pcm_checks": 0, "median_cpu_pct": {"sleeping": 1.583, "moving": 1.633, "moving_fast": 1.596}}
+case local
+{"stats": [2, 0, 0, 0, 10], "tiles": 43200, "total": 43200, "moved": 0, "resid": 35958, "checked": 12, "plain_bytes": 314595, "case": "local", "atm1_bytes": 1069569, "atm2_bytes": 1069629, "atm3_bytes": 281797, "native_checks": 24, "pcm_checks": 0, "median_cpu_pct": {"sleeping": 8.173, "moving": 3.15, "moving_fast": 3.199}}
+CRC, independent checkpoint, truncate PASS
+case dense
+{"stats": [1, 0, 0, 0, 5], "tiles": 57929, "total": 86400, "moved": 6, "resid": 43094, "checked": 6, "plain_bytes": 1080265, "case": "dense", "atm1_bytes": 1885308, "atm2_bytes": 1332827, "atm3_bytes": 1051705, "native_checks": 12, "pcm_checks": 2, "median_cpu_pct": {"sleeping": 20.929, "moving": 17.078, "moving_fast": 17.479}}
+case noise
+{"stats": [4, 0, 0, 0, 0], "tiles": 768, "total": 768, "moved": 0, "resid": 0, "checked": 4, "plain_bytes": 39910, "case": "noise", "atm1_bytes": 39890, "atm2_bytes": 39910, "atm3_bytes": 39910, "native_checks": 8, "pcm_checks": 0, "median_cpu_pct": {"sleeping": 0.517, "moving": 0.521, "moving_fast": 0.505}}
+UI PASS

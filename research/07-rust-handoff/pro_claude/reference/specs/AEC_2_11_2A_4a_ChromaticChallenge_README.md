@@ -1,0 +1,13 @@
+# AEC 2.11.2A.4a – Chromatic Challenge
+Standalone offline HTML laboratory, retaining ATM4 and earlier labs. YCL1 is a **separate experimental video-only stream**, not a replacement for ATM4. Audio remains untouched. No new native implementation in this pass.
+
+## Color decision
+- RGB444 baseline; full-range BT.601-like integer Y′CbCr420 (2×2 box chroma downsampling, nearest chroma reconstruction); Lab420 separate control, sRGB/D65, L* mapped to 0..255, a*/b* offset by 128 and clipped.
+- Hybrid uses Y′CbCr exclusively in the stream. Lab RMS ΔE76 on I-frames only chooses one global pair of Y/chroma quantizer steps from eight alternatives (including baseline). Choose smallest independent I-frame stream not worse than baseline I-frame RMS ΔE. P-frames inherit that pair. No Lab conversion in the hybrid decoder. Lab metrics across all frames are for benchmark reporting only, not selection.
+- Future: per-GOP selection/signaling and chroma siting/color metadata; not implemented. P-frame quality is not guaranteed by I-frame selection. No claims of equal perceptual quality. Full RGB vs 420 has substantial quality differences; nearest chroma reconstruction is provisional.
+
+## YCL1 wire format
+Little endian. Magic YCL1; eight u32: width,height,frame count,mode(0 RGB,1 YCbCr,2 Lab),qy,qc,key interval,fps; CRC32 over first 36 bytes. Each frame: u32 packet length,u32 CRC32,packet. Packet has three planes each u8 opcode (0 INTRA,1 DELTA,2 SKIP), u32 length, payload. Payload is repeated u32 length + ECA3 chunk (max existing U11N=65536 coeffs), using the same portable ZERO/RAW/HUF subset. SKIP has zero payload. Coefficients: 4×4 Walsh-Hadamard tiles, row-major, replicated edge padding, rounded quantization. DELTA adds to previous quantized coefficients with int16 range check; I-frame must be INTRA. All frames stored sequentially, no seek index. Decoder renders RGB output for testing. File ≤64 MiB, max 120 frames and 921600 pixels/frame. Research parser only; not hardened.
+
+## Reproduction
+Open HTML locally, scroll to Chromatic Challenge. Select scene or local video, Compare color modes. Export selected YCL1 and re-import. The Python Playwright test uses Chromium via /usr/bin/chromium and page.set_content; adjust executable path if needed. It generates 3 scenes × 4 modes × 12 frames, q=16, key interval 6, 320×180, 30 FPS. Fixtures contain each encoded stream and first decoded RGB frame. JSON contains measured sizes, PSNR, RMS DeltaE and timings. Single JS timing samples are noisy, not native or N4020 performance results. No actual MPEG-1 rate-distortion comparison yet. No claim of patent clearance.

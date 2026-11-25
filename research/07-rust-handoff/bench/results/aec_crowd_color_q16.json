@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "crowd_color",
+    "codec": "AEC",
+    "q": 16,
+    "level": 0,
+    "bytes": 75382,
+    "psnr": 30.68473655294551,
+    "ssim": 0.9278098953064063,
+    "seek": 3,
+    "parity": 19,
+    "enc_ms": 16751.800000000745,
+    "decode_ms": 45,
+    "magic": "YCL9",
+    "file": "crowd_color_q16.ycl9"
+  }
+]

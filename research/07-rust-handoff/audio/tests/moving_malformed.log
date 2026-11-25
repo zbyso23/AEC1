@@ -1,0 +1,4 @@
+invalid opcode PASS JS + both C++ builds, next checkpoint intact
+invalid map code PASS JS + both C++ builds, next checkpoint intact
+empty RLE run PASS JS + both C++ builds, next checkpoint intact
+invalid map mode PASS JS + both C++ builds, next checkpoint intact

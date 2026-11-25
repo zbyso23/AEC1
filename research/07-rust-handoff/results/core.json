@@ -1,0 +1,214 @@
+{
+  "checks": 240,
+  "bad": 120,
+  "rows": [
+    {
+      "w": 5,
+      "h": 7,
+      "scene": "flat",
+      "fixed": 24,
+      "adaptive": 24,
+      "raster": 6,
+      "splits": 0
+    },
+    {
+      "w": 5,
+      "h": 7,
+      "scene": "ramp",
+      "fixed": 55,
+      "adaptive": 52,
+      "raster": 24,
+      "splits": 3
+    },
+    {
+      "w": 5,
+      "h": 7,
+      "scene": "mixed",
+      "fixed": 61,
+      "adaptive": 61,
+      "raster": 27,
+      "splits": 0
+    },
+    {
+      "w": 5,
+      "h": 7,
+      "scene": "noise",
+      "fixed": 107,
+      "adaptive": 107,
+      "raster": 50,
+      "splits": 0
+    },
+    {
+      "w": 17,
+      "h": 23,
+      "scene": "flat",
+      "fixed": 25,
+      "adaptive": 37,
+      "raster": 7,
+      "splits": 3
+    },
+    {
+      "w": 17,
+      "h": 23,
+      "scene": "ramp",
+      "fixed": 137,
+      "adaptive": 131,
+      "raster": 39,
+      "splits": 8
+    },
+    {
+      "w": 17,
+      "h": 23,
+      "scene": "mixed",
+      "fixed": 231,
+      "adaptive": 215,
+      "raster": 84,
+      "splits": 7
+    },
+    {
+      "w": 17,
+      "h": 23,
+      "scene": "noise",
+      "fixed": 577,
+      "adaptive": 592,
+      "raster": 470,
+      "splits": 6
+    },
+    {
+      "w": 48,
+      "h": 32,
+      "scene": "flat",
+      "fixed": 30,
+      "adaptive": 38,
+      "raster": 7,
+      "splits": 3
+    },
+    {
+      "w": 48,
+      "h": 32,
+      "scene": "ramp",
+      "fixed": 217,
+      "adaptive": 176,
+      "raster": 47,
+      "splits": 15
+    },
+    {
+      "w": 48,
+      "h": 32,
+      "scene": "mixed",
+      "fixed": 217,
+      "adaptive": 199,
+      "raster": 115,
+      "splits": 11
+    },
+    {
+      "w": 48,
+      "h": 32,
+      "scene": "noise",
+      "fixed": 1340,
+      "adaptive": 1638,
+      "raster": 1188,
+      "splits": 6
+    },
+    {
+      "w": 96,
+      "h": 64,
+      "scene": "flat",
+      "fixed": 34,
+      "adaptive": 42,
+      "raster": 7,
+      "splits": 3
+    },
+    {
+      "w": 96,
+      "h": 64,
+      "scene": "ramp",
+      "fixed": 1555,
+      "adaptive": 961,
+      "raster": 443,
+      "splits": 47
+    },
+    {
+      "w": 96,
+      "h": 64,
+      "scene": "mixed",
+      "fixed": 629,
+      "adaptive": 348,
+      "raster": 278,
+      "splits": 23
+    },
+    {
+      "w": 96,
+      "h": 64,
+      "scene": "noise",
+      "fixed": 4696,
+      "adaptive": 5192,
+      "raster": 3664,
+      "splits": 10
+    },
+    {
+      "w": 63,
+      "h": 35,
+      "scene": "flat",
+      "fixed": 32,
+      "adaptive": 40,
+      "raster": 7,
+      "splits": 3
+    },
+    {
+      "w": 63,
+      "h": 35,
+      "scene": "ramp",
+      "fixed": 464,
+      "adaptive": 308,
+      "raster": 99,
+      "splits": 21
+    },
+    {
+      "w": 63,
+      "h": 35,
+      "scene": "mixed",
+      "fixed": 215,
+      "adaptive": 227,
+      "raster": 151,
+      "splits": 16
+    },
+    {
+      "w": 63,
+      "h": 35,
+      "scene": "noise",
+      "fixed": 2624,
+      "adaptive": 2771,
+      "raster": 2181,
+      "splits": 11
+    }
+  ],
+  "forced": {
+    "parity": 19,
+    "seek": 19,
+    "bytes": 104722
+  },
+  "streams": [
+    {
+      "name": "fade_eco.yclc",
+      "seek": 30,
+      "bad": 6
+    },
+    {
+      "name": "football_eco.yclc",
+      "seek": 19,
+      "bad": 6
+    },
+    {
+      "name": "multi_mosaic_level4.yclb",
+      "seek": 19,
+      "bad": 6
+    },
+    {
+      "name": "cuts_16.ycla",
+      "seek": 30,
+      "bad": 6
+    }
+  ],
+  "gui": true
+}

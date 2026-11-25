@@ -1,0 +1,162 @@
+[
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 1,
+    "bytes": 112212,
+    "psnr": 38.73642021907939,
+    "ssim": 0.9974240460935345
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 2,
+    "bytes": 111712,
+    "psnr": 38.65606313665724,
+    "ssim": 0.997392537884254
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 3,
+    "bytes": 89113,
+    "psnr": 35.853690086578666,
+    "ssim": 0.9948523847491723
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 4,
+    "bytes": 74908,
+    "psnr": 33.65965380997935,
+    "ssim": 0.9915781821393962
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 6,
+    "bytes": 56693,
+    "psnr": 30.144872332624132,
+    "ssim": 0.9805915795280505
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 8,
+    "bytes": 45891,
+    "psnr": 27.702926029710685,
+    "ssim": 0.9661494401470329
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 12,
+    "bytes": 33282,
+    "psnr": 24.14689580085486,
+    "ssim": 0.9253020038495796
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 16,
+    "bytes": 24756,
+    "psnr": 21.3999277757511,
+    "ssim": 0.8535236820193558
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 24,
+    "bytes": 15953,
+    "psnr": 18.550909357042606,
+    "ssim": 0.7121773889324856
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF0",
+    "q": 31,
+    "bytes": 11128,
+    "psnr": 17.024976442369987,
+    "ssim": 0.5780457624356606
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 1,
+    "bytes": 109526,
+    "psnr": 40.21778649669134,
+    "ssim": 0.9984929797552293
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 2,
+    "bytes": 109240,
+    "psnr": 40.160286874438626,
+    "ssim": 0.9984763442192441
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 3,
+    "bytes": 87554,
+    "psnr": 37.43324696485568,
+    "ssim": 0.9970932517113923
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 4,
+    "bytes": 73521,
+    "psnr": 35.04450248071698,
+    "ssim": 0.9948552059179101
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 6,
+    "bytes": 55625,
+    "psnr": 31.390648449788156,
+    "ssim": 0.9876510786480651
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 8,
+    "bytes": 45167,
+    "psnr": 28.83868246264775,
+    "ssim": 0.9774366188740021
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 12,
+    "bytes": 32587,
+    "psnr": 25.007738497189898,
+    "ssim": 0.9453466601733168
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 16,
+    "bytes": 25266,
+    "psnr": 22.37090144880332,
+    "ssim": 0.8954867362964598
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 24,
+    "bytes": 16414,
+    "psnr": 19.11714128153157,
+    "ssim": 0.7753789365135497
+  },
+  {
+    "scene": "multi_mosaic",
+    "codec": "MPEG1 BF2",
+    "q": 31,
+    "bytes": 11381,
+    "psnr": 17.343183142437944,
+    "ssim": 0.6476376390894305
+  }
+]

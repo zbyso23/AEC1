@@ -1,0 +1,317 @@
+[
+  {
+    "stats": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "oldAudio": 5778,
+    "newAudio": 150,
+    "oldDirect": 5564,
+    "chosen": 2,
+    "delta": 0,
+    "oldSNR": 41.16348012973015,
+    "newSNR": 83.82761117353624,
+    "checked": 24,
+    "case": "tone",
+    "atm3": 31579,
+    "atm4_direct": 31365,
+    "atm4": 25951,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.257,
+        "orchestra_direct": 0.177,
+        "orchestra": 0.131
+      },
+      {
+        "orchestra_direct": 0.207,
+        "orchestra": 0.121,
+        "moving": 0.264
+      },
+      {
+        "orchestra": 0.146,
+        "moving": 0.295,
+        "orchestra_direct": 0.207
+      }
+    ],
+    "cpu": {
+      "moving": 0.264,
+      "orchestra_direct": 0.207,
+      "orchestra": 0.131
+    },
+    "repeats_per_run": 80
+  },
+  {
+    "stats": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "oldAudio": 6208,
+    "newAudio": 771,
+    "oldDirect": 5994,
+    "chosen": 2,
+    "delta": 0,
+    "oldSNR": 43.210768394130156,
+    "newSNR": 46.167947346402336,
+    "checked": 24,
+    "case": "engine",
+    "atm3": 32009,
+    "atm4_direct": 31795,
+    "atm4": 26572,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.263,
+        "orchestra_direct": 0.194,
+        "orchestra": 0.192
+      },
+      {
+        "orchestra_direct": 0.194,
+        "orchestra": 0.188,
+        "moving": 0.28
+      },
+      {
+        "orchestra": 0.195,
+        "moving": 0.25,
+        "orchestra_direct": 0.222
+      }
+    ],
+    "cpu": {
+      "moving": 0.263,
+      "orchestra_direct": 0.194,
+      "orchestra": 0.192
+    },
+    "repeats_per_run": 80
+  },
+  {
+    "stats": [
+      0,
+      2,
+      0,
+      0,
+      6
+    ],
+    "oldAudio": 4652,
+    "newAudio": 910,
+    "oldDirect": 4438,
+    "chosen": 2,
+    "delta": 0,
+    "oldSNR": 39.89505281805098,
+    "newSNR": 51.274323036501634,
+    "checked": 24,
+    "case": "loop",
+    "atm3": 30453,
+    "atm4_direct": 30239,
+    "atm4": 26711,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.216,
+        "orchestra_direct": 0.188,
+        "orchestra": 0.088
+      },
+      {
+        "orchestra_direct": 0.173,
+        "orchestra": 0.091,
+        "moving": 0.19
+      },
+      {
+        "orchestra": 0.099,
+        "moving": 0.201,
+        "orchestra_direct": 0.166
+      }
+    ],
+    "cpu": {
+      "moving": 0.201,
+      "orchestra_direct": 0.173,
+      "orchestra": 0.091
+    },
+    "repeats_per_run": 80
+  },
+  {
+    "stats": [
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    "oldAudio": 5422,
+    "newAudio": 3812,
+    "oldDirect": 5208,
+    "chosen": 2,
+    "delta": 0,
+    "oldSNR": 40.0726190228757,
+    "newSNR": 49.32866237147486,
+    "checked": 24,
+    "case": "music",
+    "atm3": 31223,
+    "atm4_direct": 31009,
+    "atm4": 29613,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.233,
+        "orchestra_direct": 0.161,
+        "orchestra": 0.184
+      },
+      {
+        "orchestra_direct": 0.196,
+        "orchestra": 0.18,
+        "moving": 0.251
+      },
+      {
+        "orchestra": 0.202,
+        "moving": 0.223,
+        "orchestra_direct": 0.2
+      }
+    ],
+    "cpu": {
+      "moving": 0.233,
+      "orchestra_direct": 0.196,
+      "orchestra": 0.184
+    },
+    "repeats_per_run": 80
+  },
+  {
+    "stats": [
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    "oldAudio": 5622,
+    "newAudio": 1070,
+    "oldDirect": 5408,
+    "chosen": 2,
+    "delta": 1,
+    "oldSNR": 28.773058430433338,
+    "newSNR": 66.0334568576651,
+    "checked": 24,
+    "case": "two_tone",
+    "atm3": 31423,
+    "atm4_direct": 31209,
+    "atm4": 26871,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.259,
+        "orchestra_direct": 0.216,
+        "orchestra": 0.184
+      },
+      {
+        "orchestra_direct": 0.218,
+        "orchestra": 0.181,
+        "moving": 0.257
+      },
+      {
+        "orchestra": 0.187,
+        "moving": 0.315,
+        "orchestra_direct": 0.203
+      }
+    ],
+    "cpu": {
+      "moving": 0.259,
+      "orchestra_direct": 0.216,
+      "orchestra": 0.184
+    },
+    "repeats_per_run": 80
+  },
+  {
+    "stats": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oldAudio": 40352,
+    "newAudio": 40138,
+    "oldDirect": 40138,
+    "chosen": 0,
+    "delta": 0,
+    "oldSNR": 19.648023497989985,
+    "newSNR": 19.648023497989985,
+    "checked": 24,
+    "case": "noise",
+    "atm3": 66153,
+    "atm4_direct": 65939,
+    "atm4": 65939,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 1.888,
+        "orchestra_direct": 1.404,
+        "orchestra": 1.213
+      },
+      {
+        "orchestra_direct": 1.396,
+        "orchestra": 1.201,
+        "moving": 2.104
+      },
+      {
+        "orchestra": 1.273,
+        "moving": 1.858,
+        "orchestra_direct": 1.252
+      }
+    ],
+    "cpu": {
+      "moving": 1.888,
+      "orchestra_direct": 1.396,
+      "orchestra": 1.213
+    },
+    "repeats_per_run": 4
+  },
+  {
+    "stats": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "oldAudio": 786,
+    "newAudio": 78,
+    "oldDirect": 614,
+    "chosen": 2,
+    "delta": 0,
+    "oldSNR": null,
+    "newSNR": null,
+    "checked": 24,
+    "case": "silence",
+    "atm3": 26587,
+    "atm4_direct": 26415,
+    "atm4": 25879,
+    "max_pcm_error": 0,
+    "runs": [
+      {
+        "moving": 0.142,
+        "orchestra_direct": 0.13,
+        "orchestra": 0.112
+      },
+      {
+        "orchestra_direct": 0.112,
+        "orchestra": 0.091,
+        "moving": 0.102
+      },
+      {
+        "orchestra": 0.094,
+        "moving": 0.1,
+        "orchestra_direct": 0.113
+      }
+    ],
+    "cpu": {
+      "moving": 0.102,
+      "orchestra_direct": 0.113,
+      "orchestra": 0.094
+    },
+    "repeats_per_run": 4
+  }
+]

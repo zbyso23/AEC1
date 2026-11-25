@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "crowd",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 73176,
+    "psnr": 30.07972587930211,
+    "ssim": 0.9294565266117718,
+    "seek": 3,
+    "parity": null,
+    "enc_ms": null,
+    "decode_ms": 48.900000002235174,
+    "magic": "YCL9",
+    "file": "crowd_16.ycl9"
+  }
+]

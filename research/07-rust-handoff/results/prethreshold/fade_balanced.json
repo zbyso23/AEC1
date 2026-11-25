@@ -1,0 +1,123 @@
+{
+  "old": 2111,
+  "bytes": 2064,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 30,
+      "old": 2051,
+      "bytes": 2002,
+      "mode": "spatial-anchor",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 2012,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 2012,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 2012,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 2002,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            5,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 3834,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 3748,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 3490,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "enc": 457.19999999925494,
+  "metric": {
+    "psnr": 39.37095612506059,
+    "de": 1.74667583071264,
+    "temporal": 1.139868224386274
+  },
+  "oldMetric": {
+    "psnr": 39.37095612506059,
+    "de": 1.74667583071264,
+    "temporal": 1.139868224386274
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 9.800000000745058,
+  "newms": 9.799999997019768,
+  "scene": "fade",
+  "magic": "YCLC"
+}

@@ -1,0 +1,78 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "chromium": "Chromium 144.0.7559.96 built on Debian GNU/Linux 13 (trixie)",
+  "dimensions": {
+    "fade": [
+      96,
+      64,
+      30
+    ],
+    "pan": [
+      96,
+      64,
+      30
+    ],
+    "repeat": [
+      96,
+      64,
+      30
+    ],
+    "photo_pan": [
+      96,
+      64,
+      30
+    ],
+    "cuts": [
+      96,
+      64,
+      30
+    ],
+    "overlay": [
+      96,
+      64,
+      30
+    ],
+    "translate": [
+      96,
+      64,
+      30
+    ],
+    "photo_cut": [
+      96,
+      64,
+      30
+    ],
+    "football": [
+      128,
+      96,
+      19
+    ],
+    "crowd_mono": [
+      128,
+      96,
+      19
+    ],
+    "crowd_color": [
+      128,
+      96,
+      19
+    ],
+    "crowd": [
+      128,
+      96,
+      19
+    ],
+    "multi_mosaic": [
+      96,
+      64,
+      19
+    ],
+    "earth_clip": [
+      320,
+      180,
+      30
+    ]
+  },
+  "fps": 30
+}

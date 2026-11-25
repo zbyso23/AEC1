@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "pan",
+    "codec": "AEC",
+    "q": 16,
+    "level": 0,
+    "bytes": 19411,
+    "psnr": 43.02241022586941,
+    "ssim": 0.9976502489034829,
+    "seek": 3,
+    "parity": 30,
+    "enc_ms": 13017,
+    "decode_ms": 35.5,
+    "magic": "YCL9",
+    "file": "pan_q16.ycl9"
+  }
+]

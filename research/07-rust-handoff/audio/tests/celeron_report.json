@@ -1,0 +1,26 @@
+[
+  {
+    "case": "320x180_2ch",
+    "bytes": 392580,
+    "pcm_max_abs": 0.0,
+    "stats": "frames verified=108 packet capacity=392136 coeff+scratch+rgb=864000",
+    "csv": "stage,count,p50_ms,p95_ms,sum_ms\npacket_io_crc,18,0.464302,0.917367,9.191597\nentropy,108,0.533644,0.657315,59.640740\ninverse,108,0.178972,0.251389,20.844128\nreference_frame,108,0.893171,1.180353,102.392612\naudio_bridge,18,0.168578,0.520665,3.461243\npcm,18,0.216197,0.314832,4.065456\n",
+    "run": "media_ms=12000.000 wall_ms=321.258 cpu_ms=321.171 single_core_realtime_pct=2.676 wall_realtime_factor=37.353 checksum=60477216480"
+  },
+  {
+    "case": "640x360_2ch",
+    "bytes": 3771437,
+    "pcm_max_abs": 0.0,
+    "stats": "frames verified=108 packet capacity=3771130 coeff+scratch+rgb=2597888",
+    "csv": "stage,count,p50_ms,p95_ms,sum_ms\npacket_io_crc,18,4.851362,10.907363,96.644118\nentropy,108,8.765528,10.777672,978.632674\ninverse,108,1.194313,1.915442,140.482346\nreference_frame,108,9.792185,12.283284,1087.798600\naudio_bridge,18,0.182067,0.523699,3.883581\npcm,18,0.228746,1.499952,5.894391\n",
+    "run": "media_ms=12000.000 wall_ms=3844.029 cpu_ms=3829.115 single_core_realtime_pct=31.909 wall_realtime_factor=3.122 checksum=60477214740"
+  },
+  {
+    "case": "64x48_1ch",
+    "bytes": 59511,
+    "pcm_max_abs": 0.0,
+    "stats": "frames verified=108 packet capacity=59332 coeff+scratch+rgb=46080",
+    "csv": "stage,count,p50_ms,p95_ms,sum_ms\npacket_io_crc,18,0.069612,0.227043,1.604915\nentropy,108,0.070374,0.151313,9.356593\ninverse,108,0.012218,0.026949,1.458814\nreference_frame,108,0.073738,0.161667,9.558280\naudio_bridge,18,0.111644,0.213113,2.302539\npcm,18,0.131223,0.289225,2.824327\n",
+    "run": "media_ms=12000.000 wall_ms=58.663 cpu_ms=58.664 single_core_realtime_pct=0.489 wall_realtime_factor=204.558 checksum=60545193120"
+  }
+]

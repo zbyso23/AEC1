@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "photo_pan",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 9593,
+    "psnr": 35.09856483223524,
+    "ssim": 0.975382818954342,
+    "seek": 3,
+    "parity": null,
+    "enc_ms": null,
+    "decode_ms": 19.199999999254942,
+    "magic": "YCL9",
+    "file": "photo_pan_16.ycl9"
+  }
+]

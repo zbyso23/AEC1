@@ -1,0 +1,19 @@
+from pathlib import Path
+import json,base64,sys
+from playwright.sync_api import sync_playwright
+R=Path(__file__).resolve().parents[1]; B=Path(sys.argv[1]) if len(sys.argv)>1 else R/'inputs'; enc=lambda b:base64.b64encode(b).decode()
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);pg=b.new_page(accept_downloads=True);errs=[];pg.on('pageerror',lambda e:errs.append(str(e)));pg.set_content((R/'lab.html').read_text(),wait_until='load')
+ result=pg.evaluate('''()=>{let checks=0,bad=0,rows=[];function reject(fn){try{fn()}catch(e){bad++;return}throw Error('malformed accepted')}for(let [w,h] of [[5,7],[17,23],[48,32],[96,64],[63,35]])for(let scene of ['flat','ramp','mixed','noise']){let src=Uint8Array.from({length:w*h},(_,i)=>{let x=i%w,y=Math.floor(i/w);return scene==='flat'?100:scene==='ramp'?32+((x*2+y*2)%180):scene==='mixed'?(x<w/2?48+Math.floor(y/3):((x>>2)+(y>>2))%2?210:40):((i*137+i*i*31)>>>0)&255});for(let q of [1,8,16]){let a=tgPlane(src,w,h,q,null,false,true),c=tgPlane(src,w,h,q,null,true,true),r=tgRaster(src,w,h);for(let v of [a,c,r]){let z=tgReadPlane(v.b,w,h);if(!u11eq(z,v.out)||q===1&&!u11eq(z,src))throw Error('plane mismatch');checks++}if(q===1)rows.push({w,h,scene,fixed:a.b.length,adaptive:c.b.length,raster:r.b.length,splits:c.splits});let v=c.b.slice();v[0]=255;reject(()=>tgReadPlane(v,w,h));let badmap=xcat([Uint8Array.of(1),mmLen(Uint8Array.of(99)),mmLen(new Uint8Array())]);reject(()=>tgReadPlane(badmap,w,h));let prev=src.slice(),target=Uint8Array.from(src,(v,i)=>src[Math.min(src.length-1,i+1)]),t=tgPlane(target,w,h,q,prev,true,true);if(!u11eq(tgReadPlane(t.b,w,h,prev),t.out))throw Error('temporal');checks++}}return {checks,bad,rows}}''')
+ # forced adaptive temporal group; use existing metadata, ensure all previous references decoded correctly
+ path=B/'fixtures/football_16.ycl9'; a=enc(path.read_bytes()); more=pg.evaluate('''s=>{let a=Uint8Array.from(atob(s),c=>c.charCodeAt(0)),f=ndParse(a),e=f.entries[0],base=ndGroup(f,0),parts=[Uint8Array.of(13)],expected=[],prev=null;for(let i=0;i<e.n;i++){let v=tgFrame(base[i],f.w,f.h,1,prev,true,true);prev=v.out;expected.push(prev);parts.push(mmLen(v.b))}let g=xcat(parts),v=tgEnvelope(a,f,[g]),d=tgParse(v),out=tgGroup(d,0);let parity=0,seek=0;for(let i=0;i<e.n;i++){if(!out[i].every((p,c)=>u11eq(p,base[i][c])))throw Error('exact');parity++;if(!u11eq(tgSeek(d,i).rgb,clRender(base[i],f.w,f.h,1)))throw Error('seek');seek++}return {parity,seek,bytes:v.length,stream:btoa(Array.from(v,x=>String.fromCharCode(x)).join(''))}}''',a)
+ (R/'fixtures'/'forced_temporal.yclc').write_bytes(base64.b64decode(more.pop('stream')));result['forced']=more
+ # verify YCLB fallback + real YCLC streams, including every frame and corruption
+ paths=[R/'fixtures/fade_eco.yclc',R/'fixtures/football_eco.yclc',B/'fixtures/multi_mosaic_level4.yclb',B/'fixtures/cuts_16.ycla'];result['streams']=[]
+ for path in paths:
+  v=pg.evaluate('''s=>{let a=Uint8Array.from(atob(s),c=>c.charCodeAt(0)),f=tgDecode(a),seek=0,bad=0;for(let i=0;i<f.n;i++){if(!u11eq(tgSeek(f,i).rgb,f.frames[i]))throw Error('seek');seek++}for(let at of [0,8,32,36,f.entries[0].o+1,a.length-1]){let b=a.slice();b[at]^=255;try{tgDecode(b)}catch(e){bad++;continue}throw Error('corruption accepted '+at)}return {seek,bad}}''',enc(path.read_bytes()));result['streams'].append({'name':path.name,**v})
+ pg.locator('#tgOpen').set_input_files(str(R/'fixtures/fade_eco.yclc'));pg.wait_for_function("document.querySelector('#tgStatus').textContent.includes('frames')");assert not pg.locator('#tgSave').is_disabled();
+ with pg.expect_download() as dl:pg.locator('#tgSave').click()
+ assert Path(dl.value.path()).read_bytes()==(R/'fixtures/fade_eco.yclc').read_bytes();result['gui']=True
+ assert not errs,errs;b.close()
+(R/'results/core.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))

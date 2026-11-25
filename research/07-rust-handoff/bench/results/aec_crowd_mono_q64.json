@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "crowd_mono",
+    "codec": "AEC",
+    "q": 64,
+    "level": 0,
+    "bytes": 33303,
+    "psnr": 33.54950388812702,
+    "ssim": 0.936035268658479,
+    "seek": 3,
+    "parity": 19,
+    "enc_ms": 9260.400000002235,
+    "decode_ms": 27,
+    "magic": "YCL9",
+    "file": "crowd_mono_q64.ycl9"
+  }
+]

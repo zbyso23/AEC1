@@ -1,0 +1,16 @@
+[
+  {
+    "scene": "earth_clip",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 40323,
+    "psnr": 40.80676191233239,
+    "ssim": 0.9692196099408699,
+    "parity": 30,
+    "seek": 3,
+    "magic": "YCL9",
+    "file": "earth_repack_q32.ycl9",
+    "method": "YCL5 existing bitstream lossless YCL9/YCLA repack, not full reencode"
+  }
+]

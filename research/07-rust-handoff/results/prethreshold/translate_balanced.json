@@ -1,0 +1,123 @@
+{
+  "old": 3086,
+  "bytes": 3086,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 30,
+      "old": 3026,
+      "bytes": 3026,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 4990,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 4990,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 4990,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 4494,
+          "ok": false,
+          "q": 16,
+          "splits": 12,
+          "modes": [
+            0,
+            4,
+            0,
+            9,
+            10,
+            12,
+            4,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 3834,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 3748,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 3490,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "enc": 597.5,
+  "metric": {
+    "psnr": 46.202738650699246,
+    "de": 1.0296574722627052,
+    "temporal": 1.222325197437339
+  },
+  "oldMetric": {
+    "psnr": 46.202738650699246,
+    "de": 1.0296574722627052,
+    "temporal": 1.222325197437339
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 25.699999999254942,
+  "newms": 24.600000001490116,
+  "scene": "translate",
+  "magic": "YCL9"
+}

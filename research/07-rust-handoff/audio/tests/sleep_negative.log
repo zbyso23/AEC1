@@ -1,0 +1,5 @@
+media_ms=133.333 wall_ms=0.911 cpu_ms=0.909 single_core_realtime_pct=0.682 wall_realtime_factor=146.350 checksum=474 tiles=768 modes=4,0,0,0
+{'old': 39943, 'new': 39963, 'modes': [4, 0, 0, 0]}
+reject first skip
+reject bad opcode
+reject bad map mode

@@ -1,0 +1,162 @@
+[
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 1,
+    "bytes": 66603,
+    "psnr": 39.70749196769455,
+    "ssim": 0.9855046731934237
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 2,
+    "bytes": 66678,
+    "psnr": 39.70887750230287,
+    "ssim": 0.9855298258027103
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 3,
+    "bytes": 45307,
+    "psnr": 37.59725165992804,
+    "ssim": 0.9737986292772801
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 4,
+    "bytes": 34241,
+    "psnr": 35.998516253851804,
+    "ssim": 0.9612319896801683
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 6,
+    "bytes": 21320,
+    "psnr": 33.32685692950429,
+    "ssim": 0.9257229476964149
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 8,
+    "bytes": 14814,
+    "psnr": 31.694068891972794,
+    "ssim": 0.8923116113901297
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 12,
+    "bytes": 8135,
+    "psnr": 29.496703284585905,
+    "ssim": 0.828846692241371
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 16,
+    "bytes": 5204,
+    "psnr": 28.110357476075567,
+    "ssim": 0.7482183057864112
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 24,
+    "bytes": 2939,
+    "psnr": 26.712891289353934,
+    "ssim": 0.6654389132421137
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF0",
+    "q": 31,
+    "bytes": 2276,
+    "psnr": 25.90804368647175,
+    "ssim": 0.6238105950685952
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 1,
+    "bytes": 67382,
+    "psnr": 39.89453525122662,
+    "ssim": 0.985936259492478
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 2,
+    "bytes": 67409,
+    "psnr": 39.88818984428298,
+    "ssim": 0.9859364381411847
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 3,
+    "bytes": 46112,
+    "psnr": 37.68480685629176,
+    "ssim": 0.9742760984268904
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 4,
+    "bytes": 34826,
+    "psnr": 36.12545707555189,
+    "ssim": 0.9619773894200344
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 6,
+    "bytes": 21812,
+    "psnr": 33.51654130389774,
+    "ssim": 0.9285217146327301
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 8,
+    "bytes": 15261,
+    "psnr": 31.86415412680155,
+    "ssim": 0.8947708437813473
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 12,
+    "bytes": 8574,
+    "psnr": 29.72903156188327,
+    "ssim": 0.8341023739136441
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 16,
+    "bytes": 5646,
+    "psnr": 28.34771989862833,
+    "ssim": 0.7553827621344825
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 24,
+    "bytes": 3357,
+    "psnr": 26.95218320763304,
+    "ssim": 0.6715795220781596
+  },
+  {
+    "scene": "crowd_mono",
+    "codec": "MPEG1 BF2",
+    "q": 31,
+    "bytes": 2734,
+    "psnr": 26.18667303346465,
+    "ssim": 0.6305495927439504
+  }
+]

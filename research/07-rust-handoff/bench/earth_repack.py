@@ -1,0 +1,6 @@
+from benchmark import *
+from playwright.sync_api import sync_playwright
+name='earth_clip';w,h,n=D[name];src=(R/'sources'/f'{name}.rgb').read_bytes();old=(R/'fixtures/earth_clip_q32.ycl5').read_bytes()
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);pg=b.new_page();pg.set_content((R/'lab.html').read_text(),wait_until='load');r=pg.evaluate('''s=>{let enc=a=>btoa(Array.from(a,x=>String.fromCharCode(x)).join('')),a=Uint8Array.from(atob(s),c=>c.charCodeAt(0)),d=mmDecode(a),v=a.slice();v[3]=56;v.set(xu32(e7crc(v.subarray(0,32))),32);let e=miRepack(shRepack(v).a,true),z=ndDecode(e.a);if(!z.frames.every((x,i)=>u11eq(x,d.frames[i])))throw Error('parity');let seek=0;for(let i of [0,15,29]){if(!u11eq(ndSeek(z,i).rgb,z.frames[i]))throw Error('seek');seek++}return {stream:enc(e.a),rgb:enc(xcat(z.frames)),parity:z.frames.length,seek,magic:String.fromCharCode(...e.a.slice(0,4))}}''',b64(old));b.close()
+a=un(r.pop('stream'));out=un(r.pop('rgb'));row={'scene':name,'codec':'AEC','q':32,'level':0,'bytes':len(a),**metric(src,out,w,h,n),**r,'file':'earth_repack_q32.'+r['magic'].lower(),'method':'YCL5 existing bitstream lossless YCL9/YCLA repack, not full reencode'};(R/'fixtures'/row['file']).write_bytes(a);(R/'results/aec_earth_clip_repack.json').write_text(json.dumps([row],indent=2));print(row)

@@ -1,0 +1,102 @@
+{
+  "old": 64439,
+  "bytes": 64439,
+  "profile": "eco",
+  "stats": [
+    {
+      "start": 0,
+      "n": 19,
+      "old": 64379,
+      "bytes": 64379,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 64789,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 64626,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            8,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 64588,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            12,
+            2,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 64532,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            11,
+            3,
+            6,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "enc": 540.5,
+  "metric": {
+    "psnr": 30.180992675201107,
+    "de": 8.333186737486479,
+    "temporal": 8.653238353986264
+  },
+  "oldMetric": {
+    "psnr": 30.180992675201107,
+    "de": 8.333186737486479,
+    "temporal": 8.653238353986264
+  },
+  "parity": 19,
+  "exactOld": 19,
+  "seek": 3,
+  "oldms": 50.30000000074506,
+  "newms": 38.099999997764826,
+  "scene": "crowd_color",
+  "magic": "YCL9"
+}

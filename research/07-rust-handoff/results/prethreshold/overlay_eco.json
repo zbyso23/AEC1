@@ -1,0 +1,51 @@
+{
+  "old": 5969,
+  "bytes": 5936,
+  "profile": "eco",
+  "stats": [
+    {
+      "start": 0,
+      "n": 30,
+      "old": 5909,
+      "bytes": 5874,
+      "mode": "spatial-anchor",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 5874,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "enc": 84.89999999850988,
+  "metric": {
+    "psnr": 42.352875540218015,
+    "de": 1.6617407305557077,
+    "temporal": 1.4748487547465314
+  },
+  "oldMetric": {
+    "psnr": 42.352875540218015,
+    "de": 1.6617407305557077,
+    "temporal": 1.4748487547465314
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 15.300000000745058,
+  "newms": 15.399999998509884,
+  "scene": "overlay",
+  "magic": "YCLC"
+}

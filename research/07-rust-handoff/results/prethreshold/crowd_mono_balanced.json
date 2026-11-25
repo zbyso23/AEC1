@@ -1,0 +1,123 @@
+{
+  "old": 53057,
+  "bytes": 52989,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 19,
+      "old": 52997,
+      "bytes": 52927,
+      "mode": "spatial-anchor",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 52933,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            3,
+            0,
+            3,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 52933,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            3,
+            0,
+            3,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 52930,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            3,
+            0,
+            3,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 52927,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            3,
+            0,
+            3,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 52961,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 55993,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 53855,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "enc": 5081.099999997765,
+  "metric": {
+    "psnr": 39.436450268650326,
+    "de": 2.148661139495213,
+    "temporal": 2.7657307122155412
+  },
+  "oldMetric": {
+    "psnr": 39.436450268650326,
+    "de": 2.148661139495213,
+    "temporal": 2.7657307122155412
+  },
+  "parity": 19,
+  "exactOld": 19,
+  "seek": 3,
+  "oldms": 27.800000000745058,
+  "newms": 26.199999999254942,
+  "scene": "crowd_mono",
+  "magic": "YCLC"
+}

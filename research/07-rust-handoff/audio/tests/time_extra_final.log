@@ -1,0 +1,4 @@
+64x48 fps=12 frames=13 samples=52000 channels=2 checkpoints=5 PASS 13 frames, 5 checkpoints (audio transport only)
+native: 13 pixel-exact frames, 5 byte-exact audio transports, corrupt checkpoint rejected and later checkpoint readable
+BENCH [{"step": 3, "bytes": 514390, "checkpoints": 12, "index": 336, "p50": 10.200000001117587, "p95": 17}, {"step": 6, "bytes": 511643, "checkpoints": 6, "index": 192, "p50": 14.799999998882413, "p95": 16.5}, {"step": 12, "bytes": 509673, "checkpoints": 3, "index": 120, "p50": 26.800000000745058, "p95": 36.5}]
+import ATM1 165848 B | 160×96 12 fps | audio 1 ch | 3 independent checkpoints | index 120 B

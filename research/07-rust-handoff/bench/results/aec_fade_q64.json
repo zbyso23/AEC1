@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "fade",
+    "codec": "AEC",
+    "q": 64,
+    "level": 0,
+    "bytes": 6865,
+    "psnr": 33.727204094623346,
+    "ssim": 0.942733168378274,
+    "seek": 3,
+    "parity": 30,
+    "enc_ms": 1413.199999999255,
+    "decode_ms": 17.400000002235174,
+    "magic": "YCL9",
+    "file": "fade_q64.ycl9"
+  }
+]

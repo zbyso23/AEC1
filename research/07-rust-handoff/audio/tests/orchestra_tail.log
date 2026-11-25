@@ -1,0 +1,8 @@
+case noise
+{"stats": [2, 0, 0, 0, 0], "oldAudio": 40352, "newAudio": 40138, "oldDirect": 40138, "chosen": 0, "delta": 0, "oldSNR": 19.648023497989985, "newSNR": 19.648023497989985, "checked": 24, "case": "noise", "atm3": 66153, "atm4_direct": 65939, "atm4": 65939, "max_pcm_error": 0, "runs": [{"moving": 1.888, "orchestra_direct": 1.404, "orchestra": 1.213}, {"orchestra_direct": 1.396, "orchestra": 1.201, "moving": 2.104}, {"orchestra": 1.273, "moving": 1.858, "orchestra_direct": 1.252}], "cpu": {"moving": 1.888, "orchestra_direct": 1.396, "orchestra": 1.213}}
+case silence
+{"stats": [0, 2, 0, 0, 0], "oldAudio": 786, "newAudio": 78, "oldDirect": 614, "chosen": 2, "delta": 0, "oldSNR": -Infinity, "newSNR": -Infinity, "checked": 24, "case": "silence", "atm3": 26587, "atm4_direct": 26415, "atm4": 25879, "max_pcm_error": 0, "runs": [{"moving": 0.142, "orchestra_direct": 0.13, "orchestra": 0.112}, {"orchestra_direct": 0.112, "orchestra": 0.091, "moving": 0.102}, {"orchestra": 0.094, "moving": 0.1, "orchestra_direct": 0.113}], "cpu": {"moving": 0.102, "orchestra_direct": 0.113, "orchestra": 0.094}}
+opcode 0 0.0
+opcode 1 0.0
+opcode 2 0.0
+UI PASS

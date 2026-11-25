@@ -1,0 +1,10 @@
+fade eco 2111 2111 YCL9 0.63
+fade balanced 2111 2111 YCL9 0.71
+pan eco 9607 9607 YCL9 0.96
+pan balanced 9607 9607 YCL9 1.34
+overlay eco 5969 5969 YCL9 0.56
+overlay balanced 5969 5969 YCL9 0.82
+cuts eco 4960 4960 YCLA 0.42
+cuts balanced 4960 4960 YCLA 0.86
+translate eco 3086 3086 YCL9 0.84
+translate balanced 3086 3086 YCL9 1.04

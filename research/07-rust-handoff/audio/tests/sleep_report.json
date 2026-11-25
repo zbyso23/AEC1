@@ -1,0 +1,118 @@
+[
+  {
+    "stats": [
+      2,
+      10,
+      0,
+      0
+    ],
+    "tiles": 7200,
+    "total": 43200,
+    "checked": 12,
+    "case": "static",
+    "old_bytes": 1067662,
+    "new_bytes": 181192,
+    "native_frames": 12,
+    "runs": [
+      {
+        "celeron": "media_ms=16000.000 wall_ms=1349.669 cpu_ms=1346.655 single_core_realtime_pct=8.417 wall_realtime_factor=11.855 checksum=79991566280",
+        "sleeping": "media_ms=16000.000 wall_ms=253.233 cpu_ms=247.947 single_core_realtime_pct=1.550 wall_realtime_factor=63.183 checksum=79991566280 tiles=288000 modes=80,400,0,0"
+      },
+      {
+        "sleeping": "media_ms=16000.000 wall_ms=268.545 cpu_ms=268.038 single_core_realtime_pct=1.675 wall_realtime_factor=59.580 checksum=79991566280 tiles=288000 modes=80,400,0,0",
+        "celeron": "media_ms=16000.000 wall_ms=1370.644 cpu_ms=1365.762 single_core_realtime_pct=8.536 wall_realtime_factor=11.673 checksum=79991566280"
+      },
+      {
+        "celeron": "media_ms=16000.000 wall_ms=1402.369 cpu_ms=1398.728 single_core_realtime_pct=8.742 wall_realtime_factor=11.409 checksum=79991566280",
+        "sleeping": "media_ms=16000.000 wall_ms=267.417 cpu_ms=267.004 single_core_realtime_pct=1.669 wall_realtime_factor=59.832 checksum=79991566280 tiles=288000 modes=80,400,0,0"
+      }
+    ]
+  },
+  {
+    "stats": [
+      2,
+      0,
+      10,
+      0
+    ],
+    "tiles": 8117,
+    "total": 43200,
+    "checked": 12,
+    "case": "cartoon",
+    "old_bytes": 391922,
+    "new_bytes": 93156,
+    "native_frames": 12,
+    "runs": [
+      {
+        "celeron": "media_ms=16000.000 wall_ms=445.117 cpu_ms=444.188 single_core_realtime_pct=2.776 wall_realtime_factor=35.946 checksum=79991568720",
+        "sleeping": "media_ms=16000.000 wall_ms=133.008 cpu_ms=132.858 single_core_realtime_pct=0.830 wall_realtime_factor=120.294 checksum=79991568720 tiles=324680 modes=80,0,400,0"
+      },
+      {
+        "sleeping": "media_ms=16000.000 wall_ms=120.520 cpu_ms=120.262 single_core_realtime_pct=0.752 wall_realtime_factor=132.759 checksum=79991568720 tiles=324680 modes=80,0,400,0",
+        "celeron": "media_ms=16000.000 wall_ms=413.774 cpu_ms=413.728 single_core_realtime_pct=2.586 wall_realtime_factor=38.668 checksum=79991568720"
+      },
+      {
+        "celeron": "media_ms=16000.000 wall_ms=423.021 cpu_ms=422.711 single_core_realtime_pct=2.642 wall_realtime_factor=37.823 checksum=79991568720",
+        "sleeping": "media_ms=16000.000 wall_ms=131.176 cpu_ms=131.120 single_core_realtime_pct=0.820 wall_realtime_factor=121.974 checksum=79991568720 tiles=324680 modes=80,0,400,0"
+      }
+    ]
+  },
+  {
+    "stats": [
+      2,
+      0,
+      0,
+      10
+    ],
+    "tiles": 7650,
+    "total": 43200,
+    "checked": 12,
+    "case": "shift",
+    "old_bytes": 1064013,
+    "new_bytes": 191551,
+    "native_frames": 12,
+    "runs": [
+      {
+        "celeron": "media_ms=16000.000 wall_ms=1384.833 cpu_ms=1380.297 single_core_realtime_pct=8.627 wall_realtime_factor=11.554 checksum=74280",
+        "sleeping": "media_ms=16000.000 wall_ms=254.345 cpu_ms=254.348 single_core_realtime_pct=1.590 wall_realtime_factor=62.907 checksum=74280 tiles=306000 modes=80,0,0,400"
+      },
+      {
+        "sleeping": "media_ms=16000.000 wall_ms=236.372 cpu_ms=236.376 single_core_realtime_pct=1.477 wall_realtime_factor=67.690 checksum=74280 tiles=306000 modes=80,0,0,400",
+        "celeron": "media_ms=16000.000 wall_ms=1313.210 cpu_ms=1313.073 single_core_realtime_pct=8.207 wall_realtime_factor=12.184 checksum=74280"
+      },
+      {
+        "celeron": "media_ms=16000.000 wall_ms=1334.968 cpu_ms=1331.209 single_core_realtime_pct=8.320 wall_realtime_factor=11.985 checksum=74280",
+        "sleeping": "media_ms=16000.000 wall_ms=263.592 cpu_ms=263.579 single_core_realtime_pct=1.647 wall_realtime_factor=60.700 checksum=74280 tiles=306000 modes=80,0,0,400"
+      }
+    ]
+  },
+  {
+    "stats": [
+      1,
+      0,
+      5,
+      0
+    ],
+    "tiles": 57935,
+    "total": 86400,
+    "checked": 6,
+    "case": "dense",
+    "old_bytes": 1885308,
+    "new_bytes": 1332827,
+    "native_frames": 6,
+    "runs": [
+      {
+        "celeron": "media_ms=3000.000 wall_ms=966.115 cpu_ms=965.800 single_core_realtime_pct=32.193 wall_realtime_factor=3.105 checksum=14998418685",
+        "sleeping": "media_ms=3000.000 wall_ms=688.828 cpu_ms=688.362 single_core_realtime_pct=22.945 wall_realtime_factor=4.355 checksum=14998418685 tiles=869025 modes=15,0,75,0"
+      },
+      {
+        "sleeping": "media_ms=3000.000 wall_ms=643.926 cpu_ms=638.727 single_core_realtime_pct=21.291 wall_realtime_factor=4.659 checksum=14998418685 tiles=869025 modes=15,0,75,0",
+        "celeron": "media_ms=3000.000 wall_ms=1024.515 cpu_ms=1024.066 single_core_realtime_pct=34.136 wall_realtime_factor=2.928 checksum=14998418685"
+      },
+      {
+        "celeron": "media_ms=3000.000 wall_ms=1037.121 cpu_ms=1030.773 single_core_realtime_pct=34.359 wall_realtime_factor=2.893 checksum=14998418685",
+        "sleeping": "media_ms=3000.000 wall_ms=659.992 cpu_ms=659.495 single_core_realtime_pct=21.983 wall_realtime_factor=4.546 checksum=14998418685 tiles=869025 modes=15,0,75,0"
+      }
+    ]
+  }
+]

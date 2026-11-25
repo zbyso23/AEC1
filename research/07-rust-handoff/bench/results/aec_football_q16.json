@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "football",
+    "codec": "AEC",
+    "q": 16,
+    "level": 0,
+    "bytes": 37845,
+    "psnr": 30.27602948016202,
+    "ssim": 0.9468042186794728,
+    "seek": 3,
+    "parity": 19,
+    "enc_ms": 10925.599999997765,
+    "decode_ms": 34.69999999925494,
+    "magic": "YCL9",
+    "file": "football_q16.ycl9"
+  }
+]

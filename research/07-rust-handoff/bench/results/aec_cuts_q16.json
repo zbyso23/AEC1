@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "cuts",
+    "codec": "AEC",
+    "q": 16,
+    "level": 0,
+    "bytes": 10236,
+    "psnr": 45.03989682009564,
+    "ssim": 0.998341705334398,
+    "seek": 3,
+    "parity": 30,
+    "enc_ms": 3900.400000002235,
+    "decode_ms": 20.799999997019768,
+    "magic": "YCL9",
+    "file": "cuts_q16.ycl9"
+  }
+]

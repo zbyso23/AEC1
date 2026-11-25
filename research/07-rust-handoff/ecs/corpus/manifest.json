@@ -1,0 +1,2370 @@
+{
+  "source_html": "Autoencoder_2_9_2_SoundOfMathematics_20261125165427.html",
+  "source_sha256": "301e0d9be2e316edbaa1c075a8144e9b5d5dc7f883fb9aa9d1b141544e6096a6",
+  "format": "signed int16 little endian, no header",
+  "huf": "AEC e7encode(cPack(q)) except AP91 original main/extra blocks",
+  "datasets": [
+    {
+      "name": "mdct_music_main",
+      "layer": "main",
+      "source": "music",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 96892,
+      "raw_bytes": 204800,
+      "huf_bytes": 5390,
+      "sha256": "884258d8cac2be14f189d16921ab61e3cd2b8bb7e571eaab5aa1979392353874",
+      "huf_sha256": "d905e09ccda8f446c4d5461d1e565139aa35d2ae4ce554f1fc9b71ff3e7a3096",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_music_extra",
+      "layer": "extra",
+      "source": "music",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 89454,
+      "raw_bytes": 204800,
+      "huf_bytes": 6033,
+      "sha256": "98de7c531a2beae5e066ba81e91336e7522480e850bd2609d101597a311e0267",
+      "huf_sha256": "d9392c2ad6d5b9480b789ce20d9d629cd42e29705afc09fbc7806a19819777ac",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_transient_main",
+      "layer": "main",
+      "source": "transient",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 89685,
+      "raw_bytes": 204800,
+      "huf_bytes": 8052,
+      "sha256": "fec780e83988fa4318711127ba38c9ed4a69179f55133b94e588f1203c8e1d9d",
+      "huf_sha256": "9fc7cd48d70e41ad25d9875f3eee9dd751c66f886182ad7a7131d118e84326b1",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_transient_extra",
+      "layer": "extra",
+      "source": "transient",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 76839,
+      "raw_bytes": 204800,
+      "huf_bytes": 14073,
+      "sha256": "78448a03d43494a6f9a3262dba074975e6d023c87800b8a296a72a6e7c975785",
+      "huf_sha256": "91ecf07cb419b976026c790c0e0df47aa89dbe848f6951e6dfbb4175bf1b4093",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_tone_main",
+      "layer": "main",
+      "source": "tone",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 95609,
+      "raw_bytes": 204800,
+      "huf_bytes": 5831,
+      "sha256": "ab0ed0997588b950e1a0d9d969937f0975b9805910824804f5be67e7eff50c14",
+      "huf_sha256": "5c375c931a8bf1303236a7333b90ef6576ae0dca44a0a3e2d697abf9fa2f7195",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_tone_extra",
+      "layer": "extra",
+      "source": "tone",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 91059,
+      "raw_bytes": 204800,
+      "huf_bytes": 6341,
+      "sha256": "d3e8e62ad8b4963a8ccb9e35bc754610a7bff7a24d42968ebb3b2e831d3c510a",
+      "huf_sha256": "ec4c615255e05746267cc3789f8d869e0a86e9c5a2297821fc0f9fd88c0a54db",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_burst_main",
+      "layer": "main",
+      "source": "burst",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 94269,
+      "raw_bytes": 204800,
+      "huf_bytes": 5518,
+      "sha256": "f7d42ee9c9b144619fc1833d9375c96e19ee876835b705fe01f003648663f511",
+      "huf_sha256": "1369d4e8eadce59c38cff02e70216e44195147a0d7d1fc788e4cf5fded1a3b3f",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_burst_extra",
+      "layer": "extra",
+      "source": "burst",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 86961,
+      "raw_bytes": 204800,
+      "huf_bytes": 8663,
+      "sha256": "6fad33ebc986d54b5f529a827bfbaf86c991ea1598399e5586bf148ee9720dab",
+      "huf_sha256": "d67b9b98c3f0cfc9b88a9b88d6bc0f9eba075c7c6f8b67fabcd5f54f8911b58c",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_masktest_main",
+      "layer": "main",
+      "source": "masktest",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 95175,
+      "raw_bytes": 204800,
+      "huf_bytes": 5823,
+      "sha256": "64233a41abe79a544e0aa5fe246e3a86ce341b455329ad8a383f76d7339eea70",
+      "huf_sha256": "5caa07191c958f3bb6e9ecd400e5b247a628c389f34cb9fe07a9531f742852ce",
+      "duplicate_of": null
+    },
+    {
+      "name": "mdct_masktest_extra",
+      "layer": "extra",
+      "source": "masktest",
+      "branch": "AP91",
+      "period_blocks": 4,
+      "required_main": true,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 90716,
+      "raw_bytes": 204800,
+      "huf_bytes": 6885,
+      "sha256": "ee7da82905c2879a0c2ec77af7c81ac7f761a35bb91bd37053781d608024c223",
+      "huf_sha256": "cf43547fadbc048107f6352fcd9dc7542d0cbbf35c606063c70d7429cac1217a",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_pure_program_0_main",
+      "layer": "main",
+      "source": "pure",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_pure_program_0_extra",
+      "layer": "extra",
+      "source": "pure",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_pure_auto_0_main",
+      "layer": "main",
+      "source": "pure",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_pure_auto_0_extra",
+      "layer": "extra",
+      "source": "pure",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_harm_program_0_main",
+      "layer": "main",
+      "source": "harm",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_harm_program_0_extra",
+      "layer": "extra",
+      "source": "harm",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102320,
+      "raw_bytes": 204800,
+      "huf_bytes": 138,
+      "sha256": "5529af6c6af7277560a6b060c8e35833487852f6d928fb519aa780817982eff2",
+      "huf_sha256": "77d23105c8e5e0382d0fe23951273e5c4fd0c6b7b1490ad5d2045b4f7d587cb4",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_harm_auto_0_main",
+      "layer": "main",
+      "source": "harm",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_harm_auto_0_extra",
+      "layer": "extra",
+      "source": "harm",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102320,
+      "raw_bytes": 204800,
+      "huf_bytes": 138,
+      "sha256": "5529af6c6af7277560a6b060c8e35833487852f6d928fb519aa780817982eff2",
+      "huf_sha256": "77d23105c8e5e0382d0fe23951273e5c4fd0c6b7b1490ad5d2045b4f7d587cb4",
+      "duplicate_of": "asp_harm_program_0_extra"
+    },
+    {
+      "name": "asp_chirp_program_0_main",
+      "layer": "main",
+      "source": "chirp",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_chirp_program_0_extra",
+      "layer": "extra",
+      "source": "chirp",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_chirp_auto_0_main",
+      "layer": "main",
+      "source": "chirp",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_chirp_auto_0_extra",
+      "layer": "extra",
+      "source": "chirp",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 102400,
+      "raw_bytes": 204800,
+      "huf_bytes": 21,
+      "sha256": "8eafc7bd411c1f02b9e972a83d2b0a4164eefc5ef51e6b63ad7acc78be4ad44f",
+      "huf_sha256": "32103b9d1f85035e84a4c48e10d35ccd1ab3752bc42701e835a94cc612dcbdb9",
+      "duplicate_of": "asp_pure_program_0_main"
+    },
+    {
+      "name": "asp_music_program_0_main",
+      "layer": "main",
+      "source": "music",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 97621,
+      "raw_bytes": 204800,
+      "huf_bytes": 4670,
+      "sha256": "f9f11acafb5a269877d791127b764e78b478af1ffe40af6949ed0ddf0a32e65f",
+      "huf_sha256": "284006b662f41358134b06f0775cb2e0f150d803bbde5af895c1b2fd7a8daa71",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_music_program_0_extra",
+      "layer": "extra",
+      "source": "music",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 91701,
+      "raw_bytes": 204800,
+      "huf_bytes": 5107,
+      "sha256": "a1ae99bd3d5ad534e569a588a91c8bedcc47ffc21238acce8a34135dd0fe370f",
+      "huf_sha256": "db83aaf9e81d9747364317e94a5b62c0cf85422c2339ddb9a9b857b710c7e258",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_music_auto_0_main",
+      "layer": "main",
+      "source": "music",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 2,
+      "required_main": true,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 97621,
+      "raw_bytes": 204800,
+      "huf_bytes": 4670,
+      "sha256": "f9f11acafb5a269877d791127b764e78b478af1ffe40af6949ed0ddf0a32e65f",
+      "huf_sha256": "284006b662f41358134b06f0775cb2e0f150d803bbde5af895c1b2fd7a8daa71",
+      "duplicate_of": "asp_music_program_0_main"
+    },
+    {
+      "name": "asp_music_auto_0_extra",
+      "layer": "extra",
+      "source": "music",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 2,
+      "required_main": true,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 91701,
+      "raw_bytes": 204800,
+      "huf_bytes": 5107,
+      "sha256": "a1ae99bd3d5ad534e569a588a91c8bedcc47ffc21238acce8a34135dd0fe370f",
+      "huf_sha256": "db83aaf9e81d9747364317e94a5b62c0cf85422c2339ddb9a9b857b710c7e258",
+      "duplicate_of": "asp_music_program_0_extra"
+    },
+    {
+      "name": "asp_transient_program_0_main",
+      "layer": "main",
+      "source": "transient",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 89177,
+      "raw_bytes": 204800,
+      "huf_bytes": 8736,
+      "sha256": "99300baccaa90774f02b6acef850e79a856d83a6f6fbe527022a41c60050554c",
+      "huf_sha256": "c91438525d79e65236de92e7cb3cb74f60f396b97859330e6bc24d48a33b4183",
+      "duplicate_of": null
+    },
+    {
+      "name": "asp_transient_program_0_extra",
+      "layer": "extra",
+      "source": "transient",
+      "branch": "ASP2",
+      "period_blocks": 4,
+      "record_type": 1,
+      "required_main": false,
+      "segment_samples": 48000,
+      "geometry": [
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 4096,
+          "blocks": 17
+        },
+        {
+          "N": 256,
+          "len": 2944,
+          "blocks": 13
+        }
+      ],
+      "rate": 48000,
+      "channels": 2,
+      "count": 102400,
+      "zeros": 75854,
+      "raw_bytes": 204800,
+      "huf_bytes": 14595,
+      "sha256": "924b791852f86cb8538ab47e4f90b8f7a4f76c9661052b1d87a1a3b7df178b51",
+      "huf_sha256": "b324265cfd9b0ef781dd544c6f3152a0ebf9cd19a1f87c4b3f3961d58db6eb9b",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_static_layer1",
+      "layer": 1,
+      "branch": "AEV5 + xvcoeff",
+      "source": "static",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 4,
+      "count": 55296,
+      "zeros": 53352,
+      "raw_bytes": 110592,
+      "huf_bytes": 1696,
+      "sha256": "76dcab30791428533fec4551a3dd901147c431a9c045f0b4dbe482cf39a731d2",
+      "huf_sha256": "14f59fa8b520731ea23785f4a8bd0baffb20aace11b67d8944ba641819fdcfcd",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_static_layer2",
+      "layer": 2,
+      "branch": "AEV5 + xvcoeff",
+      "source": "static",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 1,
+      "count": 55296,
+      "zeros": 54656,
+      "raw_bytes": 110592,
+      "huf_bytes": 216,
+      "sha256": "25a4919936edc4ee7197c25abad294a99c5383e7cbbeb3830268544d30fdf5ac",
+      "huf_sha256": "60025a59e28fe044a47bae1ba82c4cde95cfac9a570d0d12a26df65dd40fe0f0",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_fade_layer1",
+      "layer": 1,
+      "branch": "AEV5 + xvcoeff",
+      "source": "fade",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 4,
+      "count": 55296,
+      "zeros": 50534,
+      "raw_bytes": 110592,
+      "huf_bytes": 4296,
+      "sha256": "3d31b61311a962f54845dfcb0bc2627f2de54fe2e6b87a93a998dad8ada815ca",
+      "huf_sha256": "53508b8a2d5593e44717d72634e172e40a09adb3d3580843bb4e8143daed8e74",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_fade_layer2",
+      "layer": 2,
+      "branch": "AEV5 + xvcoeff",
+      "source": "fade",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 1,
+      "count": 55296,
+      "zeros": 49096,
+      "raw_bytes": 110592,
+      "huf_bytes": 2620,
+      "sha256": "b3953fbb22a2b3b30d0f92dd4bd11addcad124089473d02a476cc8d206199ad8",
+      "huf_sha256": "403afa170597761538e846ec8db6acae34b7666f5c5db01c0f472f5b690de837",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_sprite_layer1",
+      "layer": 1,
+      "branch": "AEV5 + xvcoeff",
+      "source": "sprite",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 4,
+      "count": 55296,
+      "zeros": 35108,
+      "raw_bytes": 110592,
+      "huf_bytes": 14282,
+      "sha256": "e88486835edea1ced1cd3cd78f8b61de00f5574938b70142b952d376c757b277",
+      "huf_sha256": "d31cb21de6c3e6122140a012e2c2d0b0a9ccd2247f21711f277b427c5d7f9d94",
+      "duplicate_of": null
+    },
+    {
+      "name": "video_sprite_layer2",
+      "layer": 2,
+      "branch": "AEV5 + xvcoeff",
+      "source": "sprite",
+      "width": 48,
+      "height": 48,
+      "frames": 8,
+      "frame_coefficients": 6912,
+      "layout": "frame / tile row / tile col / RGB channel / 16 Hadamard coefficients",
+      "quant_step": 1,
+      "count": 55296,
+      "zeros": 32848,
+      "raw_bytes": 110592,
+      "huf_bytes": 7960,
+      "sha256": "0e387f96b80867ca43ac2b5c6d08617236b6fc1daada353f6c3e77eb9376a172",
+      "huf_sha256": "06eaeaff65bfba94e1b541fb8569bd665c038f47baefe7af87a36365cbd1d381",
+      "duplicate_of": null
+    }
+  ]
+}

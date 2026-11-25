@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "repeat",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 3745,
+    "psnr": 30.426623994157826,
+    "ssim": 0.9343812720174572,
+    "seek": 3,
+    "parity": null,
+    "enc_ms": null,
+    "decode_ms": 11.399999998509884,
+    "magic": "YCL9",
+    "file": "repeat_16.ycl9"
+  }
+]

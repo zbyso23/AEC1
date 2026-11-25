@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "photo_cut",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 14835,
+    "psnr": 33.86247969291653,
+    "ssim": 0.9587897937215836,
+    "seek": 3,
+    "parity": null,
+    "enc_ms": null,
+    "decode_ms": 26.800000000745058,
+    "magic": "YCL9",
+    "file": "photo_cut_16.ycl9"
+  }
+]

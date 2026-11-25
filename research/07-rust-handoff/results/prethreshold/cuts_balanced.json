@@ -1,0 +1,183 @@
+{
+  "old": 4960,
+  "bytes": 4960,
+  "profile": "balanced",
+  "stats": [
+    {
+      "start": 0,
+      "n": 10,
+      "old": 13,
+      "bytes": 13,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 3834,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 3748,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 3490,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    },
+    {
+      "start": 10,
+      "n": 10,
+      "old": 153,
+      "bytes": 153,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 1,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 4,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 8,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "spatial-anchor",
+          "bytes": 173,
+          "ok": true,
+          "q": 16,
+          "splits": 0,
+          "modes": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 181,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 181,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 181,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "n": 10,
+      "old": 2653,
+      "bytes": 2653,
+      "mode": "legacy",
+      "attempts": [
+        {
+          "mode": "adaptive-temporal",
+          "q": 4,
+          "bytesAtLeast": 3834,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 8,
+          "bytesAtLeast": 3748,
+          "ok": false,
+          "aborted": true
+        },
+        {
+          "mode": "adaptive-temporal",
+          "q": 16,
+          "bytesAtLeast": 3490,
+          "ok": false,
+          "aborted": true
+        }
+      ]
+    }
+  ],
+  "enc": 1067.199999999255,
+  "metric": {
+    "psnr": 38.73938896186776,
+    "de": 1.7482148994128288,
+    "temporal": 2.33052101467298
+  },
+  "oldMetric": {
+    "psnr": 38.73938896186776,
+    "de": 1.7482148994128288,
+    "temporal": 2.33052101467298
+  },
+  "parity": 30,
+  "exactOld": 30,
+  "seek": 3,
+  "oldms": 20.699999999254942,
+  "newms": 16.200000002980232,
+  "scene": "cuts",
+  "magic": "YCLA"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 1,
+    "bytes": 40910,
+    "psnr": 29.81794781761771,
+    "ssim": 0.9346759714213491
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 2,
+    "bytes": 40735,
+    "psnr": 29.81593273473516,
+    "ssim": 0.9340108145237292
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 3,
+    "bytes": 28101,
+    "psnr": 29.4317221363097,
+    "ssim": 0.9138051399137165
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 4,
+    "bytes": 21755,
+    "psnr": 28.999858805539912,
+    "ssim": 0.9007988545776227
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 6,
+    "bytes": 14288,
+    "psnr": 28.08682285420845,
+    "ssim": 0.8747416440824352
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 8,
+    "bytes": 10650,
+    "psnr": 27.291754879253304,
+    "ssim": 0.8483152233936698
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 12,
+    "bytes": 6892,
+    "psnr": 25.98444018997078,
+    "ssim": 0.8283815735363625
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 16,
+    "bytes": 5014,
+    "psnr": 25.010257546403416,
+    "ssim": 0.8021085999911443
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 24,
+    "bytes": 3203,
+    "psnr": 23.471212985035024,
+    "ssim": 0.7539430313340442
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF0",
+    "q": 31,
+    "bytes": 2438,
+    "psnr": 22.617402148541828,
+    "ssim": 0.7363099703304833
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 1,
+    "bytes": 42736,
+    "psnr": 29.813097185868177,
+    "ssim": 0.9350162058951894
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 2,
+    "bytes": 42578,
+    "psnr": 29.809205866685883,
+    "ssim": 0.9346650602205127
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 3,
+    "bytes": 29704,
+    "psnr": 29.439631480320298,
+    "ssim": 0.9154263917172084
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 4,
+    "bytes": 22940,
+    "psnr": 29.01689773906678,
+    "ssim": 0.9027143496648975
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 6,
+    "bytes": 15215,
+    "psnr": 28.14500267644163,
+    "ssim": 0.8805976063454692
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 8,
+    "bytes": 11335,
+    "psnr": 27.349860716361334,
+    "ssim": 0.8548607709999078
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 12,
+    "bytes": 7368,
+    "psnr": 26.11433630038313,
+    "ssim": 0.8386117195549886
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 16,
+    "bytes": 5416,
+    "psnr": 25.10154860027995,
+    "ssim": 0.8168614226682109
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 24,
+    "bytes": 3693,
+    "psnr": 23.65498628731078,
+    "ssim": 0.7648786309243032
+  },
+  {
+    "scene": "football",
+    "codec": "MPEG1 BF2",
+    "q": 31,
+    "bytes": 2862,
+    "psnr": 22.661164635320002,
+    "ssim": 0.742439647996601
+  }
+]

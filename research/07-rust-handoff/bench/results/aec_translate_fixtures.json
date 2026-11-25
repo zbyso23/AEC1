@@ -1,0 +1,17 @@
+[
+  {
+    "scene": "translate",
+    "codec": "AEC",
+    "q": 32,
+    "level": 0,
+    "bytes": 3086,
+    "psnr": 46.202738650699246,
+    "ssim": 0.9984612193698418,
+    "seek": 3,
+    "parity": null,
+    "enc_ms": null,
+    "decode_ms": 28.699999999254942,
+    "magic": "YCL9",
+    "file": "translate_16.ycl9"
+  }
+]
