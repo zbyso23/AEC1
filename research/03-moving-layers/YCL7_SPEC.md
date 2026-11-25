@@ -1,0 +1,12 @@
+# YCL7 — Moving Layers (experimental)
+
+Container, bounds, index and CRCs inherit YCL6 (see baseline/YCL6_SPEC.md and baseline/YCL5_SPEC.md); magic is `YCL7`. Existing GOP payloads are carried unchanged and decoded by YCL6. New GOP opcode 7 is followed by a u8 luma macroblock side (8 or 16), an existing YCL5 model record (HOLD=1, COLOR_RAMP=2, TRANSLATE=3 only), then a length-prefixed YCL4 independent I-packet. All lengths are little-endian u32. Exactly n-1 length-prefixed LAYERS packets follow. No references cross GOP boundaries.
+
+LAYERS packet: QY,QCb,QCr (u8 1..128), length-prefixed mode map, length-prefixed combined coefficient stream. Map covers raster-ordered macroblocks, clipped at picture boundaries. Empty map means GLOBAL throughout. Nonempty map records encode mode in high 3 bits and run length minus one in low 5 bits; LOCAL and COMBINED append signed i8 dx,dy, nonzero pair, each in [-32,32] quarter luma pixels. Each map must cover exactly ceil(w/bs)*ceil(h/bs) blocks, without trailing bytes. Modes:
+- 0 GLOBAL: copy corresponding block from current global mathematical prediction.
+- 1 LOCAL: bilinear sample previous reconstructed frame at x+dx/den,y+dy/den.
+- 2 COMBINED: same sampling, from current global prediction.
+- 3 HOLD: copy corresponding block of previous reconstructed frame.
+- 4 INTRA: independent constant predictor 128 (residual represents absolute deviation).
+
+Denominator 4 for luma, 8 for chroma; existing HP clamped-border interpolation and rounding. ECO encoder searches half-pixel vectors, BALANCED/HIGH quarter-pixel. The wire format does not enforce profiles. Global predictor is evaluated from independent I-reference, never from an accumulated warp. Combined coefficient stream is the concatenation of Y, Cb, Cr WHT4 coefficient arrays, in plane raster block order; encoded as existing slChunks/ECA3. Empty payload means all-zero residual. Exact expected coefficient counts are computed from ceil(plane width/4)*ceil(plane height/4)*16. Decoder applies each plane's Q and existing hpApply to selected predictors. No arbitrary executable code. LOCAL/HOLD introduce sequential dependencies within the GOP; seek in new GOPs decodes from anchor to target, unlike pure mathematical YCL5/6 GOPs. CRC validates GOP bytes before use. Full decode checks every nested packet; seek need not decode unused subsequent packets. Experimental JS format, not hardened or native/ATM-compatible yet.

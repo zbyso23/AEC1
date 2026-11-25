@@ -1,0 +1,2251 @@
+[
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "TRANSLATE",
+        "bytes": 5231,
+        "repairs": 0,
+        "precision": true,
+        "qhist": {},
+        "p": [
+          58,
+          -58
+        ],
+        "anchorQ": [
+          16,
+          4
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 123,
+      "guardReject": 3,
+      "rateReject": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            105,
+            79,
+            126,
+            61,
+            113,
+            74
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            -58
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            -58
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": 5231,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 1579.199999999255,
+    "old": {
+      "psnr": 39.84214771022175,
+      "de": 1.788742354339999,
+      "temporal": 2.1331621824866454,
+      "ssim": 0.9940600443815775,
+      "bytes": 9933
+    },
+    "new": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "translate",
+    "q": 32,
+    "sha256": "715a67fc244bdd66871234e7935e3de705dd4acc7eb285a28753776fc9a64d75"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "TRANSLATE",
+        "bytes": 5231,
+        "repairs": 0,
+        "precision": true,
+        "qhist": {},
+        "p": [
+          58,
+          -58
+        ],
+        "anchorQ": [
+          16,
+          4
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 68,
+      "guardReject": 3,
+      "rateReject": 0,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            105,
+            79,
+            122,
+            63,
+            107,
+            76
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            -58
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": 5231,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 1433.1000000014901,
+    "old": {
+      "psnr": 42.19593222041145,
+      "de": 1.5065722459069721,
+      "temporal": 1.8822864884413757,
+      "ssim": 0.9966777053287287,
+      "bytes": 12917
+    },
+    "new": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "translate",
+    "q": 16,
+    "sha256": "715a67fc244bdd66871234e7935e3de705dd4acc7eb285a28753776fc9a64d75"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "RAW",
+        "bytes": 15049,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 2948,
+      "guardReject": 0,
+      "rateReject": 10,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            0,
+            128,
+            0,
+            132,
+            0,
+            125
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 5053.39999999851,
+    "old": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "new": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "pan",
+    "q": 32,
+    "sha256": "e59853a88f8ece8b7c1616e9de8e7d7ba9156bd96a0b2bc007c6075269dd9474"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "RAW",
+        "bytes": 30644,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          16,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 4290,
+      "guardReject": 1,
+      "rateReject": 9,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            0,
+            128,
+            0,
+            132,
+            0,
+            125
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            8,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            4,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -116,
+            -58
+          ],
+          "anchorQ": [
+            2,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            8,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            4,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -145,
+            -58
+          ],
+          "anchorQ": [
+            2,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 9371.099999997765,
+    "old": {
+      "psnr": 41.58830091738707,
+      "de": 1.958086604531436,
+      "temporal": 2.2213661152506394,
+      "ssim": 0.9970935587780464,
+      "bytes": 30704
+    },
+    "new": {
+      "psnr": 41.58830091738707,
+      "de": 1.958086604531436,
+      "temporal": 2.2213661152506394,
+      "ssim": 0.9970935587780464,
+      "bytes": 30704
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "pan",
+    "q": 16,
+    "sha256": "e59853a88f8ece8b7c1616e9de8e7d7ba9156bd96a0b2bc007c6075269dd9474"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "COLOR_RAMP",
+        "bytes": 10681,
+        "repairs": 29,
+        "precision": true,
+        "qhist": {
+          "2": 1,
+          "16": 57,
+          "64": 29
+        },
+        "p": [
+          51,
+          0,
+          52,
+          102,
+          51,
+          102
+        ],
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 1668,
+      "guardReject": 2,
+      "rateReject": 3,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            51,
+            0,
+            52,
+            102,
+            51,
+            102
+          ],
+          "bytes": 10681,
+          "repairs": 29
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2469.300000000745,
+    "old": {
+      "psnr": 39.37021530106661,
+      "de": 1.669615963221366,
+      "temporal": 1.4650227580597994,
+      "ssim": 0.9864305368938855,
+      "bytes": 16901
+    },
+    "new": {
+      "psnr": 39.05625824710164,
+      "de": 1.896147876354556,
+      "temporal": 1.4540365425674993,
+      "ssim": 0.9863218553443589,
+      "bytes": 10741
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "overlay",
+    "q": 32,
+    "sha256": "bb7a4e3065c4e4735fb2364a8beecb5325b45aaf475dad1f94d8ce012ebc961c"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "COLOR_RAMP",
+        "bytes": 12768,
+        "repairs": 29,
+        "precision": true,
+        "qhist": {
+          "6": 1,
+          "12": 57,
+          "24": 29
+        },
+        "p": [
+          51,
+          -0.0,
+          52,
+          102,
+          51,
+          103
+        ],
+        "anchorQ": [
+          24,
+          12
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 1567,
+      "guardReject": 2,
+      "rateReject": 3,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            51,
+            -0.0,
+            52,
+            102,
+            51,
+            103
+          ],
+          "bytes": 12768,
+          "repairs": 29
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            12,
+            6
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            6,
+            3
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            -10,
+            10
+          ],
+          "anchorQ": [
+            3,
+            1
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2989.599999997765,
+    "old": {
+      "psnr": 44.11730375326932,
+      "de": 1.3501984466398023,
+      "temporal": 1.4556510122595792,
+      "ssim": 0.9952818966090398,
+      "bytes": 24740
+    },
+    "new": {
+      "psnr": 43.13916928339963,
+      "de": 1.6071662469029848,
+      "temporal": 1.2989855391476655,
+      "ssim": 0.9953405189857664,
+      "bytes": 12828
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "overlay",
+    "q": 16,
+    "sha256": "bb7a4e3065c4e4735fb2364a8beecb5325b45aaf475dad1f94d8ce012ebc961c"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 10,
+        "op": "HOLD",
+        "bytes": 2986,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      },
+      {
+        "start": 10,
+        "n": 10,
+        "op": "HOLD",
+        "bytes": 444,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          24,
+          64
+        ]
+      },
+      {
+        "start": 20,
+        "n": 10,
+        "op": "RAW",
+        "bytes": 6844,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 864,
+      "guardReject": 0,
+      "rateReject": 11,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": 2986,
+          "repairs": 0
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            255,
+            1,
+            255,
+            1,
+            257,
+            -1
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "REPEAT",
+          "p": [
+            2
+          ],
+          "bytes": 3010,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "HOLD",
+          "p": [],
+          "bytes": 444,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "COLOR_RAMP",
+          "p": [
+            256,
+            0,
+            256,
+            0,
+            256,
+            0
+          ],
+          "bytes": 456,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "REPEAT",
+          "p": [
+            2
+          ],
+          "bytes": 468,
+          "repairs": 0
+        },
+        {
+          "start": 20,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "COLOR_RAMP",
+          "p": [
+            2,
+            130,
+            138,
+            63,
+            151,
+            49
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 1815,
+    "old": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "new": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "cuts",
+    "q": 32,
+    "sha256": "da4cdab8b25956193e795f90e6a44b0a5903b2ea392e3f8998f90cfe57602996"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 10,
+        "op": "HOLD",
+        "bytes": 4531,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          16,
+          16
+        ]
+      },
+      {
+        "start": 10,
+        "n": 10,
+        "op": "HOLD",
+        "bytes": 450,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          8,
+          32
+        ]
+      },
+      {
+        "start": 20,
+        "n": 10,
+        "op": "TRANSLATE",
+        "bytes": 10644,
+        "repairs": 8,
+        "precision": true,
+        "qhist": {
+          "4": 5,
+          "8": 1,
+          "16": 18
+        },
+        "p": [
+          -45,
+          -18
+        ],
+        "anchorQ": [
+          16,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 1405,
+      "guardReject": 0,
+      "rateReject": 10,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": 4531,
+          "repairs": 0
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            256,
+            -0.0,
+            255,
+            1,
+            257,
+            -1
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "REPEAT",
+          "p": [
+            2
+          ],
+          "bytes": 4555,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "HOLD",
+          "p": [],
+          "bytes": 450,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "COLOR_RAMP",
+          "p": [
+            256,
+            0,
+            256,
+            0,
+            256,
+            0
+          ],
+          "bytes": 462,
+          "repairs": 0
+        },
+        {
+          "start": 10,
+          "op": "REPEAT",
+          "p": [
+            2
+          ],
+          "bytes": 474,
+          "repairs": 0
+        },
+        {
+          "start": 20,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "COLOR_RAMP",
+          "p": [
+            2,
+            130,
+            138,
+            63,
+            151,
+            49
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            8,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            4,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -36,
+            -18
+          ],
+          "anchorQ": [
+            2,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "bytes": 10644,
+          "repairs": 8
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            8,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            4,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 20,
+          "op": "TRANSLATE",
+          "p": [
+            -45,
+            -18
+          ],
+          "anchorQ": [
+            2,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2815.5,
+    "old": {
+      "psnr": 43.86855173233745,
+      "de": 1.4179876312590642,
+      "temporal": 1.4366713993291518,
+      "ssim": 0.9980514161666505,
+      "bytes": 17047
+    },
+    "new": {
+      "psnr": 44.77849759473099,
+      "de": 1.287648479458304,
+      "temporal": 1.1675570993917335,
+      "ssim": 0.9983031086390258,
+      "bytes": 15725
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "cuts",
+    "q": 16,
+    "sha256": "da4cdab8b25956193e795f90e6a44b0a5903b2ea392e3f8998f90cfe57602996"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "COLOR_RAMP",
+        "bytes": 2998,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 19,
+      "guardReject": 0,
+      "rateReject": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            51,
+            0,
+            52,
+            102,
+            52,
+            102
+          ],
+          "bytes": 2998,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 772.4000000022352,
+    "old": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "new": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "fade",
+    "q": 32,
+    "sha256": "d7eaefff81d664d8597252ff0e73081b8d76628b86e3a0731d36e0cc66e9bcf1"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "COLOR_RAMP",
+        "bytes": 4543,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          16,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 18,
+      "guardReject": 0,
+      "rateReject": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            51,
+            -0.0,
+            52,
+            102,
+            52,
+            102
+          ],
+          "bytes": 4543,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 1402.7000000029802,
+    "old": {
+      "psnr": 45.15548843189527,
+      "de": 1.4437024928685451,
+      "temporal": 1.1396967007952772,
+      "ssim": 0.9966090332960964,
+      "bytes": 4603
+    },
+    "new": {
+      "psnr": 45.15548843189527,
+      "de": 1.4437024928685451,
+      "temporal": 1.1396967007952772,
+      "ssim": 0.9966090332960964,
+      "bytes": 4603
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "fade",
+    "q": 16,
+    "sha256": "d7eaefff81d664d8597252ff0e73081b8d76628b86e3a0731d36e0cc66e9bcf1"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "REPEAT",
+        "bytes": 5575,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          48,
+          24
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 406,
+      "guardReject": 0,
+      "rateReject": 2,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            256,
+            0,
+            250,
+            2,
+            256,
+            -0.0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "REPEAT",
+          "p": [
+            6
+          ],
+          "bytes": 5575,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 572.7000000029802,
+    "old": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "new": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "repeat",
+    "q": 32,
+    "sha256": "4c1b009f3b4df06a49febd2fc97a0e87b2e6cde1d75ee7a1ed025e5f035518c8"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "REPEAT",
+        "bytes": 6946,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          24,
+          12
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 408,
+      "guardReject": 0,
+      "rateReject": 2,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            255,
+            -0.0,
+            256,
+            -0.0,
+            257,
+            -0.0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "REPEAT",
+          "p": [
+            6
+          ],
+          "bytes": 6946,
+          "repairs": 0
+        }
+      ]
+    },
+    "enc": 608.6999999992549,
+    "old": {
+      "psnr": 30.851885218713306,
+      "de": 6.243523658935466,
+      "temporal": 3.5531581235377168,
+      "ssim": 0.9431531227574174,
+      "bytes": 7006
+    },
+    "new": {
+      "psnr": 30.851885218713306,
+      "de": 6.243523658935466,
+      "temporal": 3.5531581235377168,
+      "ssim": 0.9431531227574174,
+      "bytes": 7006
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "repeat",
+    "q": 16,
+    "sha256": "4c1b009f3b4df06a49febd2fc97a0e87b2e6cde1d75ee7a1ed025e5f035518c8"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "RAW",
+        "bytes": 13547,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 584,
+      "guardReject": 5,
+      "rateReject": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            32,
+            115,
+            212,
+            20,
+            193,
+            33
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2124.5,
+    "old": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "new": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_pan",
+    "q": 32,
+    "sha256": "3b458aec3829e28745ee1512202ecec59e7eebd158864dbb3777b98ea433e947"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "op": "RAW",
+        "bytes": 17864,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          32,
+          8
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 615,
+      "guardReject": 5,
+      "rateReject": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            32,
+            115,
+            201,
+            25,
+            201,
+            29
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            58,
+            0
+          ],
+          "anchorQ": [
+            4,
+            1
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2384.099999997765,
+    "old": {
+      "psnr": 35.624686398695395,
+      "de": 3.9811461391676417,
+      "temporal": 2.932819725680887,
+      "ssim": 0.9792460730617738,
+      "bytes": 17924
+    },
+    "new": {
+      "psnr": 35.624686398695395,
+      "de": 3.9811461391676417,
+      "temporal": 2.932819725680887,
+      "ssim": 0.9792460730617738,
+      "bytes": 17924
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_pan",
+    "q": 16,
+    "sha256": "3b458aec3829e28745ee1512202ecec59e7eebd158864dbb3777b98ea433e947"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 15,
+        "op": "RAW",
+        "bytes": 9317,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      },
+      {
+        "start": 15,
+        "n": 15,
+        "op": "RAW",
+        "bytes": 10178,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          64,
+          16
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 925,
+      "guardReject": 7,
+      "rateReject": 5,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            121,
+            66,
+            228,
+            12,
+            243,
+            7
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "COLOR_RAMP",
+          "p": [
+            156,
+            48,
+            219,
+            14,
+            181,
+            51
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            32,
+            8
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2503.099999997765,
+    "old": {
+      "psnr": 33.19561070682586,
+      "de": 4.503592098455656,
+      "temporal": 4.5688264328009165,
+      "ssim": 0.9525277819899787,
+      "bytes": 19575
+    },
+    "new": {
+      "psnr": 33.19561070682586,
+      "de": 4.503592098455656,
+      "temporal": 4.5688264328009165,
+      "ssim": 0.9525277819899787,
+      "bytes": 19575
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_cut",
+    "q": 32,
+    "sha256": "86efbdb702fb7f4e06ec42b3f25c6b47de9c8eb41a6ed1a800d31b01237a51e2"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 15,
+        "op": "RAW",
+        "bytes": 11525,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          32,
+          8
+        ]
+      },
+      {
+        "start": 15,
+        "n": 15,
+        "op": "RAW",
+        "bytes": 13504,
+        "repairs": 0,
+        "precision": false,
+        "qhist": {},
+        "p": null,
+        "anchorQ": [
+          32,
+          8
+        ]
+      }
+    ],
+    "tele": {
+      "candidates": 901,
+      "guardReject": 5,
+      "rateReject": 7,
+      "attempts": [
+        {
+          "start": 0,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "COLOR_RAMP",
+          "p": [
+            119,
+            68,
+            231,
+            11,
+            243,
+            7
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 0,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            4,
+            1
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "HOLD",
+          "p": [],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "COLOR_RAMP",
+          "p": [
+            159,
+            48,
+            214,
+            16,
+            183,
+            49
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            16,
+            4
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            8,
+            2
+          ],
+          "bytes": null,
+          "repairs": null
+        },
+        {
+          "start": 15,
+          "op": "TRANSLATE",
+          "p": [
+            28,
+            0
+          ],
+          "anchorQ": [
+            4,
+            1
+          ],
+          "bytes": null,
+          "repairs": null
+        }
+      ]
+    },
+    "enc": 2654.800000000745,
+    "old": {
+      "psnr": 34.90413170686308,
+      "de": 4.150142017570388,
+      "temporal": 3.4863005123729423,
+      "ssim": 0.9711390568836246,
+      "bytes": 25109
+    },
+    "new": {
+      "psnr": 34.90413170686308,
+      "de": 4.150142017570388,
+      "temporal": 3.4863005123729423,
+      "ssim": 0.9711390568836246,
+      "bytes": 25109
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_cut",
+    "q": 16,
+    "sha256": "86efbdb702fb7f4e06ec42b3f25c6b47de9c8eb41a6ed1a800d31b01237a51e2"
+  }
+]

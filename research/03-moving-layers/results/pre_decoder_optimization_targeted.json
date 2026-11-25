@@ -1,0 +1,124 @@
+[
+  {
+    "bs": 16,
+    "old": 46774,
+    "bytes": 37558,
+    "modes": [
+      {
+        "start": 0,
+        "n": 24,
+        "bytes": 37498,
+        "mode": "LAYERS",
+        "bs": 16,
+        "model": {
+          "op": 3,
+          "p": [
+            92,
+            0
+          ]
+        },
+        "stats": [
+          372,
+          45,
+          57,
+          64,
+          14
+        ],
+        "maps": 332
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 16,
+          "bytes": 37498
+        }
+      ],
+      "lastFrame": 17,
+      "lastSize": 47557
+    },
+    "oldMetric": {
+      "psnr": 40.92753911746824,
+      "de": 0.9315282507715278,
+      "temporal": 3.173652073224798
+    },
+    "metric": {
+      "psnr": 41.20286662435206,
+      "de": 0.9023310008278437,
+      "temporal": 3.045482889889335
+    },
+    "parity": 24,
+    "seeks": 24
+  },
+  {
+    "bs": 8,
+    "old": 46774,
+    "bytes": 38902,
+    "modes": [
+      {
+        "start": 0,
+        "n": 24,
+        "bytes": 38842,
+        "mode": "LAYERS",
+        "bs": 8,
+        "model": {
+          "op": 3,
+          "p": [
+            92,
+            0
+          ]
+        },
+        "stats": [
+          1496,
+          138,
+          207,
+          280,
+          87
+        ],
+        "maps": 1089
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 8,
+          "bytes": 38842
+        }
+      ],
+      "lastFrame": 17,
+      "lastSize": 49496
+    },
+    "oldMetric": {
+      "psnr": 40.92753911746824,
+      "de": 0.9315282507715278,
+      "temporal": 3.173652073224798
+    },
+    "metric": {
+      "psnr": 41.23598579651005,
+      "de": 0.8992871151324815,
+      "temporal": 3.020708783664278
+    },
+    "parity": 24,
+    "seeks": 24
+  }
+]

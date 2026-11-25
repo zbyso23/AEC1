@@ -1,0 +1,982 @@
+[
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 9225,
+        "mode": "LAYERS",
+        "bs": 16,
+        "model": {
+          "op": 2,
+          "p": [
+            51,
+            0,
+            52,
+            102,
+            51,
+            102
+          ]
+        },
+        "stats": [
+          656,
+          6,
+          1,
+          33,
+          0
+        ],
+        "maps": 87
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 0,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 2,
+          "bs": 16,
+          "bytes": 9225
+        }
+      ]
+    },
+    "enc": 938.5,
+    "dec": 20.900000002235174,
+    "old": {
+      "psnr": 39.05625824710164,
+      "de": 1.896147876354556,
+      "temporal": 1.4540365425674993,
+      "ssim": 0.9863218553443589,
+      "bytes": 10741
+    },
+    "new": {
+      "psnr": 39.253707147000256,
+      "de": 1.848934944592194,
+      "temporal": 1.3918463334278093,
+      "ssim": 0.9866855304367755,
+      "bytes": 9285
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "overlay",
+    "q": 32,
+    "bs": 16,
+    "sha256": "bb7a4e3065c4e4735fb2364a8beecb5325b45aaf475dad1f94d8ce012ebc961c"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 10681,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 1,
+      "rate": 0,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 2,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1
+    },
+    "enc": 211.80000000074506,
+    "dec": 12.300000000745058,
+    "old": {
+      "psnr": 39.05625824710164,
+      "de": 1.896147876354556,
+      "temporal": 1.4540365425674993,
+      "ssim": 0.9863218553443589,
+      "bytes": 10741
+    },
+    "new": {
+      "psnr": 39.05625824710164,
+      "de": 1.896147876354556,
+      "temporal": 1.4540365425674993,
+      "ssim": 0.9863218553443589,
+      "bytes": 10741
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "overlay",
+    "q": 32,
+    "bs": 8,
+    "sha256": "bb7a4e3065c4e4735fb2364a8beecb5325b45aaf475dad1f94d8ce012ebc961c"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 15049,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 2,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 18,
+      "lastSize": 15104
+    },
+    "enc": 1317.0999999977648,
+    "dec": 38.80000000074506,
+    "old": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "new": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "pan",
+    "q": 32,
+    "bs": 16,
+    "sha256": "e59853a88f8ece8b7c1616e9de8e7d7ba9156bd96a0b2bc007c6075269dd9474"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 15049,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 2,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 24,
+      "lastSize": 15598
+    },
+    "enc": 1930.199999999255,
+    "dec": 33.5,
+    "old": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "new": {
+      "psnr": 38.61673040253777,
+      "de": 2.1297588661252402,
+      "temporal": 3.565259589412058,
+      "ssim": 0.9937866567370912,
+      "bytes": 15109
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "pan",
+    "q": 32,
+    "bs": 8,
+    "sha256": "e59853a88f8ece8b7c1616e9de8e7d7ba9156bd96a0b2bc007c6075269dd9474"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 5231,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1,
+      "lastSize": 5246
+    },
+    "enc": 84.60000000149012,
+    "dec": 27.099999997764826,
+    "old": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "new": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "translate",
+    "q": 32,
+    "bs": 16,
+    "sha256": "715a67fc244bdd66871234e7935e3de705dd4acc7eb285a28753776fc9a64d75"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 5231,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1,
+      "lastSize": 5246
+    },
+    "enc": 76.40000000223517,
+    "dec": 26.5,
+    "old": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "new": {
+      "psnr": 47.83879539045036,
+      "de": 0.6420194206860789,
+      "temporal": 1.094114266106996,
+      "ssim": 0.9988283593751494,
+      "bytes": 5291
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "translate",
+    "q": 32,
+    "bs": 8,
+    "sha256": "715a67fc244bdd66871234e7935e3de705dd4acc7eb285a28753776fc9a64d75"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 10,
+        "bytes": 2986,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      },
+      {
+        "start": 10,
+        "n": 10,
+        "bytes": 444,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      },
+      {
+        "start": 20,
+        "n": 10,
+        "bytes": 6844,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 4,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 10,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 20,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 20,
+          "model": 3,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 6,
+      "lastSize": 7110
+    },
+    "enc": 476.1000000014901,
+    "dec": 19.599999997764826,
+    "old": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "new": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "cuts",
+    "q": 32,
+    "bs": 16,
+    "sha256": "da4cdab8b25956193e795f90e6a44b0a5903b2ea392e3f8998f90cfe57602996"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 10,
+        "bytes": 2986,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      },
+      {
+        "start": 10,
+        "n": 10,
+        "bytes": 444,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      },
+      {
+        "start": 20,
+        "n": 10,
+        "bytes": 6844,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 1,
+      "rate": 3,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 10,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 20,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 20,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 8,
+      "lastSize": 7169
+    },
+    "enc": 1025.800000000745,
+    "dec": 20.799999997019768,
+    "old": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "new": {
+      "psnr": 38.73938896186776,
+      "de": 1.7482148994128288,
+      "temporal": 2.33052101467298,
+      "ssim": 0.9926416859065836,
+      "bytes": 10374
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "cuts",
+    "q": 32,
+    "bs": 8,
+    "sha256": "da4cdab8b25956193e795f90e6a44b0a5903b2ea392e3f8998f90cfe57602996"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 13547,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 2,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 28,
+      "lastSize": 13874
+    },
+    "enc": 1981.1000000014901,
+    "dec": 21,
+    "old": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "new": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_pan",
+    "q": 32,
+    "bs": 16,
+    "sha256": "3b458aec3829e28745ee1512202ecec59e7eebd158864dbb3777b98ea433e947"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 13547,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 1,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1,
+      "lastSize": 14039
+    },
+    "enc": 920.6000000014901,
+    "dec": 22.599999997764826,
+    "old": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "new": {
+      "psnr": 33.65131899566607,
+      "de": 4.419115504868725,
+      "temporal": 4.049407644571107,
+      "ssim": 0.9630550488794983,
+      "bytes": 13607
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_pan",
+    "q": 32,
+    "bs": 8,
+    "sha256": "3b458aec3829e28745ee1512202ecec59e7eebd158864dbb3777b98ea433e947"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 2998,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 2,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1,
+      "lastSize": 3013
+    },
+    "enc": 71.90000000223517,
+    "dec": 12.799999997019768,
+    "old": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "new": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "fade",
+    "q": 32,
+    "bs": 16,
+    "sha256": "d7eaefff81d664d8597252ff0e73081b8d76628b86e3a0731d36e0cc66e9bcf1"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 2998,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 1,
+      "rate": 0,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 2,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 1
+    },
+    "enc": 229.59999999776483,
+    "dec": 12.5,
+    "old": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "new": {
+      "psnr": 39.37095612506059,
+      "de": 1.74667583071264,
+      "temporal": 1.139868224386274,
+      "ssim": 0.9864740269858558,
+      "bytes": 3058
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "fade",
+    "q": 32,
+    "bs": 8,
+    "sha256": "d7eaefff81d664d8597252ff0e73081b8d76628b86e3a0731d36e0cc66e9bcf1"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 5575,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 9,
+      "lastSize": 5852
+    },
+    "enc": 274.1000000014901,
+    "dec": 12,
+    "old": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "new": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "repeat",
+    "q": 32,
+    "bs": 16,
+    "sha256": "4c1b009f3b4df06a49febd2fc97a0e87b2e6cde1d75ee7a1ed025e5f035518c8"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 30,
+        "bytes": 5575,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 1,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 9,
+      "lastSize": 5881
+    },
+    "enc": 310.1000000014901,
+    "dec": 10.299999997019768,
+    "old": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "new": {
+      "psnr": 30.426623994157826,
+      "de": 6.567730246759879,
+      "temporal": 3.7620401580289657,
+      "ssim": 0.9343812720174572,
+      "bytes": 5635
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "repeat",
+    "q": 32,
+    "bs": 8,
+    "sha256": "4c1b009f3b4df06a49febd2fc97a0e87b2e6cde1d75ee7a1ed025e5f035518c8"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 15,
+        "bytes": 9230,
+        "mode": "LAYERS",
+        "bs": 16,
+        "model": {
+          "op": 3,
+          "p": [
+            28,
+            0
+          ]
+        },
+        "stats": [
+          38,
+          133,
+          0,
+          165,
+          0
+        ],
+        "maps": 137
+      },
+      {
+        "start": 15,
+        "n": 15,
+        "bytes": 10178,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 0,
+      "rate": 3,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 16,
+          "bytes": 9230
+        },
+        {
+          "start": 15,
+          "model": 1,
+          "bs": 16,
+          "bytes": null
+        },
+        {
+          "start": 15,
+          "model": 3,
+          "bs": 16,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 9,
+      "lastSize": 10227
+    },
+    "enc": 1693.4000000022352,
+    "dec": 30.399999998509884,
+    "old": {
+      "psnr": 33.19561070682586,
+      "de": 4.503592098455656,
+      "temporal": 4.5688264328009165,
+      "ssim": 0.9525277819899787,
+      "bytes": 19575
+    },
+    "new": {
+      "psnr": 33.651459552795316,
+      "de": 4.436481110029194,
+      "temporal": 4.218430037887863,
+      "ssim": 0.9570499982944582,
+      "bytes": 19488
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_cut",
+    "q": 32,
+    "bs": 16,
+    "sha256": "86efbdb702fb7f4e06ec42b3f25c6b47de9c8eb41a6ed1a800d31b01237a51e2"
+  },
+  {
+    "modes": [
+      {
+        "start": 0,
+        "n": 15,
+        "bytes": 9317,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      },
+      {
+        "start": 15,
+        "n": 15,
+        "bytes": 10178,
+        "mode": "YCL6",
+        "bs": null,
+        "model": null,
+        "stats": null,
+        "maps": null
+      }
+    ],
+    "tele": {
+      "guard": 1,
+      "rate": 3,
+      "attempts": [
+        {
+          "start": 0,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 0,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 15,
+          "model": 1,
+          "bs": 8,
+          "bytes": null
+        },
+        {
+          "start": 15,
+          "model": 3,
+          "bs": 8,
+          "bytes": null
+        }
+      ],
+      "lastFrame": 7,
+      "lastSize": 10225
+    },
+    "enc": 1099.3999999985099,
+    "dec": 20.5,
+    "old": {
+      "psnr": 33.19561070682586,
+      "de": 4.503592098455656,
+      "temporal": 4.5688264328009165,
+      "ssim": 0.9525277819899787,
+      "bytes": 19575
+    },
+    "new": {
+      "psnr": 33.19561070682586,
+      "de": 4.503592098455656,
+      "temporal": 4.5688264328009165,
+      "ssim": 0.9525277819899787,
+      "bytes": 19575
+    },
+    "parity": 30,
+    "seeks": 10,
+    "scene": "photo_cut",
+    "q": 32,
+    "bs": 8,
+    "sha256": "86efbdb702fb7f4e06ec42b3f25c6b47de9c8eb41a6ed1a800d31b01237a51e2"
+  }
+]
