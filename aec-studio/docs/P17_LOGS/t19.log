@@ -1,0 +1,2 @@
+PASS 3 GiB numeric limit; 720p60 19s accepted / 20s rejected; 720p30 30s accepted
+PASS over-budget export rejected before allocation, GUI and DEBUG agree

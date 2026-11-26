@@ -1,0 +1,3 @@
+1 11460 {"state": "serial", "workers": 1, "strategy": "fifo", "reason": null}
+max 11460 {"workers": 5, "strategy": "max", "maxSliceBytes": 67108864, "completed": 2, "total": 2, "peakActive": 2, "peakSliceBytes": 98304, "transferredBytes": 319488, "parts": [{"worker": 0, "index": 0, "kind": "video", "first": 0, "count": 12, "ms": 22.79999999998836, "startMs": 12, "wallMs": 63.40000000002328}, {"worker": 1, "index": 1, "kind": "audio", "first": 0, "count": 24576, "ms": 57.5, "startMs": 12.200000000011642, "wallMs": 98}], "state": "done", "budgetWaits": 0, "oversizedSlices": 0, "effectiveWorkers": 2, "assemblyMs": 4.899999999965075, "ms": 115.20000000001164, "workerWallMs": 161.40000000002328}
+PASS browser MAX import, bitwise container parity, no HTTP or page errors

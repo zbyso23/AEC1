@@ -1,4 +1,4 @@
-# AEC Studio — The Browser Awakening / P16 HYBRID AUTO checkpoint
+# AEC Studio — The Browser Awakening / P17 MAX ENCODE checkpoint
 
 Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, with direct AEC playback; not a public release.
 
@@ -74,3 +74,6 @@ Media > Motion compute: WASM SIMD (AECV1 / YCL), Inspector > YCL decode compute:
 
 ## P16 — HYBRID AUTO
 Tools → Calibrate actual backends → Use HYBRID AUTO. Session-local measured choices for encoder, YCL decoder, renderer, worker count and compatible media import. Explicit override remains available. Export retains manual CRF/bitrate semantics. No measured acceleration => reference path. `docs/P16_REPORT.md` explains policy, fixture sizes, raw timing/validation and limitations. `node tests/t25_hybrid.js`; `python3 tests/browser_hybrid.py --file` for local browser testing. DEBUG JSON includes `hybrid` decisions and actual measurements. 3 GiB budget unchanged.
+
+## P17 — MAX ENCODE
+Media → Use MAX ENCODE: calibrated compute (CPU reference without calibration), up to 8 logical-core workers, actual job cap, budget-aware backfill, deterministic assembly. YCL MP4 encoding no longer allocates unused intermediate RGB diagnostics or computes unused final color metrics; full reconstruction validation remains. No AEC format/quality change. See `docs/P17_REPORT.md` and `docs/P17_LOGS/`. Tests: `node tests/t26_max.js`, `node tests/t27_max_ycl.js`, `node tests/t28_max_swarm.js`, `python3 tests/browser_max.py`.

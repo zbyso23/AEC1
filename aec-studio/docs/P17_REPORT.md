@@ -1,0 +1,21 @@
+# P17 — MAX ENCODE
+
+P16 checkpoint extended. Compression profiles, QP, FPS, GOP/scene-cut decisions and AEC container syntax unchanged. P17 is an execution policy, not a higher-compression profile.
+
+## MAX execution policy
+Media → Use MAX ENCODE sets compute backend to HYBRID (calibrated or CPU reference if no calibration), and workers to MAX. Manual compute override remains available. MAX uses the available logical CPU count, limited to 8 and to actual independent jobs. With only one job the existing serial lane is used. AECV1 is one dependency chain; its audio checkpoints may run concurrently, but no forced new GOPs are introduced. AECV1 WebGPU (if manually selected or calibrated) has only one video task/device, with independent CPU audio jobs. YCL retains its existing independent segment sizes. MAX prioritizes longer video segments and fills otherwise idle lanes with smaller available jobs (backfill). Output is assembled in original logical order, independent of completion order. 64 MiB slice-copy cap remains; as before, one oversized job may run alone, and whole AECV1 video transfer is not a slice copy. Input media cap remains 3 GiB; this is not a total process memory guarantee. Existing FIFO mode, P16 calibrated policy and manual worker count remain unchanged. No SharedArrayBuffer or external runtime dependencies.
+
+## YCL hot path
+The bridge now offers an optional metrics flag, default true for laboratory callers. Only MP4 media encode paths pass false. This suppresses unused intermediate RGB exports in rp/mm/pr/ly/ot stages and final Lab/PSNR/temporal diagnostic metrics. Candidate comparisons, reconstruction, reference frames, final tgEncode expected RGB and independent full decode/pixel parity check remain mandatory. Seven full RGB frame outputs per source frame are no longer produced, not a claim about peak RAM. At 720p each is 2,764,800 bytes, or 19,353,600 bytes per frame of avoided cumulative allocations. Public reference/lab behavior remains unchanged by default.
+
+## Experiments
+AECV1 quantization lookup tested for all 52 QPs, both offsets, all signed magnitudes -4080..4080 and all 16 positions. Full-codec timings mixed; not included in runtime. Original AECV1 source restored byte-for-byte; experimental source retained under reference/p17_experiments and prior baseline under reference/p16_baseline. Raw timings in P17_LOGS/codec_bench.json and quant_final.log. No quantization speedup claimed.
+
+## Results
+- t27 compares baseline and final streams for five independent YCL fixtures, ECO/BALANCED/HIGH; all output bytes and default lab metrics identical. Instrumented render calls reduced by exactly 7/frame; 5-case raw data in ycl_parity.json. Single-run timings are observational (other tests running), not an isolated throughput benchmark.
+- t28 Node worker_threads actual serial vs MAX 2/4 workers, 16x16 26 frames, 96,013 mono PCM samples, 200,000-byte artificial copy cap. AECV1 serial 368 ms, MAX2 407 ms, MAX4 449 ms. YCL serial 2603 ms, MAX2 2073 ms, MAX4 1606 ms. Bitwise container parity, full decode, cancellation and closed workers. These are individual runs under shared load, not a P16-vs-P17 isolated speedup or a predictor of N4020 results.
+- t16 FIFO regression, t07 YCL, t14 1,089 golden frames, t22 143,208 SAD values/288 packets, t24 SIMD, t25 Hybrid policy, t19 3 GiB boundary and t06 260 golden AECV1 frames all passed in this work session; t06 also rerun after restoring the original encoder.
+- browser_max.py in-memory Chromium checks both codecs, real MP4 import, MAX preset, byte-identical complete containers and no external HTTP/page errors. No positive GPU validation and no direct file:// navigation test in this checkpoint. Full historical regression matrix and long/high-resolution benchmarks not run. Actual N4020/RTX testing remains necessary.
+
+## DEBUG FIRST
+swarm stats now include scheduling strategy, actual worker count, per-part start and wall times, transfer bytes, copy budget waits/oversized slices, assembly time and aggregate worker wall time. The MAX preset records selected compute policy. Sum of worker wall times is not CPU utilization or energy. P16 calibration state remains session-local. All new tests and raw logs retained in this project.

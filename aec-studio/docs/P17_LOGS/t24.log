@@ -1,0 +1,52 @@
+PASS 49 WHT/SSE configurations, 32 overflow cases, 4200 SAD cases, i64 SSE and fallback
+PASS YCL fixture planes 42 1089 {
+  requested: 'wasm',
+  active: 'wasm-simd',
+  fallback: null,
+  initMs: 2.896853,
+  heapBytes: 5636096,
+  heapGrows: 5,
+  uploadBytes: 159411262,
+  downloadBytes: 60731156,
+  sadCalls: 4200,
+  sseCalls: 36,
+  forwardCalls: 49,
+  inverseCalls: 171,
+  applyCalls: 1968,
+  preparedFrames: 3
+}
+SELFTEST {"ok":true,"cases":[{"w":17,"h":19,"exact":true,"forward":{"cpuMs":0.004397568290003673,"wasmMs":0.0027138822066471043,"speedup":1.6203976278825665},"inverse":{"cpuMs":0.002730700864422269,"wasmMs":0.001092324462890648,"speedup":2.4998990292645655},"sse":{"cpuMs":0.0006153474121093905,"wasmMs":0.0003232728271483909,"speedup":1.9034925314861972},"residual":{"cpuMs":0.003186223520042486,"wasmMs":0.001259546630859365,"speedup":2.5296590391961793}},{"w":160,"h":96,"exact":true,"forward":{"cpuMs":0.09236555384615293,"wasmMs":0.035261835777125654,"speedup":2.6194198858492346},"inverse":{"cpuMs":0.15841092105262974,"wasmMs":0.017924843283581546,"speedup":8.837506612832032},"sse":{"cpuMs":0.026749456570156076,"wasmMs":0.0018286061252476113,"speedup":14.62833149294736},"residual":{"cpuMs":0.12553977083333243,"wasmMs":0.021423169340463746,"speedup":5.859999929899022}},{"w":640,"h":360,"exact":true,"forward":{"cpuMs":3.334288749999928,"wasmMs":0.6171288499999946,"speedup":5.402905325200656},"inverse":{"cpuMs":1.5910121250000202,"wasmMs":0.1570761558441577,"speedup":10.12892196431478},"sse":{"cpuMs":0.3852545312499984,"wasmMs":0.02426775757575792,"speedup":15.875159871995972},"residual":{"cpuMs":3.3850177499999745,"wasmMs":0.32203255263157426,"speedup":10.511414831632411}},{"w":1280,"h":720,"exact":true,"forward":{"cpuMs":13.711610000000292,"wasmMs":2.4564571999999316,"speedup":5.581863995025304},"inverse":{"cpuMs":7.147649000000001,"wasmMs":0.8006095999999767,"speedup":8.92775829817705},"sse":{"cpuMs":1.6609337500000265,"wasmMs":0.10400825862068908,"speedup":15.969248711848326},"residual":{"cpuMs":15.016685999999936,"wasmMs":1.5171208749999323,"speedup":9.898147370756208}}],"encoders":[{"w":64,"h":48,"n":6,"exact":true,"cpuMs":1.6285687499999995,"wasmMs":1.1805578181818583,"speedup":1.3794908855104693},{"w":160,"h":96,"n":6,"exact":true,"cpuMs":4.540698333333542,"wasmMs":4.0130230000001275,"speedup":1.1314907323813987}],"requested":"wasm","active":"wasm-simd","fallback":null,"initMs":0.8621289999996407,"heapBytes":5636096,"heapGrows":5,"uploadBytes":4716069119,"downloadBytes":675486416,"sadCalls":17776,"sseCalls":75488,"forwardCalls":25663,"inverseCalls":43865,"applyCalls":40243,"preparedFrames":220}
+PASS media serial byte parity AECV1 {
+  requested: 'wasm',
+  active: 'wasm-simd',
+  fallback: null,
+  initMs: 0.8099400000000969,
+  heapBytes: 131072,
+  heapGrows: 0,
+  uploadBytes: 6144,
+  downloadBytes: 0,
+  sadCalls: 144,
+  sseCalls: 0,
+  forwardCalls: 0,
+  inverseCalls: 0,
+  applyCalls: 0,
+  preparedFrames: 3
+}
+PASS swarm assembly AECV1
+PASS media serial byte parity YCL {
+  requested: 'wasm',
+  active: 'wasm-simd',
+  fallback: null,
+  initMs: 0.7538359999998647,
+  heapBytes: 131072,
+  heapGrows: 0,
+  uploadBytes: 1674240,
+  downloadBytes: 98304,
+  sadCalls: 0,
+  sseCalls: 1593,
+  forwardCalls: 12,
+  inverseCalls: 72,
+  applyCalls: 72,
+  preparedFrames: 0
+}
+PASS swarm assembly YCL
