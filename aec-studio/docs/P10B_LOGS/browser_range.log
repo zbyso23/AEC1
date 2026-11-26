@@ -1,0 +1,2 @@
+PASS actual pointer selection {'start': 8.25, 'end': 9.9}
+PASS selected import, decoded waveform, waveform seek, offline

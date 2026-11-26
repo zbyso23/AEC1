@@ -35,3 +35,9 @@ Media / Samples / Lab / Tools tabs, shared codec quality, persistent monitor and
 
 ### P10 — JS TURBO
 First bit-exact optimization checkpoint for YCL: WHT4 butterfly, direct YUV420 conversion/render, motion prediction and integer search. Original P09 source retained for comparison in `reference/p09_baseline/`. Run `node tests/t14_turbo.js` and `node tests/turbo_bench.js`. See `docs/P10_REPORT.md` and `docs/P10_LOGS/` for measured results and caveats. Build and launch unchanged.
+
+## P10B — Clip range, waveform & 512 MiB media budget
+
+Select an input file, click **Select range / Source** (or Source in the monitor), then drag on its waveform or set IN/OUT in seconds. Click **Encode selected range → AEC**. Only the selected interval is imported; output starts at time zero, with duration rounded down to a whole output frame. Source and reconstructed AEC waveforms are distinct; the latter is derived from decoded PCM. Click the AEC waveform to seek. Use Clear range to return to whole-clip mode.
+
+Media input file, combined raw working payload and MP4 output caps are now 512 MiB (536870912 bytes) each; these are not a process RAM cap. MEMFS and codec buffers can coexist, and the browser/WASM may impose lower limits. No upfront allocation of 512 MiB. Maximum encoded selection/whole clip still 30 s and 1280×720 subject to raw budget. Per-segment Fortress limits remain unchanged. See `docs/P10B_REPORT.md` for tests and limitations. Earlier README sections describe historical checkpoints.
