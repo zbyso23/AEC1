@@ -27,6 +27,7 @@
     clone() { const f = new Frame(this.pw, this.ph); f.y.set(this.y); f.u.set(this.u); f.v.set(this.v); return f; }
     // Build a padded frame from tight I420 data (w x h, w/h even) by edge replication.
     static fromI420(src, w, h, pw, ph, out) {
+      const d=padDims(w,h); if(pw!==d[0]||ph!==d[1]||!src||src.length!==w*h*1.5||(out&&(out.pw!==pw||out.ph!==ph))) throw new AecError('E_DIM','invalid I420 input or padded frame');
       const f = out || new Frame(pw, ph);
       const cw = w >> 1, ch = h >> 1, pcw = pw >> 1, pch = ph >> 1;
       copyPad(src, 0, w, h, f.y, pw, ph);
@@ -55,7 +56,7 @@
       for (let i = w; i < pw; i++) dst[dRow + i] = last;
     }
   }
-  function padDims(w, h) { return [(w + 15) & ~15, (h + 15) & ~15]; }
+  function padDims(w, h) { if (!Number.isSafeInteger(w) || !Number.isSafeInteger(h) || w<2 || h<2 || w>8192 || h>8192 || (w&1) || (h&1)) throw new AecError('E_DIM','invalid I420 crop'); return [(w + 15) & ~15, (h + 15) & ~15]; }
 
   // ---- 4x4 Walsh transform (sequency order, symmetric => self-inverse up to /16) ----
   function walsh4(b) {
@@ -87,7 +88,15 @@
       this.blk = new Int32Array(16);
       this.lv = new Int16Array(16);
       this.pred = new Int32Array(16);
+      this.intraScratch = new Int32Array(16); this.mvScratch = new Int32Array(2);
+      this.fastPaths = {dc:0,full:0};
       this.qp = 24;
+    }
+    inspectFrame() {
+      const counts={skip:0,inter:0,intra:0};let nonzeroMv=0,maxMv=0;
+      for(let i=0;i<this.mbType.length;i++){counts[['skip','inter','intra'][this.mbType[i]]]++;const x=this.mvx[i],y=this.mvy[i];if(x||y)nonzeroMv++;maxMv=Math.max(maxMv,Math.abs(x),Math.abs(y));}
+      const codedBlocks=this.cbf.map(a=>a.reduce((n,v)=>n+v,0));
+      return {mbw:this.mbw,mbh:this.mbh,qp:this.qp,counts,nonzeroMv,maxMv,codedBlocks,fastPaths:{...this.fastPaths},mode:Array.from(this.mbType),mvx:Array.from(this.mvx),mvy:Array.from(this.mvy),residual:Array.from(this.cbf[0])};
     }
     resetContexts() { this.P.fill(1024); }
     beginFrame() { this.mbType.fill(MB_SKIP); this.mvx.fill(0); this.mvy.fill(0); for (const c of this.cbf) c.fill(0); }
@@ -100,12 +109,12 @@
       let ic = (mby > 0 && mbx + 1 < mbw) ? (mby - 1) * mbw + mbx + 1 : -1;
       if (ic < 0 && mby > 0 && mbx > 0) ic = (mby - 1) * mbw + mbx - 1;
       const n = (ia >= 0) + (ib >= 0) + (ic >= 0);
-      if (n === 0) return [0, 0];
+      const out=this.mvScratch;
+      if (n === 0) {out[0]=out[1]=0;return out;}
       const ax = ia >= 0 ? this.mvx[ia] : 0, ay = ia >= 0 ? this.mvy[ia] : 0;
       const bx = ib >= 0 ? this.mvx[ib] : 0, by = ib >= 0 ? this.mvy[ib] : 0;
       const cx = ic >= 0 ? this.mvx[ic] : 0, cy = ic >= 0 ? this.mvy[ic] : 0;
-      if (n === 1) return ia >= 0 ? [ax, ay] : ib >= 0 ? [bx, by] : [cx, cy];
-      return [med3(ax, bx, cx), med3(ay, by, cy)];
+      if (n === 1) {out[0]=ia>=0?ax:ib>=0?bx:cx;out[1]=ia>=0?ay:ib>=0?by:cy;} else {out[0]=med3(ax,bx,cx);out[1]=med3(ay,by,cy);} return out;
     }
 
     // Copy MC prediction for the whole macroblock (luma integer-pel, chroma half-pel bilinear) into cur.
@@ -144,8 +153,13 @@
     // Dequantise + inverse transform + add to prediction already stored in plane.
     addResidual(plane, stride, x, y, lv, qp) {
       const b = this.blk;
-      b.fill(0);
       const sq = STEPQ[qp];
+      let ac=0; for(let k=1;k<16;k++) ac |= lv[k];
+      if(!ac){
+        const l=lv[0],m=Math.abs(l),v=(m*sq*WQ[0]+128)>>8,delta=((l<0?-v:v)+8)>>4;
+        this.fastPaths.dc++; if(delta) for(let j=0;j<4;j++){const r=(y+j)*stride+x;for(let i=0;i<4;i++)plane[r+i]=clamp8(plane[r+i]+delta);} return;
+      }
+      this.fastPaths.full++; b.fill(0);
       for (let k = 0; k < 16; k++) {
         const l = lv[k];
         if (l !== 0) {
@@ -225,6 +239,9 @@
   function mcChroma(ref, dst, cw, ch, x0, y0, mvx, mvy) {
     const ix = mvx >> 1, iy = mvy >> 1, fx = mvx & 1, fy = mvy & 1;
     const sx = x0 + ix, sy = y0 + iy;
+    if(!fx&&!fy){
+      if(sx>=0&&sy>=0&&sx+8<=cw&&sy+8<=ch){for(let j=0;j<8;j++){const s=(sy+j)*cw+sx,d=(y0+j)*cw+x0;for(let i=0;i<8;i++)dst[d+i]=ref[s+i];}}else{for(let j=0;j<8;j++){const s=clampI(sy+j,ch)*cw,d=(y0+j)*cw+x0;for(let i=0;i<8;i++)dst[d+i]=ref[s+clampI(sx+i,cw)];}}return;
+    }
     const inside = sx >= 0 && sy >= 0 && sx + 9 <= cw && sy + 9 <= ch;
     for (let j = 0; j < 8; j++) {
       const d = (y0 + j) * cw + x0;
@@ -349,9 +366,13 @@
     }
     // src: Frame (padded). Returns {data, type, recon}
     encode(src, forceKey) {
+      if(!src||src.pw!==this.pw||src.ph!==this.ph) throw new AecError('E_DIM','source frame dimensions mismatch');
       let key = !!forceKey || !this.hasRef || this.gopPos >= this.gopMax;
+      const before=[this.stats.intraMB,this.stats.skipMB,this.stats.interMB];
       let res = this._encodeFrame(src, key);
       if (!key && res.intraFrac > 0.55) {          // scene cut: redo as keyframe
+        this.stats.intraMB=before[0];this.stats.skipMB=before[1];this.stats.interMB=before[2];
+        this.stats.sceneCuts=(this.stats.sceneCuts||0)+1;
         res = this._encodeFrame(src, true, res.probsBackup);
         key = true;
       }
@@ -507,7 +528,7 @@
       return c;
     }
     _encIntra(io, mx, my) {
-      const src = this.src, cur = this.cur, pr = this.pred, tmp = new Int32Array(16), P = this.P;
+      const src = this.src, cur = this.cur, pr = this.pred, tmp = this.intraScratch, P = this.P;
       const lv = this.lv;
       for (let pi = 0; pi < 3; pi++) {
         const n = pi === 0 ? 4 : 2, stride = cur.strides[pi], plane = cur.planes[pi], sp = src.planes[pi], pt = pi === 0 ? 0 : 1;
