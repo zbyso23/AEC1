@@ -1,0 +1,1 @@
+PASS assembled main and worker syntax

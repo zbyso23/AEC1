@@ -1,0 +1,745 @@
+  rc: 200k mixed symbols -> 111877 bytes
+t01_util_rc OK
+  qp  8:   6156 B/frame  PSNR 51.27 dB  mb(intra/skip/inter)=157/0/1691
+  qp 20:   1167 B/frame  PSNR 42.90 dB  mb(intra/skip/inter)=157/0/1691
+  qp 32:    271 B/frame  PSNR 36.64 dB  mb(intra/skip/inter)=159/326/1363
+  qp 44:    101 B/frame  PSNR 29.29 dB  mb(intra/skip/inter)=208/1272/368
+  static: I=903 B, P=10 B, P2=8 B
+  fuzz: 154 decoded (garbage but safe), 146 typed errors, 0 crashes
+t02_video OK
+  stereo q30: 85.1 kbps, SNR L 8.9 dB R 9.0 dB, segments 9, M/S frames 0
+  stereo q60: 141.4 kbps, SNR L 9.4 dB R 9.3 dB, segments 9, M/S frames 0
+  stereo q90: 198.9 kbps, SNR L 13.3 dB R 13.4 dB, segments 9, M/S frames 0
+  identical channels: 17.6 kbps, SNR 10.2 dB, M/S frames 142
+  fuzz: 2 decoded safely, 298 typed errors
+t03_audio OK
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK
+t05_infra OK: bounded queue, transfer, cancellation, timeout recovery, pool, diagnostics
+t06_video_parity OK: 22 cases / 260 frames, exact P03 packet/reconstruction SHA-256, closed-loop all planes, counts and invalid dimensions
+crowd_16.ycl9 19 71
+crowd_color_16.ycl9 19 33
+crowd_color_balanced.ycl9 19 34
+crowd_color_eco.ycl9 19 29
+crowd_mono_16.ycl9 19 24
+crowd_mono_balanced.ycl9 19 29
+crowd_mono_eco.ycl9 19 28
+cuts_16.ycla 30 34
+cuts_balanced.ycla 30 14
+cuts_eco.ycla 30 16
+earth_clip_eco.ycl9 30 162
+earth_repack_q32.ycl9 30 104
+fade_16.ycl9 30 25
+fade_balanced.yclc 30 12
+fade_eco.yclc 30 10
+football_16.ycl9 19 36
+football_balanced.yclc 19 31
+football_eco.yclc 19 36
+forced_temporal.yclc 19 30
+multi_mosaic_16.ycl9 19 18
+multi_mosaic_balanced.ycl9 19 13
+multi_mosaic_eco.ycl9 19 14
+multi_mosaic_level4.yclb 19 17
+opposed_16.ycl9 24 40
+overlay_16.ycl9 30 19
+overlay_balanced.yclc 30 16
+overlay_eco.yclc 30 14
+pan_16.ycl9 30 33
+pan_balanced.ycl9 30 28
+pan_eco.ycl9 30 31
+photo_cut_16.ycl9 30 28
+photo_cut_balanced.ycl9 30 26
+photo_cut_eco.ycl9 30 24
+photo_pan_16.ycl9 30 26
+photo_pan_balanced.ycl9 30 23
+photo_pan_eco.ycl9 30 24
+repeat_16.ycl9 30 9
+repeat_balanced.ycl9 30 9
+repeat_eco.ycl9 30 11
+translate_16.ycl9 30 28
+translate_balanced.ycl9 30 25
+translate_eco.ycl9 30 27
+{
+  "fixtures": 42,
+  "frames": 1089,
+  "bad": 252,
+  "rows": [
+    {
+      "name": "crowd_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 73176,
+      "ms": 70.78257400000001,
+      "hash": "a40fcaa7b9373275001d9fc0064693ce66c4b6bf5b07d1ad0a9e3572ee08d43c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 33.083327,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 34.16074400000002,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 28.509385000000066,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 24.265175,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 29.451598000000104,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 28.308050999999978,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "cuts_16.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 33.8236629999999,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_balanced.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 14.082180999999991,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_eco.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 15.950162000000091,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "earth_clip_eco.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 161.53950699999996,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "earth_repack_q32.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 103.58028999999988,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2111,
+      "ms": 25.27157199999965,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2064,
+      "ms": 12.374585999999908,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "fade_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2074,
+      "ms": 10.482265999999981,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31740,
+      "ms": 35.57147399999985,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "football_balanced.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 31.44271499999968,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_eco.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 35.908494999999675,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "forced_temporal.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 104722,
+      "ms": 30.127787999999782,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        13
+      ]
+    },
+    {
+      "name": "multi_mosaic_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 17.707911000000422,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 12.717021000000386,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 14.320395000000644,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_level4.yclb",
+      "magic": "YCLB",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 43708,
+      "ms": 16.978237000000263,
+      "hash": "710626687640c2eddfd7785a9c6f7616a8ef7c1ee10e36d5454ba009f0a80b7f",
+      "gopModes": [
+        11
+      ]
+    },
+    {
+      "name": "opposed_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 24,
+      "bytes": 35093,
+      "ms": 40.009540999999444,
+      "hash": "6660a851fa691c3c665e70533418b979d550dec4b9f61d37acaec742120dbd5a",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5969,
+      "ms": 18.621186000000307,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 15.791027999999642,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "overlay_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 13.844422000000122,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 32.50351699999919,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 28.308317999999417,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 30.636822000000393,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 27.995233000000553,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 25.655322999999953,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 24.47483999999986,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 26.266896999999517,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 23.169922000000042,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 24.193836999999803,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 9.355741999999736,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 9.056323000000702,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 10.916693999999552,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 27.607166999999208,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 24.79320800000096,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 26.672536000000036,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    }
+  ],
+  "enc": [
+    {
+      "profile": "eco",
+      "bytes": 3416,
+      "magic": "YCLA",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3780,
+          "ms": 579.764287
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3425,
+          "ms": 26.620113000000856
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3416,
+          "ms": 5.686690000000453
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 3416,
+          "ms": 3.1252930000009655
+        }
+      ],
+      "metric": {
+        "psnr": 28.502928493545507,
+        "de": 7.665155811987111,
+        "temporal": 13.496710633212327
+      },
+      "hash": "720b2ca3d401b3b241fded295fae1f857fa88e46558077ba3d50426adaef8684"
+    },
+    {
+      "profile": "balanced",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 510.95688899999914
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 17.33222300000125
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.001016000000163
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 57.02483399999983
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 428.778049999999
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    },
+    {
+      "profile": "high",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 602.2413640000013
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 16.491470000000845
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.90552899999966
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 36.18633000000045
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 400.1163940000006
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    }
+  ]
+}
+t07_ycl OK
+t08_ycl_geometry OK: 240 plane checks, 60 malformed q rejects; lossless YCL8→9→dictionary parity
+orch_opcode_0.orc3 48000 7200 [ 1, 1, 4 ]
+orch_opcode_1.orc3 48000 4800 [ 2, 3 ]
+orch_opcode_2.orc3 48000 2400 [ 0 ]
+Tracker chunk parity arcade
+Tracker chunk parity nocturne
+Tracker chunk parity orbit
+ORC3 roundtrip mdct 9913 [ 0 ] 0.7500498275853107
+ORC3 roundtrip auto 9913 [ 0 ] 0.7500498275853107
+PASS 3 ORC fixtures + tracker and container

@@ -1,0 +1,13 @@
+// Original tracker: OPL-inspired two-operator FM, not a chip emulator.
+const Tracker=(()=>{
+ const RATE=48000,TAU=2*Math.PI;
+ const instruments={bell:[2.01,3.2,9,.003],lead:[1,1.8,2.1,.012],bass:[1,2.4,4,.004],organ:[2,.75,.5,.018],pluck:[3,2.8,12,.002]};
+ const songs={arcade:{name:'Copper Runner',bpm:144,lead:'lead',chords:'pluck',melody:[69,72,74,76,74,72,69,-1,67,69,72,74,76,79,76,-1],roots:[45,43,41,43],minor:[1,0,0,0]},nocturne:{name:'Midnight Relay',bpm:96,lead:'bell',chords:'organ',melody:[64,-1,67,69,71,-1,69,67,62,-1,65,67,69,-1,65,-1],roots:[40,36,38,35],minor:[1,0,1,0]},orbit:{name:'Orbit of Brass',bpm:120,lead:'pluck',chords:'bell',melody:[60,64,67,72,71,67,64,62,65,69,72,77,76,72,69,67],roots:[36,41,43,38],minor:[0,0,0,1]}};
+ function song(id){if(!Object.hasOwn(songs,id))throw Error('Unknown tracker song');return songs[id]}
+ function row(id,r){const s=song(id),i=r%16,b=Math.floor(i/4),root=s.roots[b],third=s.minor[b]?3:4;return {lead:s.melody[i],bass:i%2===0?root+(i%4===2?12:0):-1,chord:i%4===0?[root+24,root+24+third,root+31]:[],drum:i%4===0?'kick':i%4===2?'snare':'hat'};}
+ function voice(note,t,len,kind){if(note<0||t<0||t>=len)return 0;const [ratio,index,decay,attack]=instruments[kind],f=440*2**((note-69)/12),phase=TAU*f*t,env=Math.min(1,t/attack)*Math.exp(-decay*t)*Math.min(1,(len-t)/.025);return env*Math.sin(phase+index*Math.exp(-decay*t*.7)*Math.sin(phase*ratio));}
+ function drum(kind,t,len,k){if(t<0||t>=len)return 0;const noise=((Math.imul((k^0x6ac531ad),1597334677)^(Math.imul(k,2654435761)>>>13))>>>0)/2147483648-1,fade=Math.min(1,t/.002,(len-t)/.01);return fade*(kind==='kick'?Math.sin(TAU*(45*t+8*(1-Math.exp(-24*t))))*Math.exp(-18*t):noise*Math.exp(-(kind==='snare'?24:65)*t));}
+ function render(id,first,count,channels){if(!Number.isSafeInteger(first)||first<0||!Number.isInteger(count)||count<0||count>RATE*6||![1,2].includes(channels))throw Error('Tracker range');const s=song(id),step=30/s.bpm,out=Array.from({length:channels},()=>new Float32Array(count));let last=-1,r,base;
+ for(let i=0;i<count;i++){const k=first+i,t=k/RATE,n=Math.floor(t/step),u=t-n*step;if(n!==last){r=row(id,n);base=row(id,n-n%4);last=n;}const lead=voice(r.lead,u,step,s.lead)*.19,bass=voice(r.bass,u,step,'bass')*.21;let chord=0;for(const note of base.chord)chord+=voice(note,u+(n%4)*step,step*4,s.chords)*.075;const beat=drum(r.drum,u,step,k)*.13;if(channels===1)out[0][i]=lead+bass+chord+beat;else{out[0][i]=lead+bass+chord*.64+beat;out[1][i]=lead*.69+bass+chord+beat*.83;}}return out;}
+ return {songs,instruments,row,render,RATE};})();
+if(typeof module!=='undefined')module.exports=Tracker;

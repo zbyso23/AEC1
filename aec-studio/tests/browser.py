@@ -21,7 +21,7 @@ with sync_playwright() as p:
  page.click('#refreshDebug');report=page.locator('#debug').inner_text();import json
  report=json.loads(report);assert report['probe']['tests']['transferableWorker']['ok'];assert report['probe']['tests']['wasmSIMD']['ok'];assert report['pool']['reused']>0;assert report['worker']['completed']>=5
  with page.expect_download() as debug: page.click('#exportDebug')
- assert json.loads(Path(debug.value.path()).read_text())['build']=='P04H'
+ assert json.loads(Path(debug.value.path()).read_text())['build']=='P05'
  page.click('#cancel');page.click('#demo');page.wait_for_function("document.querySelector('#position').textContent.includes('Frame 1/30')")
  # Compare cached forward/backward/random seek with fresh decode of the exact same clip.
  result=page.evaluate('''async()=>{const b=blob;const golden=[];for(const i of [0,1,2,7,9,10,19,20,29]){await rpc('open',{blob:b});const r=await rpc('frame',{frame:i,trace:false});golden[i]=new Uint8Array(r.buffer);}await rpc('open',{blob:b});let hits=0,decoded=0;for(const i of [0,1,2,7,9,9,10,19,20,29,2,7,0,1]){const r=await rpc('frame',{frame:i,trace:true}),a=new Uint8Array(r.buffer),g=golden[i];if(a.length!==g.length||a.some((v,j)=>v!==g[j]))throw Error('seek parity '+i);hits+=+r.video.cacheHit;decoded+=r.video.decodedFrames;}return {hits,decoded};}''');assert result['hits']>=7;print('Random seek parity PASS',result)

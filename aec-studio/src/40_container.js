@@ -46,7 +46,7 @@
     // seg: {data, firstSample, sampleCount}; must be contiguous
     addAudioSegment(seg) {
       if (seg.firstSample !== this.samples) throw new AecError('E_ARG', 'audio segments must be contiguous');
-      this.aIndex.push({ offset: this.pos, size: seg.data.length, firstSample: seg.firstSample, sampleCount: seg.sampleCount, crc: crc32(seg.data), mode: 0 });
+      this.aIndex.push({ offset: this.pos, size: seg.data.length, firstSample: seg.firstSample, sampleCount: seg.sampleCount, crc: crc32(seg.data), mode: this.p.audioCodec===2?1:0 });
       this.parts.push(seg.data); this.pos += seg.data.length; this.samples += seg.sampleCount;
     }
     // Returns {parts:[Uint8Array...], size}
@@ -62,14 +62,14 @@
       const dur = Math.max(this.hasVideo ? frameToTicks({ fpsNum: p.fpsNum || 1, fpsDen: p.fpsDen || 1 }, this.frames) : 0,
         this.hasAudio ? Math.floor(this.samples * TIMEBASE / p.sampleRate) : 0);
       const h = new ByteWriter(HEADER_LEN);
-      h.bytes(Uint8Array.from(MAGIC)); h.u16(1); h.u16(this.vIndex.some(e=>e.mode===1)?1:0); h.u32(HEADER_LEN);
+      h.bytes(Uint8Array.from(MAGIC)); h.u16(1); h.u16(p.audioCodec===2?2:this.vIndex.some(e=>e.mode===1)?1:0); h.u32(HEADER_LEN);
       h.u32((this.hasVideo ? 1 : 0) | (this.hasAudio ? 2 : 0));
       const cw = p.cropW || 0, ch = p.cropH || 0;
       h.u32(cw); h.u32(ch); h.u32((cw + 15) & ~15); h.u32((ch + 15) & ~15);
       h.u32(p.fpsNum || 0); h.u32(p.fpsDen || 0);
       h.u8(p.colorMatrix); h.u8(p.colorRange); h.u8(1); h.u8(p.profile);
       h.u32(this.frames); h.u32(p.gopMax || 0);
-      h.u32(p.sampleRate || 0); h.u8(p.channels || 0); h.u8(this.hasAudio ? 1 : 0); h.u16(this.hasAudio ? 1024 : 0);
+      h.u32(p.sampleRate || 0); h.u8(p.channels || 0); h.u8(this.hasAudio ? (p.audioCodec||1) : 0); h.u16(this.hasAudio && p.audioCodec!==2 ? 1024 : 0);
       h.u8(p.videoQp); h.u8(p.audioQuality); h.u16(0);
       h.u64(this.samples); h.u64(dur); h.u32(TIMEBASE);
       h.u32(this.vIndex.length); h.u32(this.aIndex.length); h.u32(0);
@@ -91,7 +91,7 @@
       const r = new ByteReader(hb, 4);
       const h = {};
       h.verMajor = r.u16(); h.verMinor = r.u16(); h.headerLen = r.u32(); h.flags = r.u32();
-      if (h.verMinor>1) throw new AecError('E_VERSION','unsupported AEC1 minor version');
+      if (h.verMinor>2) throw new AecError('E_VERSION','unsupported AEC1 minor version');
       if (h.verMajor !== 1) throw new AecError('E_VERSION', 'unsupported AEC1 major version ' + h.verMajor);
       if (h.headerLen !== HEADER_LEN) throw new AecError('E_HEADER', 'unexpected header length');
       if (h.flags & ~3) throw new AecError('E_FLAGS', 'unknown mandatory flags');
@@ -115,7 +115,7 @@
       if (h.hasAudio) {
         if (h.channels < 1 || h.channels > 2) throw new AecError('E_CHANNELS', 'bad channel count');
         if (h.sampleRate < 8000 || h.sampleRate > 192000) throw new AecError('E_HEADER', 'bad sample rate');
-        if (h.audioCodec !== 1 || h.audioBlock !== 1024) throw new AecError('E_UNSUPPORTED', 'unknown audio codec');
+        if (!(h.audioCodec===1&&h.audioBlock===1024) && !(h.verMinor===2&&h.audioCodec===2&&h.audioBlock===0&&[24000,48000].includes(h.sampleRate))) throw new AecError('E_UNSUPPORTED', 'unknown audio codec');
       }
       if (h.videoIndexCount > LIM.maxIndex || h.audioIndexCount > LIM.maxIndex) throw new AecError('E_INDEX', 'index too large');
       if (!h.hasVideo && h.videoIndexCount) throw new AecError('E_INDEX', 'video index without video track');
@@ -144,7 +144,7 @@
       const h = this.h; let pos = HEADER_LEN, next = 0;
       const chunks = [];
       for (const e of this.video) {
-        if (e.mode !== 0 && !(e.mode===1&&h.verMinor===1)) throw new AecError('E_UNSUPPORTED', 'unknown video chunk mode ' + e.mode);
+        if (e.mode !== 0 && !(e.mode===1&&h.verMinor>=1)) throw new AecError('E_UNSUPPORTED', 'unknown video chunk mode ' + e.mode);
         if(e.mode===1&&(e.frameCount>300||e.size>64*1024*1024||e.size<40))throw new AecError('E_INDEX','YCL segment bounds');
         if (e.firstFrame !== next || e.frameCount < 1 || e.frameCount > LIM.maxGopFrames) throw new AecError('E_INDEX', 'video index not contiguous');
         if (e.size > LIM.maxChunk || e.size < 2 + 4 * e.frameCount) throw new AecError('E_INDEX', 'video chunk size invalid');
@@ -153,7 +153,8 @@
       if (next !== h.videoFrames) throw new AecError('E_INDEX', 'video frame count mismatch');
       let ns = 0;
       for (const e of this.audio) {
-        if (e.mode !== 0) throw new AecError('E_UNSUPPORTED', 'unknown audio chunk mode');
+        if (e.mode !== (h.audioCodec===2?1:0)) throw new AecError('E_UNSUPPORTED', 'unknown audio chunk mode');
+        if(e.mode===1&&(e.sampleCount>h.sampleRate*6||e.size>64*1024*1024||e.size<37))throw new AecError('E_INDEX','ORC3 segment bounds');
         if (e.firstSample !== ns || e.sampleCount < 1 || e.sampleCount > LIM.maxAudioSegSamples) throw new AecError('E_INDEX', 'audio index not contiguous');
         if (e.size > LIM.maxChunk || e.size < 4) throw new AecError('E_INDEX', 'audio chunk size invalid');
         ns += e.sampleCount; chunks.push(e);

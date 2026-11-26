@@ -1,0 +1,3 @@
+orch_opcode_0.orc3 max 0 rms 0
+orch_opcode_1.orc3 max 0 rms 0
+orch_opcode_2.orc3 max 0 rms 0
