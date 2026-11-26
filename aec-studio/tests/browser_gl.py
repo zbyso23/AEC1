@@ -1,0 +1,24 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,sys,os
+root=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox','--autoplay-policy=no-user-gesture-required']+(['--enable-unsafe-swiftshader','--use-angle=swiftshader'] if '--software' in sys.argv else []));page=b.new_page(viewport={'width':1280,'height':720});errors=[];remote=[]
+ page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:remote.append(r.url) if r.url.startswith(('http:','https:')) else None)
+ if '--in-memory' in sys.argv:page.set_content((root/'index.html').read_text(),timeout=90000)
+ else:page.goto((root/'index.html').as_uri(),timeout=90000)
+ def wait(s,t=30000):page.wait_for_function(s,timeout=t)
+ # Test synchronous readback before presentation discards the framebuffer; compare flipped rows.
+ compare='''r=>{const frame=r||lastFrame; $('renderBackend').value='cpu';draw(frame);const ref=$('canvas').getContext('2d').getImageData(0,0,frame.w,frame.h).data;$('renderBackend').value='auto';draw(frame);const state=glRenderer.report();if(state.active!=='webgl2')throw Error(JSON.stringify(state));const g=$('glCanvas').getContext('webgl2'),data=new Uint8Array(ref.length);g.readPixels(0,0,frame.w,frame.h,g.RGBA,g.UNSIGNED_BYTE,data);let max=0,diffs=0;for(let y=0;y<frame.h;y++)for(let x=0;x<frame.w*4;x++){const d=Math.abs(ref[y*frame.w*4+x]-data[(frame.h-1-y)*frame.w*4+x]);max=Math.max(max,d);diffs+=Number(d!==0)}return {max,diffs,layout:frame.layout||'i420',w:frame.w,h:frame.h}}'''
+ page.set_input_files('#file',str(root/'tests/fixtures/player/gl_aecv1.aec'));wait('!busy && clip?.hasVideo');res=page.evaluate(compare,None);assert res['max']<=1,res;print('AECV1',res,flush=True)
+ page.select_option('#overlay','mode');wait("glRenderer.report().active==='cpu'");page.select_option('#overlay','none');wait("glRenderer.report().active==='webgl2'");print('overlay fallback PASS',flush=True)
+ page.click('#full');wait("document.fullscreenElement?.id==='player'");page.click('#play');wait("player.report().mode==='playing'");wait('player.report().position>.08');assert page.evaluate("glRenderer.report().active==='webgl2'");assert page.evaluate("player.report().clock==='AudioContext'");page.keyboard.press('f');wait('!document.fullscreenElement');page.evaluate('player.halt()');print('AEC fullscreen audio clock PASS',flush=True)
+ # Force real context loss, CPU redraw, restore and re-upload.
+ page.evaluate("window.lossExt=$('glCanvas').getContext('webgl2').getExtension('WEBGL_lose_context');lossExt.loseContext()");wait("glRenderer.report().contextLost && glRenderer.report().active==='cpu'");page.evaluate('lossExt.restoreContext()');wait("!glRenderer.report().contextLost && glRenderer.report().active==='webgl2'");print('context loss / restore PASS',flush=True)
+ page.set_input_files('#file',str(root/'tests/fixtures/ycl/football_eco.yclc'));wait('!busy && clip?.codec==="YCLC"');res=page.evaluate(compare,None);assert res['max']==0,res;print('YCL',res,flush=True)
+ page.evaluate('player.seekTo(.5,false)');wait('frame===Math.floor(.5*clip.fpsNum/clip.fpsDen)');res=page.evaluate(compare,None);assert res['max']==0,res;print('YCL seek',res,flush=True)
+ page.click('#play');wait("player.report().mode==='ended'",60000);assert page.evaluate('frame===clip.videoFrames-1');print('YCL EOF',page.evaluate('player.report()'),flush=True)
+ # Texture reuse, asymmetric colour pattern, multiple dimensions and synthetic 720p submission timing.
+ bench=page.evaluate('''cmp=>{const compare=eval('('+cmp+')'),out=[];for(const [w,h] of [[18,10],[320,180],[1280,720]]){let a=new Uint8Array(w*h*1.5),s=193;for(let i=0;i<a.length;i++){s=(Math.imul(s,1664525)+1013904223)>>>0;a[i]=s>>>24}let r={w,h,layout:'ycl420',buffer:a.buffer};const parity=compare(r);if(parity.max)throw Error(JSON.stringify(parity));r.layout='i420';const av=compare(r);if(av.max>1)throw Error(JSON.stringify(av));const before=glRenderer.report().textureAllocations;const times={};for(const mode of ['cpu','auto']){$('renderBackend').value=mode;for(let i=0;i<3;i++)draw(r);let t=performance.now();for(let i=0;i<20;i++)draw(r);times[mode]=(performance.now()-t)/20}if(glRenderer.report().textureAllocations!==before)throw Error('reallocation');out.push({w,h,parity,av,submitMs:times});}return out}''',compare);print('synthetic',json.dumps(bench),flush=True)
+ page.set_input_files('#file',str(root/'tests/fixtures/player/audio_only.aec'));wait('!busy && clip?.hasAudio && !clip.hasVideo');assert page.evaluate("glRenderer.report().active==='cpu' && $('glCanvas').hidden");print('audio-only reset PASS',flush=True)
+ assert not errors,errors;assert not remote,remote;print('GL report',json.dumps(page.evaluate('glRenderer.report()')),flush=True);b.close()

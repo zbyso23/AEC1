@@ -1,0 +1,46 @@
+renderer llvmpipe (LLVM 19.1.7, 256 bits) version OpenGL ES 3.2 Mesa 25.0.7-2
+[
+  {
+    "w": 18,
+    "h": 10,
+    "codec": "AECV1",
+    "maxError": 0,
+    "differentChannels": 0
+  },
+  {
+    "w": 18,
+    "h": 10,
+    "codec": "YCL",
+    "maxError": 0,
+    "differentChannels": 0
+  },
+  {
+    "w": 320,
+    "h": 180,
+    "codec": "AECV1",
+    "maxError": 0,
+    "differentChannels": 0
+  },
+  {
+    "w": 320,
+    "h": 180,
+    "codec": "YCL",
+    "maxError": 0,
+    "differentChannels": 0
+  },
+  {
+    "w": 1280,
+    "h": 720,
+    "codec": "AECV1",
+    "maxError": 1,
+    "differentChannels": 10
+  },
+  {
+    "w": 1280,
+    "h": 720,
+    "codec": "YCL",
+    "maxError": 0,
+    "differentChannels": 0
+  }
+]
+ES3 shader parity PASS

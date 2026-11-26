@@ -18,7 +18,7 @@ with sync_playwright() as p:
  page.click('#play');page.wait_for_function("player.report().mode==='playing'");page.click('#tab-tools');page.click('#tab-activity');page.click('#tab-debug');assert page.evaluate("window.refs.every((e,i)=>e===['canvas','timeline','transport','qp','sample','mediaFile'].map($)[i])");assert page.evaluate("player.report().mode==='playing'");page.click('#play');page.wait_for_function("player.report().mode==='paused'");assert page.locator('#liveMetrics').inner_text().startswith('PAUSED')
  page.click('#refreshDebug');assert json.loads(page.locator('#debug').inner_text())['ui']['workspace']=='tab-tools';
  with page.expect_download() as d:page.click('#exportDebug')
- assert json.loads(Path(d.value.path()).read_text())['build']=='P11B-P15A'
+ assert json.loads(Path(d.value.path()).read_text())['build']=='P12-P15A'
  page.click('#tab-video');page.click('#tab-media');page.screenshot(path=str(root/'docs/P10_LOGS/studio_1280.png'))
  for w,h in [(1920,1080),(960,600),(390,844)]:
   page.set_viewport_size({'width':w,'height':h});page.wait_for_timeout(100);assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,page.evaluate('document.documentElement.scrollWidth'));assert page.locator('#timeline').is_visible();assert page.locator('#play').is_visible();page.screenshot(path=str(root/f'docs/P10_LOGS/studio_{w}.png'));print('Layout',w,h,'PASS',flush=True)

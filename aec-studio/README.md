@@ -1,4 +1,4 @@
-# AEC Studio — The Browser Awakening / P11B checkpoint
+# AEC Studio — The Browser Awakening / P12 checkpoint
 
 Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, with direct AEC playback; not a public release.
 
@@ -54,3 +54,6 @@ Selecting an MP4 (file picker or media drop) immediately opens the original nati
 - Failed native open clears stale clip state and shows a visible error; debug report records file name, bytes, error code and worker stack. AEC1 layout and 512 MiB media budget unchanged.
 - Regression commands: `python tests/browser_native_open.py --in-memory`, `python tests/browser_source_preview.py --in-memory`, `node tests/t13_player.js`, `node tests/t04_container.js`. Browser suites also support direct file navigation by omitting `--in-memory`.
 - Both browser suites passed in memory. Local navigation here remains blocked by Chromium administrator policy. No claim of testing the user's specific AEC file or physical speaker output. The file must remain accessible throughout playback (indexed reads use Blob slices); an intermediate test removed its temporary file prematurely, final rerun kept it alive and passed.
+
+## P12 — GL ACCELERATOR
+Video inspector → Renderer: AUTO / WebGL2, CPU reference, WebGL2 preferred. AUTO and preferred both attempt GL and fall back safely in this checkpoint; adaptive selection is deferred to P16. AECV1 and YCL playback use packed YUV420 (YCL uses its exact integer color matrix). GL uses three R8UI textures and one triangle, with no production readback. CPU reference, overlays, context-loss recovery, original MP4 preview, fullscreen, export and Fortress remain available. No change to bitstream. See `docs/P12_REPORT.md`, logs under `docs/P12_LOGS`. Native browser WebGL2 is unavailable in the test container; the exact GLSL ES shader passes Mesa llvmpipe tests; physical GPU timing remains unverified. Run `node tests/t19_gl_planes.js`, `python tests/gl_shader_egl.py`, `python tests/browser_gl.py` on a WebGL2-capable machine. Next P13 GPU FORGE.

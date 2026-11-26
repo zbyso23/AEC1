@@ -1,0 +1,1 @@
+AECV1 CPU fallback {'requested': 'auto', 'active': 'cpu', 'reason': 'WebGL2 unavailable', 'renderer': None, 'maxTextureSize': None, 'contextLost': False, 'glFrames': 0, 'cpuFrames': 1, 'uploadBytes': 0, 'glSubmitMs': 0, 'cpuMs': 2.599999999976717, 'textureAllocations': 0, 'losses': 0}

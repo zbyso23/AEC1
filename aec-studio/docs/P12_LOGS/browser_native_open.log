@@ -1,0 +1,8 @@
+PASS actual AEC file picker
+PASS F after file picker, fullscreen play and transport
+PASS saved file reopen and same file reselect
+PASS AEC through media picker
+PASS drop onto active source preview
+PASS fullscreen Open AEC picker
+PASS visible invalid-file error and recovery
+PASS native audio playback, zero HTTP, zero page errors

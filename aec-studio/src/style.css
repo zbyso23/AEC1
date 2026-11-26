@@ -5,3 +5,5 @@
 .range-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.range-fields input{width:100%;min-width:0}.wave-panel{padding:3px 0 1px;min-width:0}.wave{width:100%;height:58px;display:block;background:#141c23;border:1px solid #354653;border-radius:4px;touch-action:none;cursor:crosshair}.wave-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:5px}.wave-actions button{font-size:11px;padding:4px 7px}.wave-actions output{white-space:normal;text-align:right}#sourcePanel .wave-panel{padding:8px 10px;background:#20262d}#aecWaveInfo{font-size:10px;display:block;margin-top:3px}#sourceTimeline{width:100%}#player:fullscreen .wave{height:44px}
 
 #openError{padding:8px 10px;color:#ffd5d0;background:#4a2629;border:1px solid #aa5b5b;border-radius:4px;overflow-wrap:anywhere;max-height:100px;overflow:auto}
+
+.screen canvas[hidden]{display:none!important}
