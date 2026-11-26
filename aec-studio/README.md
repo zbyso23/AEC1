@@ -47,3 +47,10 @@ Media import has a selectable worker count (AUTO/1/2/4/8); independent YCL segme
 
 ## P11B — Automatic source preview
 Selecting an MP4 (file picker or media drop) immediately opens the original native video in the Source monitor, paused and unmuted. Press native Play to audition audio, scrub, set IN/OUT, or drag the waveform. A new file clears the old selection and cancels old waveform analysis; starting an encoding stops and releases the source preview and returns to AEC. Browser-native codec support is required for preview; FFmpeg import remains independently available. Existing 512 MiB media budget and 30-second selection limit remain. Debug JSON includes native playback state, metadata and source errors. Tested: `node tests/t15_range.js` and `python tests/browser_source_preview.py --in-memory` (test-only autoplay policy override). No physical audio output measurement, direct file:// or full regression in this checkpoint.
+
+## P11C — AEC reopen / fullscreen hotfix
+- Open AEC from top picker, Media picker, monitor drop (including when Source is active), or fullscreen transport. Repeat selection of same file is supported. Native open never uses FFmpeg.
+- F works when focus is on the file picker; fullscreen styling only scales the picture canvas, not the waveform. Controls retain the 2.2 s hide / 28 px reveal behavior.
+- Failed native open clears stale clip state and shows a visible error; debug report records file name, bytes, error code and worker stack. AEC1 layout and 512 MiB media budget unchanged.
+- Regression commands: `python tests/browser_native_open.py --in-memory`, `python tests/browser_source_preview.py --in-memory`, `node tests/t13_player.js`, `node tests/t04_container.js`. Browser suites also support direct file navigation by omitting `--in-memory`.
+- Both browser suites passed in memory. Local navigation here remains blocked by Chromium administrator policy. No claim of testing the user's specific AEC file or physical speaker output. The file must remain accessible throughout playback (indexed reads use Blob slices); an intermediate test removed its temporary file prematurely, final rerun kept it alive and passed.
