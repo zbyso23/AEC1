@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import json,base64,re
+root=Path(__file__).resolve().parent
+core='\n'.join((root/'src'/n).read_text() for n in ['00_util.js','10_rc.js','20_video.js','30_audio.js','40_container.js'])
+def js(s): return json.dumps(s,ensure_ascii=True).replace('<','\\u003c')
+assets={'worker':core+'\n'+(root/'src/worker.js').read_text(),'ffmpeg':(root/'vendor/ffmpeg-core.js').read_text()+'\n'+(root/'src/media-worker.js').read_text()}
+html=(root/'src/shell.html').read_text()
+html=html.replace('<!--CSS-->',(root/'src/style.css').read_text()).replace('<!--ASSETS-->', 'const ASSETS='+js(assets)+';').replace('<!--APP-->', '\n'.join((root/'src'/n).read_text() for n in ['reactive.js','infra.js','probe.js','app.js']))
+html=html.replace('<!--WASM-->',base64.b64encode((root/'vendor/ffmpeg-core.wasm').read_bytes()).decode())
+(root/'index.html').write_text(html);print('index.html',len(html),'characters')

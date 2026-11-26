@@ -1,0 +1,1 @@
+self.onmessage=async({data})=>{try{const core=await createFFmpegCore({wasmBinary:new Uint8Array(data.buffer)});const lines=[];core.setLogger(x=>{if(lines.length<20)lines.push(x.message)});const ret=core.exec('-version');self.postMessage({ret,lines})}catch(e){self.postMessage({error:String(e)})}};

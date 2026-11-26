@@ -1,0 +1,77 @@
+  rc: 200k mixed symbols -> 111877 bytes
+t01_util_rc OK
+  qp  8:   6156 B/frame  PSNR 51.27 dB  mb(intra/skip/inter)=157/0/1691
+  qp 20:   1167 B/frame  PSNR 42.90 dB  mb(intra/skip/inter)=157/0/1691
+  qp 32:    271 B/frame  PSNR 36.64 dB  mb(intra/skip/inter)=159/326/1363
+  qp 44:    101 B/frame  PSNR 29.29 dB  mb(intra/skip/inter)=208/1272/368
+  static: I=903 B, P=10 B, P2=8 B
+  fuzz: 154 decoded (garbage but safe), 146 typed errors, 0 crashes
+t02_video OK
+  stereo q30: 85.1 kbps, SNR L 8.9 dB R 9.0 dB, segments 9, M/S frames 0
+  stereo q60: 141.4 kbps, SNR L 9.4 dB R 9.3 dB, segments 9, M/S frames 0
+  stereo q90: 198.9 kbps, SNR L 13.3 dB R 13.4 dB, segments 9, M/S frames 0
+  identical channels: 17.6 kbps, SNR 10.2 dB, M/S frames 142
+  fuzz: 2 decoded safely, 298 typed errors
+t03_audio OK
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK
+t05_infra OK: bounded queue, transfer, cancellation, timeout recovery, pool, diagnostics
+{
+  "protocol": "about:",
+  "secureContext": false,
+  "crossOriginIsolated": false,
+  "hardwareConcurrency": 5,
+  "tests": {
+    "wasm": {
+      "ok": true,
+      "detail": "instantiated",
+      "ms": 1.1999999999534339
+    },
+    "wasmSIMD": {
+      "ok": true,
+      "detail": true,
+      "ms": 0.5999999998603016
+    },
+    "transferableWorker": {
+      "ok": true,
+      "detail": "roundtrip + detachment verified",
+      "ms": 11.100000000093132
+    },
+    "webgl2": {
+      "ok": false,
+      "error": "Error: no context",
+      "ms": 3
+    },
+    "offscreenCanvas": {
+      "ok": true,
+      "detail": true,
+      "ms": 1.3000000000465661
+    },
+    "webGPU": {
+      "ok": false,
+      "error": "Error: no adapter",
+      "ms": 0.19999999995343387
+    },
+    "webCodecs": {
+      "ok": false,
+      "error": "ReferenceError: VideoDecoder is not defined",
+      "ms": 1.1999999999534339
+    },
+    "audioOffline": {
+      "ok": true,
+      "detail": true,
+      "ms": 2.6000000000931323
+    },
+    "sharedArrayBuffer": {
+      "ok": false,
+      "error": "ReferenceError: SharedArrayBuffer is not defined",
+      "ms": 0.09999999986030161
+    }
+  }
+}
+FFmpeg test passed ffmpeg version 5.1.4 Copyright (c) 2000-2023 the FFmpeg developers
+built with emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.40 (5c27e79dd0a9c4e27ef2326841698cdd4f6b5784)
+configuration: --target-os=none --arch=x86_32 --enable-cross-compile --disable-asm --disable-stripping --disable-programs --disable-doc --disable-debug --disable-runtime-cpudetect --disable-autodetect --nm=emnm --ar=emar --ranlib=emranlib --cc=emcc --cxx=em++ --objcc=emcc --dep-cc=emcc --extra-cflags
+Browser smoke PASS: generate, seek, save, reopen, FFmpeg, no HTTP requests
+
+Direct file browser smoke: BLOCKED (net::ERR_BLOCKED_BY_ADMINISTRATOR); in-memory smoke PASS. Debug JSON, SIMD validation, transfer detachment, buffer reuse and reset/reopen asserted.
