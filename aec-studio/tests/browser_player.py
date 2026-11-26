@@ -9,7 +9,7 @@ with sync_playwright() as p:
  else: page.goto((root/'index.html').as_uri(),timeout=90000)
  def wait(expr,timeout=30000):page.wait_for_function(expr,timeout=timeout)
  def snap():return page.evaluate('player.report()')
- page.select_option('#sample','sync');page.select_option('#song','arcade');page.click('#sampleGenerate');wait('!busy && clip?.videoFrames===72',90000)
+ page.click('#tab-samples');page.select_option('#sample','sync');page.select_option('#song','arcade');page.click('#sampleGenerate');wait('!busy && clip?.videoFrames===72',90000)
  page.click('#play');wait("player.report().mode==='playing'");wait('frame>=12');page.click('#play');wait("player.report().mode==='paused'");f=page.evaluate('frame');page.wait_for_timeout(300);assert page.evaluate('frame')==f;assert snap()['audioNodes']==0
  page.click('#next');wait(f'frame==={f+1}');page.click('#prev');wait(f'frame==={f}');page.evaluate("player.seekTo(2.25,false)");wait('frame===54 && player.report().position===2.25');page.click('#play');wait("player.report().mode==='playing'");assert snap()['clock']=='AudioContext';page.click('#mute');assert page.locator('#mute').get_attribute('aria-pressed')=='true';page.locator('#volume').evaluate("e=>{e.value=.3;e.dispatchEvent(new Event('input'))}");page.click('#mute');wait("player.report().mode==='ended'");assert page.evaluate('frame')==71;assert snap()['audioNodes']==0;print('AV play pause seek mute EOF',json.dumps(snap()))
  page.click('#play');wait("player.report().mode==='playing'");page.evaluate("player.seekTo(1.25,true);player.seekTo(2.5,true);player.seekTo(.5,true)");wait("player.report().mode==='playing' && frame>=12 && frame<40");page.click('#stop');wait('frame===0 && player.report().mode==="paused"');assert snap()['audioNodes']==0

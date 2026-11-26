@@ -1,0 +1,1 @@
+t05_infra OK: bounded queue, transfer, cancellation, timeout recovery, pool, diagnostics

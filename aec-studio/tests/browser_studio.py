@@ -1,0 +1,29 @@
+from pathlib import Path
+import json, sys
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--autoplay-policy=no-user-gesture-required']);page=b.new_page(viewport={'width':1280,'height':720},accept_downloads=True);errors=[];remote=[]
+ page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:remote.append(r.url) if r.url.startswith(('http:','https:')) else None)
+ if '--in-memory' in sys.argv:page.set_content((root/'index.html').read_text(),timeout=90000)
+ else:page.goto((root/'index.html').as_uri(),timeout=90000)
+ page.wait_for_function('!!window.studioUI');page.evaluate("window.refs=['canvas','timeline','transport','qp','sample','mediaFile'].map($)")
+ assert page.locator('#panel-media').is_visible() and not page.locator('#panel-samples').is_visible()
+ page.click('#tab-samples');page.select_option('#song','nocturne');page.select_option('#sample','sync');page.click('#tab-lab');page.fill('#qp','25');page.click('#tab-samples');assert page.locator('#song').input_value()=='nocturne';assert page.locator('#qp').input_value()=='25'
+ page.locator('#tab-samples').focus();page.keyboard.press('ArrowRight');assert page.locator('#tab-lab').get_attribute('aria-selected')=='true';page.keyboard.press('Home');assert page.locator('#tab-media').get_attribute('aria-selected')=='true'
+ split=page.locator('#splitter').bounding_box();page.mouse.move(split['x']+3,split['y']+30);page.mouse.down();page.mouse.move(410,split['y']+30,steps=5);page.mouse.up();assert int(page.locator('#splitter').get_attribute('aria-valuenow'))>=400
+ page.locator('#splitter').focus();page.keyboard.press('ArrowLeft');assert int(page.locator('#splitter').get_attribute('aria-valuenow'))<410
+ page.click('#toggleSidebar');assert not page.locator('#sidebar').is_visible();page.click('#showSidebar');assert page.locator('#sidebar').is_visible()
+ page.click('#tab-samples');page.click('#sampleGenerate');page.wait_for_function('!busy && clip?.videoFrames===72',timeout=90000);assert 'FPS' in page.locator('#clipMeta').inner_text()
+ page.click('#play');page.wait_for_function("player.report().mode==='playing'");page.click('#tab-tools');page.click('#tab-activity');page.click('#tab-debug');assert page.evaluate("window.refs.every((e,i)=>e===['canvas','timeline','transport','qp','sample','mediaFile'].map($)[i])");assert page.evaluate("player.report().mode==='playing'");page.click('#play');page.wait_for_function("player.report().mode==='paused'");assert page.locator('#liveMetrics').inner_text().startswith('PAUSED')
+ page.click('#refreshDebug');assert json.loads(page.locator('#debug').inner_text())['ui']['workspace']=='tab-tools';
+ with page.expect_download() as d:page.click('#exportDebug')
+ assert json.loads(Path(d.value.path()).read_text())['build']=='P09'
+ page.click('#tab-video');page.click('#tab-media');page.screenshot(path=str(root/'docs/P09_LOGS/studio_1280.png'))
+ for w,h in [(1920,1080),(960,600),(390,844)]:
+  page.set_viewport_size({'width':w,'height':h});page.wait_for_timeout(100);assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(w,page.evaluate('document.documentElement.scrollWidth'));assert page.locator('#timeline').is_visible();assert page.locator('#play').is_visible();page.screenshot(path=str(root/f'docs/P09_LOGS/studio_{w}.png'));print('Layout',w,h,'PASS',flush=True)
+ page.set_viewport_size({'width':1280,'height':720});page.click('#full');page.wait_for_function("document.fullscreenElement?.id==='player'");page.mouse.move(640,100);page.wait_for_timeout(2500);assert not page.locator('#player').evaluate("e=>e.classList.contains('transport-visible')");page.mouse.move(640,710);page.wait_for_function("document.querySelector('#player').classList.contains('transport-visible')");page.keyboard.press('f');page.wait_for_function('!document.fullscreenElement')
+ # Drag and drop using actual browser DataTransfer (synthetic input event, real app handler).
+ raw=(root/'tests/fixtures/player/audio_only.aec').read_bytes();page.evaluate('''bytes=>{let d=new DataTransfer();d.items.add(new File([new Uint8Array(bytes)],'audio_only.aec'));$('screen').dispatchEvent(new DragEvent('drop',{dataTransfer:d,bubbles:true,cancelable:true}))}''',list(raw));page.wait_for_function('!busy && clip?.hasAudio && !clip?.hasVideo');assert page.locator('#screen').get_attribute('data-empty')=='true';assert page.evaluate('lastFrame===null')
+ raw=(root/'tests/fixtures/media/h264_aac.mp4').read_bytes();page.evaluate('''bytes=>{let d=new DataTransfer();d.items.add(new File([new Uint8Array(bytes)],'test.mp4',{type:'video/mp4'}));$('screen').dispatchEvent(new DragEvent('drop',{dataTransfer:d,bubbles:true,cancelable:true}))}''',list(raw));assert page.locator('#tab-media').get_attribute('aria-selected')=='true';assert not page.locator('#mediaImport').is_disabled();assert not page.evaluate('busy')
+ page.click('#previewSource');assert page.locator('#sourcePanel').is_visible() and not page.locator('#player').is_visible();assert page.evaluate('studioUI.sourceActive()');page.wait_for_function("$('sourceVideo').readyState>=1 || !!$('sourceVideo').error");print('Source native preview',page.evaluate("({ready:$('sourceVideo').readyState,error:$('sourceVideo').error?.code})"),flush=True);page.click('#previewAEC');assert page.locator('#player').is_visible() and not page.locator('#sourcePanel').is_visible();assert page.evaluate("!$('sourceVideo').hasAttribute('src')");page.click('#cancel');assert page.locator('#screen').get_attribute('data-empty')=='true';assert page.locator('#play').is_disabled();assert not errors,errors;assert not remote,remote;print('P09 UI PASS: tabs, state, identity, resizing, playback, fullscreen, export debug, drop, reset; zero HTTP',flush=True);b.close()

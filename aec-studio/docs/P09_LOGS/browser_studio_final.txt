@@ -1,0 +1,5 @@
+Layout 1920 1080 PASS
+Layout 960 600 PASS
+Layout 390 844 PASS
+Source native preview {'ready': 4, 'error': None}
+P09 UI PASS: tabs, state, identity, resizing, playback, fullscreen, export debug, drop, reset; zero HTTP

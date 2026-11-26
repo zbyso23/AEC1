@@ -12,7 +12,7 @@ with sync_playwright() as p:
   h=page.evaluate('clip'); assert h['codec']==name[-4:].upper(),(name,h)
   page.locator('#timeline').evaluate("e=>{e.value=e.max;e.dispatchEvent(new Event('change'))}");page.wait_for_function(f"document.querySelector('#position').textContent.includes('Frame {h['videoFrames']}/{h['videoFrames']}')")
   v=page.evaluate('lastFrame.video');assert v['codec']==h['codec'];print('open/seek',name,v['gopMode'],flush=True)
- page.click('#yclWrap');page.wait_for_function("clip?.codec==='YCL segment / AEC1.1' && document.querySelector('#status').textContent==='Idle'");assert page.evaluate('lastFrame.layout')=='rgb24'
+ page.click('#tab-lab');page.click('#yclWrap');page.wait_for_function("clip?.codec==='YCL segment / AEC1.1' && document.querySelector('#status').textContent==='Idle'");assert page.evaluate('lastFrame.layout')=='rgb24'
  with page.expect_download() as dl:page.click('#save')
  saved=Path(dl.value.path());assert saved.read_bytes()[:4]==b'AEC1';page.set_input_files('#file',str(saved));page.wait_for_function("clip?.codec==='YCL segment / AEC1.1' && document.querySelector('#status').textContent==='Idle'")
  page.fill('#yclW','48');page.fill('#yclH','32');page.fill('#yclN','5');page.fill('#yclG','3');page.click('#yclEncode');page.wait_for_function("document.querySelector('#status').textContent==='Idle' && lastEncode?.codec?.startsWith('YCL')",timeout=90000)

@@ -1,0 +1,2 @@
+  rc: 200k mixed symbols -> 111877 bytes
+t01_util_rc OK
