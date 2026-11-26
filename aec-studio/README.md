@@ -32,3 +32,6 @@ Tests: `node tests/t13_player.js`, `node tests/make_player_fixtures.js`, `python
 
 ## P09 — Studio workspace
 Media / Samples / Lab / Tools tabs, shared codec quality, persistent monitor and inspector, draggable/collapsible sidebar, status and live playback counters. Source toggles to a native local-file video preview (only where the browser supports that source); AEC uses the original direct player and is paused when changing preview. No synchronized split comparison. Drop a single AEC/raw YCL onto the monitor to open; dropping a standard video selects it for import without silently encoding it. Fullscreen transport remains unchanged (2.2 s / bottom 28 px). Export debug JSON includes UI state. Screenshots and test logs: `docs/P09_LOGS/`. Browser UI test: `python tests/browser_studio.py --in-memory` or omit flag for direct file. No new codec algorithms; all previous import/export caps apply.
+
+### P10 — JS TURBO
+First bit-exact optimization checkpoint for YCL: WHT4 butterfly, direct YUV420 conversion/render, motion prediction and integer search. Original P09 source retained for comparison in `reference/p09_baseline/`. Run `node tests/t14_turbo.js` and `node tests/turbo_bench.js`. See `docs/P10_REPORT.md` and `docs/P10_LOGS/` for measured results and caveats. Build and launch unchanged.

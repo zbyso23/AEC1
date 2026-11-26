@@ -1,0 +1,5 @@
+AECV1+ORC3 full decode {"level":"decode","videoChunks":3,"audioChunks":3,"framesDecoded":72,"samplesDecoded":144000,"bytes":69355,"ms":202.777338}
+raw YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":36.16067599999997}
+wrapped YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":19.481182999999874}
+YCLC+ORC3 hybrid full decode {"level":"decode","videoChunks":1,"audioChunks":3,"framesDecoded":19,"samplesDecoded":144000,"bytes":131474,"ms":106.87928299999999}
+31 recomputed-CRC structural/packet attacks rejected; 10 invalid seeks; 25 exact clock cases; short-read and early index rejection; full decode integration PASS

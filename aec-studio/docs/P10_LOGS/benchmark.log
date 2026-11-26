@@ -1,0 +1,20 @@
+720p RGB → YUV420 51.81 41.49 1.25
+720p YUV420 → RGB 62.29 13.45 4.63
+720p fractional prediction 28.78 10.30 2.80
+720p WHT transform 50.18 18.38 2.73
+720p motion search ECO 269.79 19.52 13.82
+fade ECO encode 227.51 219.01 1.04
+fade decode 0.39 0.26 1.51
+packet parity fade eco 806 7bbf51ea200b3ae7ccffa69c0637d4a78f05417cd890900805d51ff60a9b4c34
+packet parity fade balanced 806 7bbf51ea200b3ae7ccffa69c0637d4a78f05417cd890900805d51ff60a9b4c34
+packet parity fade high 806 7bbf51ea200b3ae7ccffa69c0637d4a78f05417cd890900805d51ff60a9b4c34
+football ECO encode 277.51 269.43 1.03
+football decode 0.71 0.48 1.48
+packet parity football eco 1561 785acd16b6b48cf2fc84ebc551782105e539ed5d22fd5d2f412a1ff3aaacde21
+packet parity football balanced 1549 37547abeaa52925b746d56cadc4f8684da48a41590ce140a3a69250e9da8d303
+packet parity football high 1549 37547abeaa52925b746d56cadc4f8684da48a41590ce140a3a69250e9da8d303
+crowd_color ECO encode 211.49 192.30 1.10
+crowd_color decode 0.52 0.34 1.54
+packet parity crowd_color eco 1812 0a362e9d545b160e71973cab5f5f3c167edee43ba8f6d6c944d09612be8fac56
+packet parity crowd_color balanced 1751 5d1afd7c08a194b68faf7bf46bfe061e88aade4b0bda8e98f92c13ad050a01e5
+packet parity crowd_color high 1751 5d1afd7c08a194b68faf7bf46bfe061e88aade4b0bda8e98f92c13ad050a01e5

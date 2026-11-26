@@ -1,0 +1,2 @@
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK

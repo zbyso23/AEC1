@@ -1,0 +1,716 @@
+crowd_16.ycl9 19 47
+crowd_color_16.ycl9 19 17
+crowd_color_balanced.ycl9 19 14
+crowd_color_eco.ycl9 19 16
+crowd_mono_16.ycl9 19 13
+crowd_mono_balanced.ycl9 19 11
+crowd_mono_eco.ycl9 19 13
+cuts_16.ycla 30 13
+cuts_balanced.ycla 30 4
+cuts_eco.ycla 30 4
+earth_clip_eco.ycl9 30 43
+earth_repack_q32.ycl9 30 33
+fade_16.ycl9 30 9
+fade_balanced.yclc 30 5
+fade_eco.yclc 30 2
+football_16.ycl9 19 9
+football_balanced.yclc 19 11
+football_eco.yclc 19 10
+forced_temporal.yclc 19 20
+multi_mosaic_16.ycl9 19 11
+multi_mosaic_balanced.ycl9 19 9
+multi_mosaic_eco.ycl9 19 8
+multi_mosaic_level4.yclb 19 13
+opposed_16.ycl9 24 10
+overlay_16.ycl9 30 10
+overlay_balanced.yclc 30 6
+overlay_eco.yclc 30 7
+pan_16.ycl9 30 12
+pan_balanced.ycl9 30 6
+pan_eco.ycl9 30 6
+photo_cut_16.ycl9 30 5
+photo_cut_balanced.ycl9 30 5
+photo_cut_eco.ycl9 30 5
+photo_pan_16.ycl9 30 5
+photo_pan_balanced.ycl9 30 4
+photo_pan_eco.ycl9 30 5
+repeat_16.ycl9 30 2
+repeat_balanced.ycl9 30 2
+repeat_eco.ycl9 30 2
+translate_16.ycl9 30 9
+translate_balanced.ycl9 30 4
+translate_eco.ycl9 30 4
+{
+  "fixtures": 42,
+  "frames": 1089,
+  "bad": 252,
+  "rows": [
+    {
+      "name": "crowd_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 73176,
+      "ms": 46.945797,
+      "hash": "a40fcaa7b9373275001d9fc0064693ce66c4b6bf5b07d1ad0a9e3572ee08d43c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 16.813236000000018,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 13.636870000000044,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 15.657230000000027,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 13.197185999999988,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 11.383794999999964,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 12.695773000000145,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "cuts_16.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 13.455120000000079,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_balanced.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 3.5605419999999413,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_eco.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 3.587876000000051,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "earth_clip_eco.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 42.563470999999936,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "earth_repack_q32.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 32.9945909999999,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2111,
+      "ms": 8.695537999999942,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2064,
+      "ms": 4.527152999999998,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "fade_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2074,
+      "ms": 1.9143300000000636,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31740,
+      "ms": 8.54876000000013,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "football_balanced.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 11.265697000000273,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_eco.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 10.195015999999669,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "forced_temporal.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 104722,
+      "ms": 20.1824459999998,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        13
+      ]
+    },
+    {
+      "name": "multi_mosaic_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 11.34595999999965,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 8.565913999999793,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 8.171565999999984,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_level4.yclb",
+      "magic": "YCLB",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 43708,
+      "ms": 13.258972999999969,
+      "hash": "710626687640c2eddfd7785a9c6f7616a8ef7c1ee10e36d5454ba009f0a80b7f",
+      "gopModes": [
+        11
+      ]
+    },
+    {
+      "name": "opposed_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 24,
+      "bytes": 35093,
+      "ms": 10.047913000000335,
+      "hash": "6660a851fa691c3c665e70533418b979d550dec4b9f61d37acaec742120dbd5a",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5969,
+      "ms": 9.920266999999967,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 6.061975999999959,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "overlay_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 6.610298999999941,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 12.29493199999979,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 5.971688000000086,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 5.893293999999969,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 5.050682000000052,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 4.7558899999999085,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 4.821379999999863,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.538622000000032,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.456779999999981,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.6295860000000175,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.8762190000002192,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.5927840000003926,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.5750450000005003,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 8.697328999999627,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 3.640943000000334,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 3.588471000000027,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    }
+  ],
+  "enc": [
+    {
+      "profile": "eco",
+      "bytes": 3416,
+      "magic": "YCLA",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3780,
+          "ms": 506.88554999999997
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3425,
+          "ms": 25.86662299999989
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3416,
+          "ms": 6.567971999999827
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 3416,
+          "ms": 1.7042330000003858
+        }
+      ],
+      "metric": {
+        "psnr": 28.502928493545507,
+        "de": 7.665155811987111,
+        "temporal": 13.496710633212327
+      },
+      "hash": "720b2ca3d401b3b241fded295fae1f857fa88e46558077ba3d50426adaef8684"
+    },
+    {
+      "profile": "balanced",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 470.20212600000013
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 16.590088999999352
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.772259999999733
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 58.98616300000049
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 388.9049759999998
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    },
+    {
+      "profile": "high",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 510.67344800000046
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 17.678718999999546
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.68695900000057
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 38.101628999999775
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 374.1934760000004
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    }
+  ]
+}
+t07_ycl OK

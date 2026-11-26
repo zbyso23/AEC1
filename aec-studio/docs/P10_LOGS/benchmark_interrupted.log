@@ -1,0 +1,10 @@
+720p RGB → YUV420 43.34 35.03 1.24
+720p YUV420 → RGB 55.28 7.35 7.53
+720p fractional prediction 23.69 10.26 2.31
+720p WHT transform 34.46 15.54 2.22
+720p motion search ECO 250.92 18.85 13.31
+fade ECO encode 693.86 578.40 1.20
+fade decode 2.51 0.97 2.60
+packet parity fade eco 1662 993f079e1086605866d5edae87a60c76ff9814c6bb9eb12652b102f30a7de7fc
+packet parity fade balanced 1662 993f079e1086605866d5edae87a60c76ff9814c6bb9eb12652b102f30a7de7fc
+packet parity fade high 1662 993f079e1086605866d5edae87a60c76ff9814c6bb9eb12652b102f30a7de7fc

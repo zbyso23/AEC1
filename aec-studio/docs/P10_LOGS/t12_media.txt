@@ -1,0 +1,47 @@
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+AECV1 0/12
+ORC3 0/24576 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/12
+Reconstruct audio 0/24576
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_aac AECV1 12 24576 11460 19214 video 0.500000 audio 0.512000
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+AECV1 0/9
+ORC3 0/28847 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/9
+Reconstruct audio 0/28847
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_mp3 AECV1 9 28847 9959 20628 video 0.600000 audio 0.601000
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+YCL 0/6
+Fortress video 1/1
+Reconstruct video 0/6
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_silent YCL 6 0 8065 4578 video 0.500000 audio undefined
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+YCL 0/12
+ORC3 0/24576 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/12
+Reconstruct audio 0/24576
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_aac YCL 12 24576 16004 17067 video 0.500000 audio 0.512000
+FFmpeg: inspect source
+FFmpeg: inspect source
+PASS invalid media and unsupported YCL FPS
