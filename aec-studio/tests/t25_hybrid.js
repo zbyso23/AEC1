@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),P=require('../src/hybrid-policy.js');
+const row=(backend,ms,exact=true,pixels=100)=>({backend,ms,exact,pixels});
+assert.equal(P.choose([row('cpu',100),row('wasm',60,false),row('webgpu',90)]).backend,'cpu');
+assert.equal(P.choose([row('cpu',100),row('wasm',60),row('webgpu',70)]).backend,'wasm');
+assert.equal(P.choose([row('wasm',1)]).backend,'cpu');
+assert.equal(P.choose([row('cpu',100),row('wasm',NaN)]).backend,'cpu');
+assert.equal(P.resolve([row('cpu',100),row('wasm',50)],401).backend,'cpu');
+assert.equal(P.resolve([row('cpu',100),row('wasm',50)],400).backend,'wasm');
+assert.equal(P.resolve([row('cpu',100),row('wasm',50),row('cpu',100,true,1000),row('webgpu',50,true,1000)],900).backend,'webgpu');
+assert.equal(P.resolve([],100).backend,'cpu');
+const rows=[row('1',100),row('2',60),row('4',45),row('8',20)].map(x=>({...x,engine:'YCL'}));
+assert.equal(P.workerCount(rows,'YCL',10,2).count,1);assert.equal(P.workerCount(rows,'YCL',2,16).count,2);assert.equal(P.workerCount(rows,'YCL',12,16).count,8);assert.equal(P.workerCount(rows,'AECV1',12,16).count,1);assert.equal(P.median([4,2,3]),3);assert.equal(P.median([4,NaN,3]),null);console.log('PASS 14 policy assertions: parity gate, margin, nearest bucket, conservative fallback, worker cap, invalid measurements');
+assert.equal(P.choose([{...row('cpu',100),name:'a'},{...row('cpu',100),name:'b'},{...row('wasm',50),name:'a'},{...row('wasm',95),name:'b'}]).backend,'cpu');
+assert.equal(P.choose([{...row('cpu',100),name:'a'},{...row('cpu',100),name:'b'},{...row('wasm',50),name:'a'},{...row('wasm',1,false),name:'b'}]).backend,'cpu');
+assert.equal(P.choose([row('cpu',100),{...row('wasm',50),referenceMs:51}]).backend,'cpu');console.log('PASS paired scenes / mismatched parity / paired reference timing');

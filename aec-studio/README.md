@@ -1,4 +1,4 @@
-# AEC Studio — The Browser Awakening / P14 WASM SIMD checkpoint
+# AEC Studio — The Browser Awakening / P16 HYBRID AUTO checkpoint
 
 Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, with direct AEC playback; not a public release.
 
@@ -71,3 +71,6 @@ Media > Motion compute: CPU reference (default) or WebGPU experimental (AECV1). 
 
 ## P14 — WASM SIMD
 Media > Motion compute: WASM SIMD (AECV1 / YCL), Inspector > YCL decode compute: WASM SIMD experimental. Tools > Test WASM SIMD parity & timing; export DEBUG JSON. `python3 build.py` embeds the prebuilt kernel, no network, no secure context or SharedArrayBuffer required. `python3 wasm/build_simd.py` is optional and only needed to rebuild the kernel with clang/wasm-ld. `node tests/t24_simd.js`, `node tests/simd_codec_bench.js`, `python3 tests/browser_simd.py --file` for local verification. See `docs/P14_REPORT.md` for exact coverage and limitations. Direct file navigation blocked by policy here; in-memory real WASM browser test passed.
+
+## P16 — HYBRID AUTO
+Tools → Calibrate actual backends → Use HYBRID AUTO. Session-local measured choices for encoder, YCL decoder, renderer, worker count and compatible media import. Explicit override remains available. Export retains manual CRF/bitrate semantics. No measured acceleration => reference path. `docs/P16_REPORT.md` explains policy, fixture sizes, raw timing/validation and limitations. `node tests/t25_hybrid.js`; `python3 tests/browser_hybrid.py --file` for local browser testing. DEBUG JSON includes `hybrid` decisions and actual measurements. 3 GiB budget unchanged.

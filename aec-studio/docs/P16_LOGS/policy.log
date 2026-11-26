@@ -1,0 +1,2 @@
+PASS 14 policy assertions: parity gate, margin, nearest bucket, conservative fallback, worker cap, invalid measurements
+PASS paired scenes / mismatched parity / paired reference timing
