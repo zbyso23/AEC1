@@ -1,0 +1,1 @@
+PASS: 42 fixture SHA256 hashes equal, 1089 RGB24 frames.

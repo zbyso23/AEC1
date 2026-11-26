@@ -1,0 +1,170 @@
+[
+  {
+    "name": "crowd_16.ycl9",
+    "hash": "a40fcaa7b9373275001d9fc0064693ce66c4b6bf5b07d1ad0a9e3572ee08d43c"
+  },
+  {
+    "name": "crowd_color_16.ycl9",
+    "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1"
+  },
+  {
+    "name": "crowd_color_balanced.ycl9",
+    "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1"
+  },
+  {
+    "name": "crowd_color_eco.ycl9",
+    "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1"
+  },
+  {
+    "name": "crowd_mono_16.ycl9",
+    "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16"
+  },
+  {
+    "name": "crowd_mono_balanced.ycl9",
+    "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16"
+  },
+  {
+    "name": "crowd_mono_eco.ycl9",
+    "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16"
+  },
+  {
+    "name": "cuts_16.ycla",
+    "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382"
+  },
+  {
+    "name": "cuts_balanced.ycla",
+    "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382"
+  },
+  {
+    "name": "cuts_eco.ycla",
+    "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382"
+  },
+  {
+    "name": "earth_clip_eco.ycl9",
+    "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414"
+  },
+  {
+    "name": "earth_repack_q32.ycl9",
+    "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414"
+  },
+  {
+    "name": "fade_16.ycl9",
+    "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad"
+  },
+  {
+    "name": "fade_balanced.yclc",
+    "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad"
+  },
+  {
+    "name": "fade_eco.yclc",
+    "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad"
+  },
+  {
+    "name": "football_16.ycl9",
+    "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512"
+  },
+  {
+    "name": "football_balanced.yclc",
+    "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512"
+  },
+  {
+    "name": "football_eco.yclc",
+    "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512"
+  },
+  {
+    "name": "forced_temporal.yclc",
+    "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512"
+  },
+  {
+    "name": "multi_mosaic_16.ycl9",
+    "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d"
+  },
+  {
+    "name": "multi_mosaic_balanced.ycl9",
+    "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d"
+  },
+  {
+    "name": "multi_mosaic_eco.ycl9",
+    "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d"
+  },
+  {
+    "name": "multi_mosaic_level4.yclb",
+    "hash": "710626687640c2eddfd7785a9c6f7616a8ef7c1ee10e36d5454ba009f0a80b7f"
+  },
+  {
+    "name": "opposed_16.ycl9",
+    "hash": "6660a851fa691c3c665e70533418b979d550dec4b9f61d37acaec742120dbd5a"
+  },
+  {
+    "name": "overlay_16.ycl9",
+    "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186"
+  },
+  {
+    "name": "overlay_balanced.yclc",
+    "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186"
+  },
+  {
+    "name": "overlay_eco.yclc",
+    "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186"
+  },
+  {
+    "name": "pan_16.ycl9",
+    "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c"
+  },
+  {
+    "name": "pan_balanced.ycl9",
+    "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c"
+  },
+  {
+    "name": "pan_eco.ycl9",
+    "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c"
+  },
+  {
+    "name": "photo_cut_16.ycl9",
+    "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751"
+  },
+  {
+    "name": "photo_cut_balanced.ycl9",
+    "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751"
+  },
+  {
+    "name": "photo_cut_eco.ycl9",
+    "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751"
+  },
+  {
+    "name": "photo_pan_16.ycl9",
+    "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550"
+  },
+  {
+    "name": "photo_pan_balanced.ycl9",
+    "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550"
+  },
+  {
+    "name": "photo_pan_eco.ycl9",
+    "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550"
+  },
+  {
+    "name": "repeat_16.ycl9",
+    "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b"
+  },
+  {
+    "name": "repeat_balanced.ycl9",
+    "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b"
+  },
+  {
+    "name": "repeat_eco.ycl9",
+    "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b"
+  },
+  {
+    "name": "translate_16.ycl9",
+    "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4"
+  },
+  {
+    "name": "translate_balanced.ycl9",
+    "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4"
+  },
+  {
+    "name": "translate_eco.ycl9",
+    "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4"
+  }
+]

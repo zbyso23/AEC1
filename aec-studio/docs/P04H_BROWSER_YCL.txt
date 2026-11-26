@@ -1,0 +1,7 @@
+open/seek fade_eco.yclc 12
+open/seek multi_mosaic_level4.yclb 11
+open/seek cuts_16.ycla 10
+open/seek football_16.ycl9 9
+open/seek forced_temporal.yclc 13
+synthetic encode YCLA
+browser YCL and AECV1 integration PASS

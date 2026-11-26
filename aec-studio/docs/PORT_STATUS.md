@@ -8,3 +8,6 @@ Next: P02 functional capability tests including SIMD, transferable ownership, We
 
 # P04 (partial)
 AECV1 WHT4 DC fast path, even-motion chroma copy and scratch reuse are bit-exact on 22 cases / 260 frames vs P03. Video inspector and seek cache implemented. Original YCLC reference remains absent; research port is blocked. See P04_VIDEO_CORE.md.
+
+# P04B–H (reference integration)
+The user-supplied Geometry of Motion ZIP supplies `lab.html` (retained under reference), YCLC spec, RGB sources and 42 YCL fixtures. The worker now embeds a DOM-free extraction of 200 top-level declarations/patches, preserving original function bodies and the three reference decoder hooks. The YCL chain runs YCL8 (including YCL4/5/6/7 candidates), YCL9, YCLA, optional YCLB and YCLC. The original ECO profile skips multi-reference; BALANCED tries level 2 and HIGH level 4, with geometry HIGH aliasing balanced as in the lab. Actual size/quality guards retain earlier stream magic when appropriate. AECV1 remains separate. Direct YCL9/A/B/C opening, seek and AEC1.1 wrapper are implemented. Full ORC3/ATM4 integration remains P05; P06 must finalize container and harden parsers. No direct file:// or N4020 validation in this environment. See P04H_REPORT.md.

@@ -1,4 +1,4 @@
-# AEC Studio — The Browser Awakening / P00–P01 checkpoint
+# AEC Studio — The Browser Awakening / P04B–H checkpoint
 
 Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, not a release or complete player.
 
@@ -11,3 +11,6 @@ Browser diagnostics now execute WASM instantiation, SIMD validation, transferabl
 
 ## P04 video checkpoint
 See docs/P04_VIDEO_CORE.md and P04_TEST_REPORT.txt. Select synthetic scene, QP and resolution, generate clip and use Video Inspector overlays. Forward seek reuses the current GOP; debug report includes video and encode statistics. Six Node suites and in-memory browser smoke passed. This remains AECV1, not YCLC; missing original research code blocks full P04 completion. Raw single-run benchmark data and 22-case frozen baseline hashes are included. Test local file:// on your machine.
+
+## P04B–H — original YCL engine integrated
+Open YCL9/YCLA/YCLB/YCLC or AEC files directly. YCL panel accepts synthetic frames or matching raw RGB24; specify exact width, height, frames, FPS, GOP, Q, profile. Encode YCL → AEC produces experimental AEC1.1 with the real YCL payload; Wrap opened YCL preserves payload bytes. Save opened clip preserves the actual format extension. Debug report records actual stage candidates, timing, GOP mode and seek diagnostics. The AECV1 inspector overlays remain exclusive to AECV1. No continuous playback or standard video import/export yet. `python3 build.py` remains stdlib-only and offline. Run `node tests/t07_ycl.js`, `node tests/t08_ycl_geometry.js`, `python tests/ycl_original_parity.py`, `python tests/browser_ycl.py --in-memory`, `node tests/ycl_bench.js`, and `node tests/ycl_compare_baseline.js`. Direct file test omits `--in-memory`. The optional provenance extractor requires TypeScript only to regenerate the checked-in reference JS, not to build or run Studio. See `docs/P04H_REPORT.md`, `docs/AEC1_YCL_EXTENSION.md` and raw logs for measured limits.

@@ -1,0 +1,59 @@
+{
+  "protocol": "about:",
+  "secureContext": false,
+  "crossOriginIsolated": false,
+  "hardwareConcurrency": 5,
+  "tests": {
+    "wasm": {
+      "ok": true,
+      "detail": "instantiated",
+      "ms": 0.7999999998137355
+    },
+    "wasmSIMD": {
+      "ok": true,
+      "detail": true,
+      "ms": 0.39999999990686774
+    },
+    "transferableWorker": {
+      "ok": true,
+      "detail": "roundtrip + detachment verified",
+      "ms": 11.100000000093132
+    },
+    "webgl2": {
+      "ok": false,
+      "error": "Error: no context",
+      "ms": 1.8000000002793968
+    },
+    "offscreenCanvas": {
+      "ok": true,
+      "detail": true,
+      "ms": 2.8999999999068677
+    },
+    "webGPU": {
+      "ok": false,
+      "error": "Error: no adapter",
+      "ms": 0.10000000009313226
+    },
+    "webCodecs": {
+      "ok": false,
+      "error": "ReferenceError: VideoDecoder is not defined",
+      "ms": 0.6000000000931323
+    },
+    "audioOffline": {
+      "ok": true,
+      "detail": true,
+      "ms": 2.8000000002793968
+    },
+    "sharedArrayBuffer": {
+      "ok": false,
+      "error": "ReferenceError: SharedArrayBuffer is not defined",
+      "ms": 0
+    }
+  }
+}
+Random seek parity PASS {'hits': 9, 'decoded': 40}
+360p crowd browser encode ms 1858.8000000002794
+FFmpeg test passed ffmpeg version 5.1.4 Copyright (c) 2000-2023 the FFmpeg developers
+built with emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.40 (5c27e79dd0a9c4e27ef2326841698cdd4f6b5784)
+configuration: --target-os=none --arch=x86_32 --enable-cross-compile --disable-asm --disable-stripping --disable-programs --disable-doc --disable-debug --disable-runtime-cpudetect --disable-autodetect --nm=emnm --ar=emar --ranlib=emranlib --cc=emcc --cxx=em++ --objcc=emcc --dep-cc=emcc --extra-cflags
+Browser smoke PASS: generate, seek, save, reopen, FFmpeg, no HTTP requests

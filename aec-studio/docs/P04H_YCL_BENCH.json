@@ -1,0 +1,245 @@
+[
+  {
+    "name": "fade",
+    "profile": "eco",
+    "w": 96,
+    "h": 64,
+    "n": 6,
+    "bytes": 1662,
+    "magic": "YCL9",
+    "metric": {
+      "psnr": 42.46534737852202,
+      "de": 1.4703887511573899,
+      "temporal": 1.1593286715811009
+    },
+    "encMs": 1068.328786,
+    "decodeMedianMs": 3.9277729999998883,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 2046,
+        "ms": 643.372587
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 1662,
+        "ms": 21.800205000000005
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 1662,
+        "ms": 1.9270579999999882
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 1662,
+        "ms": 375.7923609999999
+      }
+    ]
+  },
+  {
+    "name": "fade",
+    "profile": "balanced",
+    "w": 96,
+    "h": 64,
+    "n": 6,
+    "bytes": 1662,
+    "magic": "YCL9",
+    "metric": {
+      "psnr": 42.46534737852202,
+      "de": 1.4703887511573899,
+      "temporal": 1.1593286715811009
+    },
+    "encMs": 1381.5746030000003,
+    "decodeMedianMs": 3.918177999999898,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 2046,
+        "ms": 408.1329109999999
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 1662,
+        "ms": 16.807272999999896
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 1662,
+        "ms": 0.4641540000000077
+      },
+      {
+        "name": "YCLB / multireference",
+        "bytes": 1662,
+        "ms": 161.555926
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 1662,
+        "ms": 767.023166
+      }
+    ]
+  },
+  {
+    "name": "football",
+    "profile": "eco",
+    "w": 128,
+    "h": 96,
+    "n": 6,
+    "bytes": 11386,
+    "magic": "YCLC",
+    "metric": {
+      "psnr": 29.938663886627673,
+      "de": 8.93505861543638,
+      "temporal": 9.824985698056455
+    },
+    "encMs": 5567.70506,
+    "decodeMedianMs": 21.778957000000446,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 13764,
+        "ms": 4765.275769
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 11638,
+        "ms": 120.23744299999998
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 11638,
+        "ms": 1.1855530000002545
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 11386,
+        "ms": 644.5679700000001
+      }
+    ]
+  },
+  {
+    "name": "football",
+    "profile": "balanced",
+    "w": 128,
+    "h": 96,
+    "n": 6,
+    "bytes": 11386,
+    "magic": "YCLC",
+    "metric": {
+      "psnr": 29.938663886627673,
+      "de": 8.93505861543638,
+      "temporal": 9.824985698056455
+    },
+    "encMs": 7166.084903999999,
+    "decodeMedianMs": 16.01313299999856,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 13764,
+        "ms": 5139.537211999999
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 11638,
+        "ms": 78.10244599999896
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 11638,
+        "ms": 1.0260089999992488
+      },
+      {
+        "name": "YCLB / multireference",
+        "bytes": 11638,
+        "ms": 309.6620210000001
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 11386,
+        "ms": 1606.6245830000007
+      }
+    ]
+  },
+  {
+    "name": "crowd_color",
+    "profile": "eco",
+    "w": 128,
+    "h": 96,
+    "n": 6,
+    "bytes": 20950,
+    "magic": "YCL9",
+    "metric": {
+      "psnr": 30.677502623882155,
+      "de": 7.876467279206954,
+      "temporal": 8.364433827534793
+    },
+    "encMs": 5016.677484999998,
+    "decodeMedianMs": 18.369156000000658,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 22962,
+        "ms": 4356.136693999999
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 20950,
+        "ms": 106.38586299999952
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 20950,
+        "ms": 1.153996000000916
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 20950,
+        "ms": 503.7035670000005
+      }
+    ]
+  },
+  {
+    "name": "crowd_color",
+    "profile": "balanced",
+    "w": 128,
+    "h": 96,
+    "n": 6,
+    "bytes": 20950,
+    "magic": "YCL9",
+    "metric": {
+      "psnr": 30.677502623882155,
+      "de": 7.876467279206954,
+      "temporal": 8.364433827534793
+    },
+    "encMs": 10001.930266,
+    "decodeMedianMs": 29.73296499999924,
+    "stages": [
+      {
+        "name": "YCL8 / math, layers, transforms",
+        "bytes": 22962,
+        "ms": 6574.286067000001
+      },
+      {
+        "name": "YCL9 / coefficient entropy",
+        "bytes": 20950,
+        "ms": 168.42941599999904
+      },
+      {
+        "name": "YCLA / dictionary",
+        "bytes": 20950,
+        "ms": 1.567323999999644
+      },
+      {
+        "name": "YCLB / multireference",
+        "bytes": 20950,
+        "ms": 677.6778879999983
+      },
+      {
+        "name": "YCLC / geometry",
+        "bytes": 20950,
+        "ms": 2536.0279389999996
+      }
+    ]
+  }
+]

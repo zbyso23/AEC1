@@ -37,6 +37,12 @@
       this.vIndex.push({ offset: this.pos, size: chunk.length, firstFrame: this.frames, frameCount: packets.length, crc: crc32(chunk), mode: 0 });
       this.parts.push(chunk); this.pos += chunk.length; this.frames += packets.length;
     }
+    // P04 extension: one bounded, independently decodable complete YCL9/A/B/C segment.
+    addYclSegment(data, count) {
+      if (!this.hasVideo || !Number.isInteger(count) || count<1 || count>300 || data.length<40 || data.length>64*1024*1024) throw new AecError('E_ARG','bad YCL segment');
+      this.vIndex.push({offset:this.pos,size:data.length,firstFrame:this.frames,frameCount:count,crc:crc32(data),mode:1});
+      this.parts.push(data);this.pos+=data.length;this.frames+=count;
+    }
     // seg: {data, firstSample, sampleCount}; must be contiguous
     addAudioSegment(seg) {
       if (seg.firstSample !== this.samples) throw new AecError('E_ARG', 'audio segments must be contiguous');
@@ -56,7 +62,7 @@
       const dur = Math.max(this.hasVideo ? frameToTicks({ fpsNum: p.fpsNum || 1, fpsDen: p.fpsDen || 1 }, this.frames) : 0,
         this.hasAudio ? Math.floor(this.samples * TIMEBASE / p.sampleRate) : 0);
       const h = new ByteWriter(HEADER_LEN);
-      h.bytes(Uint8Array.from(MAGIC)); h.u16(1); h.u16(0); h.u32(HEADER_LEN);
+      h.bytes(Uint8Array.from(MAGIC)); h.u16(1); h.u16(this.vIndex.some(e=>e.mode===1)?1:0); h.u32(HEADER_LEN);
       h.u32((this.hasVideo ? 1 : 0) | (this.hasAudio ? 2 : 0));
       const cw = p.cropW || 0, ch = p.cropH || 0;
       h.u32(cw); h.u32(ch); h.u32((cw + 15) & ~15); h.u32((ch + 15) & ~15);
@@ -85,6 +91,7 @@
       const r = new ByteReader(hb, 4);
       const h = {};
       h.verMajor = r.u16(); h.verMinor = r.u16(); h.headerLen = r.u32(); h.flags = r.u32();
+      if (h.verMinor>1) throw new AecError('E_VERSION','unsupported AEC1 minor version');
       if (h.verMajor !== 1) throw new AecError('E_VERSION', 'unsupported AEC1 major version ' + h.verMajor);
       if (h.headerLen !== HEADER_LEN) throw new AecError('E_HEADER', 'unexpected header length');
       if (h.flags & ~3) throw new AecError('E_FLAGS', 'unknown mandatory flags');
@@ -137,7 +144,8 @@
       const h = this.h; let pos = HEADER_LEN, next = 0;
       const chunks = [];
       for (const e of this.video) {
-        if (e.mode !== 0) throw new AecError('E_UNSUPPORTED', 'unknown video chunk mode ' + e.mode);
+        if (e.mode !== 0 && !(e.mode===1&&h.verMinor===1)) throw new AecError('E_UNSUPPORTED', 'unknown video chunk mode ' + e.mode);
+        if(e.mode===1&&(e.frameCount>300||e.size>64*1024*1024||e.size<40))throw new AecError('E_INDEX','YCL segment bounds');
         if (e.firstFrame !== next || e.frameCount < 1 || e.frameCount > LIM.maxGopFrames) throw new AecError('E_INDEX', 'video index not contiguous');
         if (e.size > LIM.maxChunk || e.size < 2 + 4 * e.frameCount) throw new AecError('E_INDEX', 'video chunk size invalid');
         next += e.frameCount; chunks.push(e);
@@ -182,12 +190,14 @@
     // -> array of packets (Uint8Array views) of the GOP
     async readGop(i) {
       const e = this.video[i]; if (!e) throw new AecError('E_RANGE', 'no such GOP');
+      if(e.mode!==0)throw new AecError('E_UNSUPPORTED','not an AECV1 GOP');
       const b = await this._readChunk(e), r = new ByteReader(b);
       const n = r.u16(); if (n !== e.frameCount) throw new AecError('E_CORRUPT', 'GOP frame count mismatch');
       const sizes = []; let sum = 0; for (let k = 0; k < n; k++) { const s = r.u32(); sizes.push(s); sum += s; }
       if (r.p + sum !== b.length) throw new AecError('E_CORRUPT', 'GOP size table mismatch');
       return sizes.map(s => r.bytes(s));
     }
+    async readYclSegment(i) {const e=this.video[i];if(!e||e.mode!==1)throw new AecError('E_RANGE','not a YCL segment');return this._readChunk(e);}
     async readAudioSegment(i) { const e = this.audio[i]; if (!e) throw new AecError('E_RANGE', 'no such segment'); return this._readChunk(e); }
     // Verify every chunk CRC; returns {gops, segments, bytes}
     async verify(onProgress) {

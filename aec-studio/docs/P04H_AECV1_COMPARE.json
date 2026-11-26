@@ -1,0 +1,167 @@
+[
+  {
+    "name": "fade",
+    "qp": 12,
+    "payload": 5904,
+    "containerBytes": 6098,
+    "metric": {
+      "psnr": 44.53934244691179,
+      "de": 1.3205638374338504,
+      "temporal": 1.0527328852932152
+    }
+  },
+  {
+    "name": "fade",
+    "qp": 20,
+    "payload": 3298,
+    "containerBytes": 3492,
+    "metric": {
+      "psnr": 39.90574052746898,
+      "de": 2.04726399091268,
+      "temporal": 1.3692786586881756
+    }
+  },
+  {
+    "name": "fade",
+    "qp": 28,
+    "payload": 1724,
+    "containerBytes": 1918,
+    "metric": {
+      "psnr": 34.20512111356842,
+      "de": 3.804368271554568,
+      "temporal": 2.0186333600634643
+    }
+  },
+  {
+    "name": "fade",
+    "qp": 36,
+    "payload": 946,
+    "containerBytes": 1140,
+    "metric": {
+      "psnr": 29.182589813582737,
+      "de": 5.890196585546509,
+      "temporal": 4.665019007865885
+    }
+  },
+  {
+    "name": "fade",
+    "qp": 44,
+    "payload": 482,
+    "containerBytes": 676,
+    "metric": {
+      "psnr": 23.742064683388627,
+      "de": 10.108442933426948,
+      "temporal": 9.924947850933526
+    }
+  },
+  {
+    "name": "football",
+    "qp": 12,
+    "payload": 16229,
+    "containerBytes": 16423,
+    "metric": {
+      "psnr": 30.258491348616513,
+      "de": 8.73566923183289,
+      "temporal": 9.436914762943212
+    }
+  },
+  {
+    "name": "football",
+    "qp": 20,
+    "payload": 8427,
+    "containerBytes": 8621,
+    "metric": {
+      "psnr": 29.886415338548264,
+      "de": 8.972443062079979,
+      "temporal": 9.920070647394883
+    }
+  },
+  {
+    "name": "football",
+    "qp": 28,
+    "payload": 4214,
+    "containerBytes": 4408,
+    "metric": {
+      "psnr": 28.651220502564737,
+      "de": 9.875392293147662,
+      "temporal": 11.533214367085733
+    }
+  },
+  {
+    "name": "football",
+    "qp": 36,
+    "payload": 1846,
+    "containerBytes": 2040,
+    "metric": {
+      "psnr": 25.837339678153658,
+      "de": 12.888312777186211,
+      "temporal": 14.974548176788451
+    }
+  },
+  {
+    "name": "football",
+    "qp": 44,
+    "payload": 778,
+    "containerBytes": 972,
+    "metric": {
+      "psnr": 22.34462584130164,
+      "de": 18.52893161540109,
+      "temporal": 19.63885621399824
+    }
+  },
+  {
+    "name": "crowd_color",
+    "qp": 12,
+    "payload": 27506,
+    "containerBytes": 27700,
+    "metric": {
+      "psnr": 31.411967442244553,
+      "de": 7.3936467070302,
+      "temporal": 7.565422486848562
+    }
+  },
+  {
+    "name": "crowd_color",
+    "qp": 20,
+    "payload": 15594,
+    "containerBytes": 15788,
+    "metric": {
+      "psnr": 30.608151482509527,
+      "de": 7.902292980019489,
+      "temporal": 8.44311413018193
+    }
+  },
+  {
+    "name": "crowd_color",
+    "qp": 28,
+    "payload": 6891,
+    "containerBytes": 7085,
+    "metric": {
+      "psnr": 28.426866617138295,
+      "de": 9.518412566816327,
+      "temporal": 10.626757922384993
+    }
+  },
+  {
+    "name": "crowd_color",
+    "qp": 36,
+    "payload": 2301,
+    "containerBytes": 2495,
+    "metric": {
+      "psnr": 25.28018481895655,
+      "de": 12.657674901886047,
+      "temporal": 13.805962112208986
+    }
+  },
+  {
+    "name": "crowd_color",
+    "qp": 44,
+    "payload": 629,
+    "containerBytes": 823,
+    "metric": {
+      "psnr": 22.724787636677878,
+      "de": 16.811434563129005,
+      "temporal": 16.36920238360279
+    }
+  }
+]
