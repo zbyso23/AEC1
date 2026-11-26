@@ -5,6 +5,8 @@ const YCLBridge=(()=>{
  function parse(a){if(!['YCL9','YCLA','YCLB','YCLC'].includes(magic(a)))throw Error('Unsupported YCL magic');if(a.length>LIMIT)throw Error('YCL segment exceeds 64 MiB');return ref.tgParse(a)}
  function header(f){return {hasVideo:true,hasAudio:false,cropW:f.w,cropH:f.h,videoFrames:f.n,fpsNum:f.fps,fpsDen:1,gopMax:f.max,codec:magic(f.a),videoIndexCount:f.entries.length,videoQp:new DataView(f.a.buffer,f.a.byteOffset,f.a.byteLength).getUint32(28,true)}}
  function seek(f,i){if(!Number.isInteger(i)||i<0||i>=f.n)throw Error('YCL seek range');const k=f.entries.findIndex(e=>i>=e.start&&i<e.start+e.n),e=f.entries[k],t=performance.now(),r=ref.tgSeek(f,i);return {w:f.w,h:f.h,buffer:r.rgb.buffer,layout:'rgb24',frame:i,video:{codec:magic(f.a),gop:k,gopStart:e.start,gopFrames:e.n,gopMode:f.a[e.o],gopBytes:e.len,key:i===e.start,decodedFrames:r.count,cacheHit:false,seekMs:performance.now()-t}}}
+ // One bounded GOP of reconstructed planes; RGB is rendered only on request.
+ function playbackCache(limit=16*1024*1024){let last=null;return {clear(){last=null},seek(f,i){if(!Number.isInteger(i)||i<0||i>=f.n)throw Error('YCL seek range');const k=f.entries.findIndex(e=>i>=e.start&&i<e.start+e.n),e=f.entries[k],t=performance.now();if(f.w*f.h*3*e.n>limit){last=null;return seek(f,i)}const hit=last?.f===f&&last.k===k;if(!hit){last=null;const planes=ref.tgGroup(f,k);if(planes.length!==e.n)throw Error('YCL cache frame count');last={f,k,planes,bytes:planes.reduce((n,p)=>n+p.reduce((m,a)=>m+a.byteLength,0),0)};if(last.bytes>limit){last=null;return seek(f,i)}}const rgb=ref.clRender(last.planes[i-e.start],f.w,f.h,1);return {w:f.w,h:f.h,buffer:rgb.buffer,layout:'rgb24',frame:i,video:{codec:magic(f.a),gop:k,gopStart:e.start,gopFrames:e.n,gopMode:f.a[e.o],gopBytes:e.len,key:i===e.start,decodedFrames:hit?0:e.n,cacheHit:hit,cacheBytes:last.bytes,seekMs:performance.now()-t}}}}}
  function encode(frames,w,h,q,gop,fps,profile='eco',progress=()=>{}){
   ref.kgParams(w,h,frames.length,q,gop,fps);if(!['eco','balanced','high'].includes(profile))throw Error('YCL profile');
   if(frames.some(a=>a.length!==w*h*3))throw Error('RGB24 frame length');
@@ -16,6 +18,6 @@ const YCLBridge=(()=>{
   const f=parse(a),decoded=ref.tgDecode(a).frames;if(decoded.length!==f.n||geo.expected.length!==f.n||!decoded.every((v,i)=>ref.u11eq(v,geo.expected[i])))throw Error('YCL encoder reconstruction parity');
   return {a,header:header(f),stages,metric:ref.rpMetric(frames,decoded)};
  }
- return {parse,header,seek,encode,magic,LIMIT};
+ return {parse,header,seek,playbackCache,encode,magic,LIMIT};
 })();
 if(typeof module!=='undefined')module.exports=YCLBridge;

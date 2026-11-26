@@ -1,12 +1,12 @@
-let reader=null,cache=null,rawYcl=null;
+let reader=null,cache=null,rawYcl=null;const yclPlayback=YCLBridge.playbackCache();
 function synth(w,h,n){const a=new Uint8Array(w*h*3/2);a.fill(128);for(let y=0;y<h;y++)for(let x=0;x<w;x++)a[y*w+x]=(x>=n*3% (w-32)&&x<n*3%(w-32)+32&&y>h/3&&y<h/3+32?220:35+Math.floor(150*x/w));return a}
-async function open(blob){reader=null;cache=null;rawYcl=null;const magic=YCLBridge.magic(new Uint8Array(await blob.slice(0,4).arrayBuffer()));if(magic.startsWith('YCL')){if(blob.size>YCLBridge.LIMIT)throw Error('YCL file exceeds segment cap');rawYcl=YCLBridge.parse(new Uint8Array(await blob.arrayBuffer()));return {header:YCLBridge.header(rawYcl)}}reader=await AEC.AecReader.open(AEC.blobSource(blob));return {header:{...reader.h,codec:reader.video.some(e=>e.mode===1)?'YCL segment / AEC1.'+reader.h.verMinor:'AECV1'}}}
-async function getFrame(frame,trace){
- if(rawYcl)return YCLBridge.seek(rawYcl,frame);
+async function open(blob){yclPlayback.clear();reader=null;cache=null;rawYcl=null;const magic=YCLBridge.magic(new Uint8Array(await blob.slice(0,4).arrayBuffer()));if(magic.startsWith('YCL')){if(blob.size>YCLBridge.LIMIT)throw Error('YCL file exceeds segment cap');rawYcl=YCLBridge.parse(new Uint8Array(await blob.arrayBuffer()));return {header:YCLBridge.header(rawYcl)}}reader=await AEC.AecReader.open(AEC.blobSource(blob));return {header:{...reader.h,codec:reader.video.some(e=>e.mode===1)?'YCL segment / AEC1.'+reader.h.verMinor:'AECV1'}}}
+async function getFrame(frame,trace,playback=false){
+ if(rawYcl)return playback?yclPlayback.seek(rawYcl,frame):YCLBridge.seek(rawYcl,frame);
  if(!reader||!reader.h.hasVideo)throw Error('No video track');
  if(!Number.isSafeInteger(frame))throw Error('Invalid frame index');
  const start=performance.now(),i=reader.findGop(frame),w=reader.h.cropW,h=reader.h.cropH,target=frame-reader.video[i].firstFrame;
- if(reader.video[i].mode===1){if(!cache||cache.i!==i||!cache.ycl){cache=null;const f=YCLBridge.parse(await reader.readYclSegment(i));if(f.w!==w||f.h!==h||f.n!==reader.video[i].frameCount||f.fps*reader.h.fpsDen!==reader.h.fpsNum)throw Error('YCL segment metadata mismatch');cache={i,ycl:f};}const r=YCLBridge.seek(cache.ycl,target);r.frame=frame;r.video.segment=i;r.video.gopStart+=reader.video[i].firstFrame;return r;}
+ if(reader.video[i].mode===1){if(!cache||cache.i!==i||!cache.ycl){cache=null;const f=YCLBridge.parse(await reader.readYclSegment(i));if(f.w!==w||f.h!==h||f.n!==reader.video[i].frameCount||f.fps*reader.h.fpsDen!==reader.h.fpsNum)throw Error('YCL segment metadata mismatch');cache={i,ycl:f};}const r=playback?yclPlayback.seek(cache.ycl,target):YCLBridge.seek(cache.ycl,target);r.frame=frame;r.video.segment=i;r.video.gopStart+=reader.video[i].firstFrame;return r;}
  if(w*h*4>32*1024*1024)throw Error('Preview exceeds current 32 MiB RGBA budget');
  const reuse=cache&&cache.i===i&&cache.pos<=target;let decoded=0;
  try{
@@ -36,8 +36,11 @@ async function fortress(deep, progress){
  }
  return {...result,ms:performance.now()-start};
 }
+async function getAudioSegment(sample){ if(!reader?.h.hasAudio)throw Error('No audio track');const h=reader.h,i=reader.findSegment(sample),e=reader.audio[i],a=await reader.readAudioSegment(i);let pcm,opcodes=[];const t=performance.now();if(e.mode===1){const c=ORC.o293parse(a);if(!c.baseOnly||c.n!==e.sampleCount||c.nc!==h.channels||c.rate!==h.sampleRate)throw Error('ORC3 segment metadata mismatch');pcm=ORC.o293decode(c);opcodes=c.rs.map(r=>r.id);}else pcm=new AEC.AudioDecoder(h.channels).decodeSegment(a,e.sampleCount);const inter=new Float32Array(e.sampleCount*h.channels);for(let j=0;j<e.sampleCount;j++)for(let c=0;c<h.channels;c++)inter[j*h.channels+c]=pcm[c][j];return {buffer:inter.buffer,firstSample:e.firstSample,sampleCount:e.sampleCount,rate:h.sampleRate,channels:h.channels,index:i,opcodes,bytes:a.length,ms:performance.now()-t};}
 self.onmessage=async({data:m})=>{try{let result,transfer=[];
- if(m.cmd==='verify'){result=await fortress(m.deep===true,p=>self.postMessage({id:m.id,progress:p}));}
+ if(m.cmd==='mediaEncode'){const r=await MediaCodec.encode(m,stage=>self.postMessage({id:m.id,progress:{stage}}));result={...(await open(r.blob)),...r};}
+ else if(m.cmd==='mediaDecode'){if(!reader)throw Error('Open an AEC container before MP4 export');result=await MediaCodec.decode(reader.h,i=>getFrame(i,false),getAudioSegment,stage=>self.postMessage({id:m.id,progress:{stage}}));transfer=[result.video,...(result.audio?[result.audio]:[])];}
+ else if(m.cmd==='verify'){result=await fortress(m.deep===true,p=>self.postMessage({id:m.id,progress:p}));}
  else if(m.cmd==='yclEncode'||m.cmd==='yclWrap'){
  let a,encode=null;
  if(m.cmd==='yclWrap'){if(!m.blob||m.blob.size>YCLBridge.LIMIT)throw Error('YCL input cap');a=new Uint8Array(await m.blob.arrayBuffer());}
@@ -58,11 +61,11 @@ self.onmessage=async({data:m})=>{try{let result,transfer=[];
  const blob=new Blob(wr.finish().parts);result={...(await open(blob)),blob,encode:{sample:p,engine,audioMode:m.audioMode,bytes:blob.size,ms:performance.now()-t,audio}};
  }else if(m.cmd==='trackerPreview'){const ch=Tracker.render(m.song,0,48000*4,2),inter=new Float32Array(48000*8);for(let i=0;i<ch[0].length;i++){inter[i*2]=ch[0][i];inter[i*2+1]=ch[1][i];}result={buffer:inter.buffer,channels:2,rate:48000,sampleCount:ch[0].length};transfer=[inter.buffer];
  }else if(m.cmd==='audioSegment'){
- if(!reader?.h.hasAudio)throw Error('No audio track');const h=reader.h,i=reader.findSegment(m.sample),e=reader.audio[i],a=await reader.readAudioSegment(i);let pcm,opcodes=[];const t=performance.now();if(e.mode===1){const c=ORC.o293parse(a);if(!c.baseOnly||c.n!==e.sampleCount||c.nc!==h.channels||c.rate!==h.sampleRate)throw Error('ORC3 segment metadata mismatch');pcm=ORC.o293decode(c);opcodes=c.rs.map(r=>r.id);}else pcm=new AEC.AudioDecoder(h.channels).decodeSegment(a,e.sampleCount);const inter=new Float32Array(e.sampleCount*h.channels);for(let j=0;j<e.sampleCount;j++)for(let c=0;c<h.channels;c++)inter[j*h.channels+c]=pcm[c][j];result={buffer:inter.buffer,firstSample:e.firstSample,sampleCount:e.sampleCount,rate:h.sampleRate,channels:h.channels,index:i,opcodes,bytes:a.length,ms:performance.now()-t};transfer=[result.buffer];
+ result=await getAudioSegment(m.sample);transfer=[result.buffer];
  }else if(m.cmd==='demo'){
  const w=m.w??160,h=m.h??96,n=30,g=10,qp=m.qp??20,kind=m.kind??'original';
  if(![160,320,640,1280].includes(w)||h!==({160:96,320:180,640:360,1280:720}[w])||!Number.isInteger(qp)||qp<0||qp>51)throw Error('Invalid demo configuration');
  const enc=new AEC.VideoEncoder({width:w,height:h,qp,gopMax:g,searchRange:4});const wr=new AEC.AecWriter({cropW:w,cropH:h,fpsNum:15,fpsDen:1,gopMax:g,videoQp:qp});let packets=[];const [pw,ph]=AEC.padDims(w,h),src=new AEC.Frame(pw,ph),t=performance.now(),frames=[];
  for(let j=0;j<n;j++){const tick=performance.now(),r=enc.encode(AEC.Frame.fromI420(kind==='original'?synth(w,h,j):frame(w,h,j,kind),w,h,pw,ph,src),false);if(r.type===0&&packets.length){wr.addVideoGop(packets);packets=[]}packets.push(r.data);frames.push({frame:j,key:r.type===0,bytes:r.data.length,ms:performance.now()-tick});}
  if(packets.length)wr.addVideoGop(packets);const blob=new Blob(wr.finish().parts);result={...(await open(blob)),blob,encode:{kind,w,h,qp,ms:performance.now()-t,frames,stats:enc.stats,fastPaths:enc.fastPaths}};
- }else if(m.cmd==='open'){result=await open(m.blob)}else if(m.cmd==='frame'){result=await getFrame(m.frame,m.trace!==false);transfer=[result.buffer]}else throw Error('Unknown operation');self.postMessage({id:m.id,result},transfer)}catch(e){self.postMessage({id:m.id,error:String(e.message||e),code:e.code,stack:e.stack})}};
+ }else if(m.cmd==='open'){result=await open(m.blob)}else if(m.cmd==='frame'){result=await getFrame(m.frame,m.trace!==false,m.playback===true);transfer=[result.buffer]}else throw Error('Unknown operation');self.postMessage({id:m.id,result},transfer)}catch(e){self.postMessage({id:m.id,error:String(e.message||e),code:e.code,stack:e.stack})}};

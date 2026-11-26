@@ -1,6 +1,6 @@
-# AEC Studio — The Browser Awakening / P04B–H checkpoint
+# AEC Studio — The Browser Awakening / P08 checkpoint
 
-Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, not a release or complete player.
+Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, with direct AEC playback; not a public release.
 
 Core recovered from code blocks in supplied progress.html, including subsequent patches. Original Rust specification retained only as historical input in docs/. Current browser-first approach supersedes it. FFmpeg binaries supplied by user; distribution licensing/provenance not audited. Do not publish this bundle before review.
 
@@ -20,3 +20,12 @@ Original ORC3/AP91 JS reference extracted into `src/orc_reference.js`. AEC1.2 dr
 
 ## P06 — Container & Fortress
 `Verify CRC & structure` and `Verify full decode` scan the opened clip in the codec worker, with progress and the final result exported in DEBUG JSON. Decode checks every frame and audio segment; CRC is not authentication. Current AEC1.2 envelope integration freeze: `docs/AEC1_FORMAT.md`. See `docs/P06_REPORT.md` and `docs/P06_LOGS/` for evidence and limitations. Run `node tests/t11_fortress.js` and `python tests/browser_fortress.py` (or `--in-memory` for a separate non-file smoke). No new browser pass claimed. Final public freeze remains P23.
+
+## P07 — Media Bridge
+
+Open a short MP4 in the new Media Bridge panel, select normalized FPS / max width and AECV1 or YCL, click **Import → encode AEC**; use Save opened clip to download the real AEC container. **Reconstruct → export MP4** encodes H.264 and MP3 (or AAC) from reconstructed AEC data. Input ≤64 MiB / 30 s, combined raw working payload <64 MiB; see `docs/P07_REPORT.md` for detailed limitations. Fullscreen includes existing controls: hide after 2.2 s, reveal within bottom 28 px; F/Esc. P08 synchronized playback is still pending. Tests: `node tests/t12_media.js`, `python tests/browser_media.py --in-memory`; logs in `docs/P07_LOGS`. Direct file:// navigation is blocked in the test environment; local verification remains necessary.
+
+## P08 — Direct AEC Player
+Open `index.html`, select Built-in A/V samples → Sync or Chroma, choose a tracker melody and Generate A/V sample, then Play. Or open an existing `.aec` / raw YCL clip. Direct playback uses no FFmpeg. Space toggles play; Left/Right step a frame while paused or seek ±5 s while playing, Ctrl+Left/Right seek ±5 s; Home/End and first/last buttons jump to first/last frame. Drag timeline to seek; resume when released if previously playing. F/Esc toggles fullscreen; controls hide after 2.2 s and reveal at the bottom 28 px. Volume and mute affect player audio. Backgrounding pauses playback. Separate audio decoding lane, scheduled AudioBufferSourceNodes, bounded video queue (3 frames / 16 MiB), generation-guarded seeks, single bounded YCL GOP plane cache. AudioContext is the render clock, not measured acoustic output. Debug JSON includes actual queue, drop, audio underrun, seek, latency and YCL cache counters.
+
+Tests: `node tests/t13_player.js`, `node tests/make_player_fixtures.js`, `python tests/browser_player.py --in-memory`, `python tests/browser_player_tracks.py --in-memory`. Direct file navigation omits the flag. See `docs/P08_REPORT.md` and logs. P07 short-media import/export caps unchanged. No claim of long-HD performance, physical A/V sync, browser-wide compatibility or N4020 validation.

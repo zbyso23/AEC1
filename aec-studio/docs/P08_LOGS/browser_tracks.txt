@@ -1,0 +1,2 @@
+AV play pause seek mute EOF {"mode": "ended", "position": 3, "generation": 9, "clock": "monotonic / paused", "audioScheduledUntil": 0, "audioNodes": 0, "audioRate": 44100, "outputLatency": 0.032, "baseLatency": 0.01, "rafActive": false, "audioLane": null, "queuedFrames": 0, "presented": 30, "dropped": 0, "decoded": 32, "underruns": 0, "stale": 0, "audioSegments": 3, "peakQueue": 2, "peakQueueBytes": 46080, "maxPresentationLagMs": 18.93424036281177, "seekCount": 3, "lastSeekMs": 4.1000000005587935, "codecFrames": 32, "cacheHits": 32}
+Pointer scrub and keyboard PASS

@@ -1,0 +1,9 @@
+orch_opcode_0.orc3 48000 7200 [ 1, 1, 4 ]
+orch_opcode_1.orc3 48000 4800 [ 2, 3 ]
+orch_opcode_2.orc3 48000 2400 [ 0 ]
+Tracker chunk parity arcade
+Tracker chunk parity nocturne
+Tracker chunk parity orbit
+ORC3 roundtrip mdct 9913 [ 0 ] 0.7500498275853107
+ORC3 roundtrip auto 9913 [ 0 ] 0.7500498275853107
+PASS 3 ORC fixtures + tracker and container

@@ -1,0 +1,12 @@
+tests/t01_util_rc.js EXIT=0
+tests/t02_video.js EXIT=0
+tests/t03_audio.js EXIT=0
+tests/t04_container.js EXIT=0
+tests/t05_infra.js EXIT=0
+tests/t06_video_parity.js EXIT=0
+tests/t07_ycl.js EXIT=0
+tests/t08_ycl_geometry.js EXIT=0
+tests/t09_orc_tracker.js EXIT=0
+tests/t11_fortress.js EXIT=0
+t10 --quick EXIT=0
+t10 --ycl EXIT=0
