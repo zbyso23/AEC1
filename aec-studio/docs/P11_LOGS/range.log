@@ -1,0 +1,22 @@
+PASS source waveform, 33 seconds
+PASS selected { start: 31.25, end: 32.25 } frames 24 PCM 48000 AEC bytes 3952 range metadata {
+  start: 31.25,
+  end: 32.25,
+  actualEnd: 32.25,
+  frames: 24,
+  audioPadSamples: 0,
+  audioTrimSamples: 0
+}
+PASS selected { start: 0.125, end: 0.625 } frames 12 PCM 24000 AEC bytes 2390 range metadata {
+  start: 0.125,
+  end: 0.625,
+  actualEnd: 0.625,
+  frames: 12,
+  audioPadSamples: 0,
+  audioTrimSamples: 0
+}
+PASS five invalid range cases
+PASS raw import above previous cap 74649600
+PASS encode and reconstruct above previous cap 74649600
+PASS export above previous raw cap 4846
+EXIT:0

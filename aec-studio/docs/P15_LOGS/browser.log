@@ -1,0 +1,5 @@
+PASS browser swarm {'workers': 4, 'completed': 2, 'total': 2, 'peakActive': 2, 'peakSliceBytes': 98304, 'transferredBytes': 319488, 'parts': [{'worker': 0, 'index': 0, 'kind': 'video', 'first': 0, 'count': 12, 'ms': 36.39999999944121}, {'worker': 1, 'index': 1, 'kind': 'audio', 'first': 0, 'count': 24576, 'ms': 80.3999999994412}], 'state': 'done', 'effectiveWorkers': 2, 'ms': 149.40000000037253} import ffmpeg WebCodecs decoder unavailable
+PASS actual AUTO export backend: ffmpeg fallback: WebCodecs VideoEncoder unavailable turbo: None
+PASS explicit WebCodecs rejects unsupported backend: WebCodecs export: WebCodecs VideoEncoder unavailable
+PASS zero external HTTP requests, no page errors
+EXIT:0

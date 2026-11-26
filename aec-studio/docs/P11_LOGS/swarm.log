@@ -1,0 +1,10 @@
+SERIAL AECV1 ms 491
+PASS exact container AECV1 2 parts 4 peak 2 ms 574
+PASS exact container AECV1 4 parts 4 peak 2 ms 466
+PASS exact container AECV1 8 parts 4 peak 2 ms 387
+SERIAL YCL ms 3743
+PASS exact container YCL 2 parts 6 peak 2 ms 2547
+PASS exact container YCL 4 parts 6 peak 3 ms 2364
+PASS exact container YCL 8 parts 6 peak 3 ms 1651
+PASS cancel and close all lanes
+EXIT:0
