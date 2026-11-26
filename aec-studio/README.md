@@ -1,4 +1,4 @@
-# AEC Studio — The Browser Awakening / P09 checkpoint
+# AEC Studio — The Browser Awakening / P11B checkpoint
 
 Open `index.html` in Chromium/Brave via file://. Build: `python3 build.py` (stdlib only, no network). Node is optional for core tests; Python Playwright + Chromium optional for browser tests. No Rust, npm or server required for the application. Generate test clip, seek by frame, save .aec, reopen, probe APIs and test embedded FFmpeg. This is a development checkpoint, with direct AEC playback; not a public release.
 
@@ -44,3 +44,6 @@ Media input file, combined raw working payload and MP4 output caps are now 512 M
 
 ## P11 — JS SWARM / P15 — MEDIA TURBO
 Media import has a selectable worker count (AUTO/1/2/4/8); independent YCL segments and ORC3 checkpoints are parallelized without changing AEC bytes. AECV1 stays one video dependency chain. Import/export each have optional WebCodecs backend (AUTO fallback or strict), with FFmpeg as default. Native WebCodecs is not verified here; the in-memory browser has no VideoEncoder/VideoDecoder. See `docs/P11_P15_REPORT.md` and `docs/P11_LOGS`, `docs/P15_LOGS`. Run `node tests/t16_swarm.js`, `node tests/t17_media_turbo.js`, `node tests/t18_remux.js` (latter two need installed ffprobe/FFmpeg for fixtures), and `python tests/browser_swarm_turbo.py` for the in-memory browser test. Next roadmap phase: P12 GL ACCELERATOR. 
+
+## P11B — Automatic source preview
+Selecting an MP4 (file picker or media drop) immediately opens the original native video in the Source monitor, paused and unmuted. Press native Play to audition audio, scrub, set IN/OUT, or drag the waveform. A new file clears the old selection and cancels old waveform analysis; starting an encoding stops and releases the source preview and returns to AEC. Browser-native codec support is required for preview; FFmpeg import remains independently available. Existing 512 MiB media budget and 30-second selection limit remain. Debug JSON includes native playback state, metadata and source errors. Tested: `node tests/t15_range.js` and `python tests/browser_source_preview.py --in-memory` (test-only autoplay policy override). No physical audio output measurement, direct file:// or full regression in this checkpoint.
