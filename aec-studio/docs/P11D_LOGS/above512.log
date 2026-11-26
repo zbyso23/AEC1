@@ -1,0 +1,3 @@
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+PASS actual import >512 MiB 564019200 bytes / 204 frames

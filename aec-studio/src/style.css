@@ -6,4 +6,6 @@
 
 #openError{padding:8px 10px;color:#ffd5d0;background:#4a2629;border:1px solid #aa5b5b;border-radius:4px;overflow-wrap:anywhere;max-height:100px;overflow:auto}
 
+/* P12: one active presentation surface; no reparenting. */
 .screen canvas[hidden]{display:none!important}
+#player:fullscreen #glCanvas{height:100%;width:100%;object-fit:contain}

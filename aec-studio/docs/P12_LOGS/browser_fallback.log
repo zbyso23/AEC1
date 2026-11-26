@@ -1,6 +1,2 @@
-AECV1 CPU fallback {'requested': 'auto', 'active': 'cpu', 'reason': 'WebGL2 unavailable', 'renderer': None, 'maxTextureSize': None, 'contextLost': False, 'glFrames': 0, 'cpuFrames': 1, 'uploadBytes': 0, 'glSubmitMs': 0, 'cpuMs': 3.3999999999650754, 'textureAllocations': 0, 'losses': 0}
-AECV1 audio playback PASS
-YCL fallback parity {'max': 0, 'layout': 'ycl420', 'planeBytes': 18432, 'rgbBytes': 36864}
-YCL EOF {'mode': 'ended', 'position': 0.6333333333333333, 'generation': 8, 'clock': 'monotonic / paused', 'audioScheduledUntil': 0, 'audioNodes': 0, 'audioRate': 44100, 'outputLatency': 0.032, 'baseLatency': 0.01, 'rafActive': False, 'audioLane': None, 'queuedFrames': 0, 'presented': 17, 'dropped': 1, 'decoded': 17, 'underruns': 0, 'stale': 0, 'audioSegments': 0, 'peakQueue': 2, 'peakQueueBytes': 36864, 'maxPresentationLagMs': 95.36666666661897, 'seekCount': 0, 'lastSeekMs': 0, 'codecFrames': 19, 'cacheHits': 16}
-audio-only reset PASS
-GL fallback report {"requested": "auto", "active": "cpu", "reason": "no video", "renderer": null, "maxTextureSize": null, "contextLost": false, "glFrames": 0, "cpuFrames": 25, "uploadBytes": 0, "glSubmitMs": 0, "cpuMs": 23.10000000015134, "textureAllocations": 0, "losses": 0}
+CPU fallback YCL EOF {"requested": "gl", "active": "cpu", "reason": "WebGL2 unavailable", "gl": null, "cpuFrames": 19, "glFrames": 0, "uploadedBytes": 0, "textureAllocations": 0, "cpuMs": 7.899999999965075, "glSubmitMs": 0, "fallbacks": 0, "contextLosses": 0, "planarFrames": 0, "selfTest": null, "normalReadbackBytes": 0, "glTiming": "CPU submission only, not GPU completion"}
+Fallback selftest, overlay, reset, zero HTTP PASS

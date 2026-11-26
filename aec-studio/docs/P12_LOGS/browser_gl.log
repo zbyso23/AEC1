@@ -1,7 +1,6 @@
 Traceback (most recent call last):
-  File "/tmp/aec-p12/tests/browser_gl.py", line 13, in <module>
-    page.set_input_files('#file',str(root/'tests/fixtures/player/audio_tail.aec'));wait('!busy && clip?.hasVideo');res=page.evaluate(compare,None);assert res['max']<=1,res;print('AECV1',res,flush=True)
-                                                                                                                       ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/mnt/data/p12_work/tests/browser_gl.py", line 9, in <module>
+    result=page.evaluate('''()=>{const c=document.createElement('canvas'),g=GLPreview.create(c);let seed=123,results=[];function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed>>>24}for(const layout of ['ycl420','i420','rgb24'])for(const [w,h] of [[2,2],[6,10],[160,96],[640,360],[1280,720]]){const n=w*h,buffer=Uint8Array.from({length:n*(layout==='rgb24'?3:1.5)},rand).buffer,r={w,h,layout,buffer},cpu=GLPreview.cpu(r,new Uint8ClampedArray(n*4)),out=new Uint8Array(n*4);for(let j=0;j<2;j++){g.render(r);g.gl.readPixels(0,0,w,h,g.gl.RGBA,g.gl.UNSIGNED_BYTE,out);let max=0,diff=0;for(let y=0;y<h;y++)for(let x=0;x<w*4;x++){const d=Math.abs(out[(h-1-y)*w*4+x]-cpu[y*w*4+x]);max=Math.max(max,d);diff+=+(d!==0)}if(max>(layout==='i420'?1:0))throw Error(layout+' '+w+' max '+max);results.push({layout,w,h,max,diff});}}const info=g.info;g.destroy();return {info,results}}''')
   File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 8562, in evaluate
     self._sync(
     ~~~~~~~~~~^
@@ -27,7 +26,8 @@ Traceback (most recent call last):
     ^
   File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
     raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.Error: Page.evaluate: Error: {"requested":"auto","active":"cpu","reason":"WebGL2 unavailable","renderer":null,"maxTextureSize":null,"contextLost":false,"glFrames":0,"cpuFrames":3,"uploadBytes":0,"glSubmitMs":0,"cpuMs":6,"textureAllocations":0,"losses":0}
-    at eval (eval at evaluate (:290:30), <anonymous>:1:261)
+playwright._impl._errors.Error: Page.evaluate: Error: WebGL2 unavailable
+    at Object.create (<anonymous>:17:188)
+    at eval (eval at evaluate (:290:30), <anonymous>:1:59)
     at UtilityScript.evaluate (<anonymous>:297:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)

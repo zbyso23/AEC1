@@ -1,0 +1,10 @@
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK
+t06_video_parity OK: 22 cases / 260 frames, exact P03 packet/reconstruction SHA-256, closed-loop all planes, counts and invalid dimensions
+AECV1+ORC3 full decode {"level":"decode","videoChunks":3,"audioChunks":3,"framesDecoded":72,"samplesDecoded":144000,"bytes":69355,"ms":181.96913099999995}
+raw YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":40.184933999999885}
+wrapped YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":25.18933100000004}
+YCLC+ORC3 hybrid full decode {"level":"decode","videoChunks":1,"audioChunks":3,"framesDecoded":19,"samplesDecoded":144000,"bytes":131474,"ms":168.91558199999986}
+31 recomputed-CRC structural/packet attacks rejected; 10 invalid seeks; 25 exact clock cases; short-read and early index rejection; full decode integration PASS
+{"motion":2304,"transform":1016,"color":12,"search":16,"fixtures":42,"frames":1089,"status":"PASS"}
+{"frames":1089,"planarBytes":16593408,"referenceRGBBytes":33186816,"status":"PASS"}

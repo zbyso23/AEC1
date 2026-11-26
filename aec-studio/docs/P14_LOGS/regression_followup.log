@@ -1,0 +1,13 @@
+==== tests/t14_turbo.js
+{"motion":2304,"transform":1016,"color":12,"search":16,"fixtures":42,"frames":1089,"status":"PASS"}
+EXIT:0
+==== tests/t21_gl_planes.js
+{"frames":1089,"planarBytes":16593408,"referenceRGBBytes":33186816,"status":"PASS"}
+EXIT:0
+==== tests/t22_forge.js
+PASS exact cost table entries 143208 frame packets 288
+PASS unavailable backend and YCL fallback
+EXIT:0
+==== tests/t23_forge_transport.js
+PASS MOCK transport, reuse, end-to-end encoder parity, injected map failure, cleanup { created: 25, destroyed: 25 }
+EXIT:0

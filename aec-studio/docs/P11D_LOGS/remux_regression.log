@@ -1,0 +1,1 @@
+PASS actual FFmpeg WASM Annex B stream copy + audio mux, 12 frames; injected real H264 fixture, NOT native WebCodecs test

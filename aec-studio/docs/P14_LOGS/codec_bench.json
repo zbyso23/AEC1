@@ -1,0 +1,68 @@
+{
+  "files": 42,
+  "frames": 1089,
+  "cpu": [
+    {
+      "ms": 412.25686599999995,
+      "frames": 1089
+    },
+    {
+      "ms": 370.9980250000003,
+      "frames": 1089
+    },
+    {
+      "ms": 383.0448789999996,
+      "frames": 1089
+    },
+    {
+      "ms": 368.7749139999996,
+      "frames": 1089
+    },
+    {
+      "ms": 375.9956309999998,
+      "frames": 1089
+    }
+  ],
+  "wasm": [
+    {
+      "ms": 344.10776899999996,
+      "frames": 1089
+    },
+    {
+      "ms": 357.8142370000003,
+      "frames": 1089
+    },
+    {
+      "ms": 351.76037899999983,
+      "frames": 1089
+    },
+    {
+      "ms": 339.3640569999998,
+      "frames": 1089
+    },
+    {
+      "ms": 348.55777599999965,
+      "frames": 1089
+    }
+  ],
+  "cpuMedianMs": 375.9956309999998,
+  "wasmMedianMs": 348.55777599999965,
+  "speedup": 1.0787182409610054,
+  "simd": {
+    "requested": "wasm",
+    "active": "wasm-simd",
+    "fallback": null,
+    "initMs": 1.529672999999999,
+    "heapBytes": 458752,
+    "heapGrows": 3,
+    "uploadBytes": 343663104,
+    "downloadBytes": 69196800,
+    "sadCalls": 0,
+    "sseCalls": 0,
+    "forwardCalls": 0,
+    "inverseCalls": 540,
+    "applyCalls": 11322,
+    "preparedFrames": 0
+  },
+  "node": "v22.16.0"
+}

@@ -1,0 +1,5 @@
+Forge selftest {"ok": false, "error": "WebGPU unavailable in worker", "stats": null}
+CPU baseline bytes 11460
+Exact AEC bytes 1 workers [{"requested": "webgpu", "engine": "AECV1", "active": "cpu", "gpuFrames": 0, "cpuFrames": 12, "fallback": "WebGPU unavailable in worker"}]
+Exact AEC bytes 2 workers [{"requested": "webgpu", "engine": "AECV1", "active": "cpu", "gpuFrames": 0, "cpuFrames": 12, "fallback": "WebGPU unavailable in worker"}]
+PASS player, no page errors or HTTP requests

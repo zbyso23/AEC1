@@ -1,0 +1,29 @@
+==== tests/t01_util_rc.js
+  rc: 200k mixed symbols -> 111877 bytes
+t01_util_rc OK
+==== tests/t02_video.js
+  qp  8:   6156 B/frame  PSNR 51.27 dB  mb(intra/skip/inter)=157/0/1691
+  qp 20:   1167 B/frame  PSNR 42.90 dB  mb(intra/skip/inter)=157/0/1691
+  qp 32:    271 B/frame  PSNR 36.64 dB  mb(intra/skip/inter)=159/326/1363
+  qp 44:    101 B/frame  PSNR 29.29 dB  mb(intra/skip/inter)=208/1272/368
+  static: I=903 B, P=10 B, P2=8 B
+  fuzz: 154 decoded (garbage but safe), 146 typed errors, 0 crashes
+t02_video OK
+==== tests/t04_container.js
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK
+==== tests/t06_video_parity.js
+t06_video_parity OK: 22 cases / 260 frames, exact P03 packet/reconstruction SHA-256, closed-loop all planes, counts and invalid dimensions
+==== tests/t11_fortress.js
+AECV1+ORC3 full decode {"level":"decode","videoChunks":3,"audioChunks":3,"framesDecoded":72,"samplesDecoded":144000,"bytes":69355,"ms":102.76694600000008}
+raw YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":26.406027999999992}
+wrapped YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":13.920405000000073}
+YCLC+ORC3 hybrid full decode {"level":"decode","videoChunks":1,"audioChunks":3,"framesDecoded":19,"samplesDecoded":144000,"bytes":131474,"ms":89.21787799999993}
+31 recomputed-CRC structural/packet attacks rejected; 10 invalid seeks; 25 exact clock cases; short-read and early index rejection; full decode integration PASS
+==== tests/t14_turbo.js
+{"motion":2304,"transform":1016,"color":12,"search":16,"fixtures":42,"frames":1089,"status":"PASS"}
+==== tests/t21_gl_planes.js
+{"frames":1089,"planarBytes":16593408,"referenceRGBBytes":33186816,"status":"PASS"}
+==== tests/t22_forge.js
+PASS exact cost table entries 143208 frame packets 288
+PASS unavailable backend and YCL fallback

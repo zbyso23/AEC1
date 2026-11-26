@@ -1,0 +1,61 @@
+==== tests/t12_media.js
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+AECV1 0/12
+ORC3 0/24576 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/12
+Reconstruct audio 0/24576
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_aac AECV1 12 24576 11460 19214 video 0.500000 audio 0.512000
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+AECV1 0/9
+ORC3 0/28847 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/9
+Reconstruct audio 0/28847
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_mp3 AECV1 9 28847 9959 20628 video 0.600000 audio 0.601000
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+YCL 0/6
+Fortress video 1/1
+Reconstruct video 0/6
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_silent YCL 6 0 8065 4578 video 0.500000 audio undefined
+FFmpeg: inspect source
+FFmpeg: decode video to RGB24
+FFmpeg: decode audio to PCM
+YCL 0/12
+ORC3 0/24576 samples
+Fortress video 1/2
+Fortress audio 2/2
+Reconstruct video 0/12
+Reconstruct audio 0/24576
+FFmpeg: encode H.264 + audio
+FFmpeg: verify MP4
+PASS h264_aac YCL 12 24576 16004 17067 video 0.500000 audio 0.512000
+FFmpeg: inspect source
+FFmpeg: inspect source
+PASS invalid media and unsupported YCL FPS
+==== tests/t16_swarm.js
+SERIAL AECV1 ms 245
+PASS exact container AECV1 2 parts 4 peak 2 ms 285
+PASS exact container AECV1 4 parts 4 peak 2 ms 302
+PASS exact container AECV1 8 parts 4 peak 2 ms 296
+SERIAL YCL ms 2121
+PASS exact container YCL 2 parts 6 peak 2 ms 1535
+PASS exact container YCL 4 parts 6 peak 3 ms 1416
+PASS exact container YCL 8 parts 6 peak 3 ms 1606
+PASS cancel and close all lanes
+==== tests/t19_budget.js
+PASS 3 GiB numeric limit; 720p60 19s accepted / 20s rejected; 720p30 30s accepted
+PASS over-budget export rejected before allocation, GUI and DEBUG agree

@@ -386,6 +386,7 @@
       if (key) this.resetContexts();
       const qp = key ? Math.max(0, this.baseQp - 2) : this.baseQp;
       this.qp = qp; this.src = src;
+      const simd=globalThis.AECSimd?.current;this.simdMotion=!key&&simd?.prepare(src.y,this.ref.y,this.pw,this.ph)?simd:null;
       const io = new EncIO(); this.io = io;
       this.beginFrame();
       let intra = 0;
@@ -418,7 +419,9 @@
     }
     _sad16(mvx, mvy, x0, y0, limit) {
       const s = this.src.y, r = this.ref.y, pw = this.pw, ph = this.ph;
+      if (this.motionCosts) { const R=this.searchRange, side=2*R+1; return this.motionCosts[((y0>>4)*this.mbw+(x0>>4))*side*side+(mvy+R)*side+mvx+R]; }
       const sx = x0 + mvx, sy = y0 + mvy;
+      if(this.simdMotion){const v=this.simdMotion.sad(x0,y0,sx,sy,limit);if(v!==null)return v;}
       let sad = 0;
       if (sx >= 0 && sy >= 0 && sx + 16 <= pw && sy + 16 <= ph) {
         for (let j = 0; j < 16; j++) {

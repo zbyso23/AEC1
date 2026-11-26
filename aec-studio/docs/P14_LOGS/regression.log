@@ -1,0 +1,801 @@
+==== tests/t01_util_rc.js
+  rc: 200k mixed symbols -> 111877 bytes
+t01_util_rc OK
+EXIT:0
+==== tests/t02_video.js
+  qp  8:   6156 B/frame  PSNR 51.27 dB  mb(intra/skip/inter)=157/0/1691
+  qp 20:   1167 B/frame  PSNR 42.90 dB  mb(intra/skip/inter)=157/0/1691
+  qp 32:    271 B/frame  PSNR 36.64 dB  mb(intra/skip/inter)=159/326/1363
+  qp 44:    101 B/frame  PSNR 29.29 dB  mb(intra/skip/inter)=208/1272/368
+  static: I=903 B, P=10 B, P2=8 B
+  fuzz: 154 decoded (garbage but safe), 146 typed errors, 0 crashes
+t02_video OK
+EXIT:0
+==== tests/t03_audio.js
+  stereo q30: 85.1 kbps, SNR L 8.9 dB R 9.0 dB, segments 9, M/S frames 0
+  stereo q60: 141.4 kbps, SNR L 9.4 dB R 9.3 dB, segments 9, M/S frames 0
+  stereo q90: 198.9 kbps, SNR L 13.3 dB R 13.4 dB, segments 9, M/S frames 0
+  identical channels: 17.6 kbps, SNR 10.2 dB, M/S frames 142
+  fuzz: 2 decoded safely, 298 typed errors
+t03_audio OK
+EXIT:0
+==== tests/t04_container.js
+  container fuzz: 400 typed errors, 0 clean (flip hit unused bytes)
+t04_container OK
+EXIT:0
+==== tests/t05_infra.js
+t05_infra OK: bounded queue, transfer, cancellation, timeout recovery, pool, diagnostics
+EXIT:0
+==== tests/t06_video_parity.js
+t06_video_parity OK: 22 cases / 260 frames, exact P03 packet/reconstruction SHA-256, closed-loop all planes, counts and invalid dimensions
+EXIT:0
+==== tests/t07_ycl.js
+crowd_16.ycl9 19 47
+crowd_color_16.ycl9 19 16
+crowd_color_balanced.ycl9 19 15
+crowd_color_eco.ycl9 19 14
+crowd_mono_16.ycl9 19 14
+crowd_mono_balanced.ycl9 19 10
+crowd_mono_eco.ycl9 19 11
+cuts_16.ycla 30 12
+cuts_balanced.ycla 30 3
+cuts_eco.ycla 30 3
+earth_clip_eco.ycl9 30 36
+earth_repack_q32.ycl9 30 28
+fade_16.ycl9 30 7
+fade_balanced.yclc 30 4
+fade_eco.yclc 30 2
+football_16.ycl9 19 8
+football_balanced.yclc 19 10
+football_eco.yclc 19 11
+forced_temporal.yclc 19 20
+multi_mosaic_16.ycl9 19 12
+multi_mosaic_balanced.ycl9 19 9
+multi_mosaic_eco.ycl9 19 8
+multi_mosaic_level4.yclb 19 13
+opposed_16.ycl9 24 12
+overlay_16.ycl9 30 11
+overlay_balanced.yclc 30 6
+overlay_eco.yclc 30 6
+pan_16.ycl9 30 10
+pan_balanced.ycl9 30 8
+pan_eco.ycl9 30 6
+photo_cut_16.ycl9 30 5
+photo_cut_balanced.ycl9 30 6
+photo_cut_eco.ycl9 30 5
+photo_pan_16.ycl9 30 5
+photo_pan_balanced.ycl9 30 4
+photo_pan_eco.ycl9 30 5
+repeat_16.ycl9 30 2
+repeat_balanced.ycl9 30 2
+repeat_eco.ycl9 30 2
+translate_16.ycl9 30 7
+translate_balanced.ycl9 30 3
+translate_eco.ycl9 30 4
+{
+  "fixtures": 42,
+  "frames": 1089,
+  "bad": 252,
+  "rows": [
+    {
+      "name": "crowd_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 73176,
+      "ms": 46.993245,
+      "hash": "a40fcaa7b9373275001d9fc0064693ce66c4b6bf5b07d1ad0a9e3572ee08d43c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 15.877718999999956,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 15.189502000000061,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_color_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 64439,
+      "ms": 13.912778000000003,
+      "hash": "5ff2d25f25f545187394fd7701f013767e60d6dc21f4745078915c38b98a82f1",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 14.41431399999999,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 10.420815999999945,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "crowd_mono_eco.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 53057,
+      "ms": 10.579704999999876,
+      "hash": "767f1e7a231326f2b3aa423c5ec317ffb86a10d00eb5824de51c91d95a664e16",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "cuts_16.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 11.688896999999997,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_balanced.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 3.249868000000106,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "cuts_eco.ycla",
+      "magic": "YCLA",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 4960,
+      "ms": 3.2124610000000757,
+      "hash": "e03a4e085bbb617aeea5ef4e210da867dcd3fcf8b4214cfdb4e0e4de03516382",
+      "gopModes": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "earth_clip_eco.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 36.044343000000026,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "earth_repack_q32.ycl9",
+      "magic": "YCL9",
+      "w": 320,
+      "h": 180,
+      "n": 30,
+      "bytes": 40323,
+      "ms": 27.862372999999934,
+      "hash": "c33f454ec18c3307f450461f43e4f0087c1a0097fa82451b86c3972e6f491414",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2111,
+      "ms": 7.251740000000154,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "fade_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2064,
+      "ms": 3.5014470000000983,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "fade_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 2074,
+      "ms": 1.7987210000001141,
+      "hash": "491efaab8a56bdbc2acea2e63064149028379f162eb605a1b58bae35cb4ea9ad",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_16.ycl9",
+      "magic": "YCL9",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31740,
+      "ms": 8.235331999999744,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "football_balanced.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 10.19787899999983,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "football_eco.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 31475,
+      "ms": 10.978525999999874,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "forced_temporal.yclc",
+      "magic": "YCLC",
+      "w": 128,
+      "h": 96,
+      "n": 19,
+      "bytes": 104722,
+      "ms": 19.94382799999994,
+      "hash": "52f0b0baa37802fdfa8e3c2ea0bce3b89ecb5e243cc4ad3a9e7086ebf08d0512",
+      "gopModes": [
+        13
+      ]
+    },
+    {
+      "name": "multi_mosaic_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 11.98009600000023,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 8.730246999999963,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 63512,
+      "ms": 8.30240300000014,
+      "hash": "c917fa3079ac4d42fac1597ef4da632fba725abfed224367468daab006ffe25d",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "multi_mosaic_level4.yclb",
+      "magic": "YCLB",
+      "w": 96,
+      "h": 64,
+      "n": 19,
+      "bytes": 43708,
+      "ms": 12.55085599999984,
+      "hash": "710626687640c2eddfd7785a9c6f7616a8ef7c1ee10e36d5454ba009f0a80b7f",
+      "gopModes": [
+        11
+      ]
+    },
+    {
+      "name": "opposed_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 24,
+      "bytes": 35093,
+      "ms": 11.995429000000058,
+      "hash": "6660a851fa691c3c665e70533418b979d550dec4b9f61d37acaec742120dbd5a",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5969,
+      "ms": 10.741649000000052,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "overlay_balanced.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 5.865960000000086,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "overlay_eco.yclc",
+      "magic": "YCLC",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 5936,
+      "ms": 5.9467030000000705,
+      "hash": "abcdc26c228e641abd4f43a1c21994e6f205800c90e8a166d1b637642da50186",
+      "gopModes": [
+        12
+      ]
+    },
+    {
+      "name": "pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 10.47875200000044,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 7.5417859999997745,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9607,
+      "ms": 5.8290250000000015,
+      "hash": "6ae6629f057b2cb479f9d63bdd649e9336295b9a1a938f8178aaf50ddb576f3c",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 4.735247000000072,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 6.062166000000161,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_cut_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 14835,
+      "ms": 4.913906000000225,
+      "hash": "9346fb74de53f179fde00d440e59e446d5f470d9b68bd3919e8e31aa17789751",
+      "gopModes": [
+        9,
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.542496000000028,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.287551999999778,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "photo_pan_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 9593,
+      "ms": 4.631491000000096,
+      "hash": "fd28e0782eacfb8f42a788cc0f2032f7214dd022699f15f4028d2466a3334550",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.9115900000001602,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.5882599999999911,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "repeat_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3745,
+      "ms": 1.5391970000000583,
+      "hash": "d94db7f0d1ae1990d1ec0211f210b137d8b1c4bc2c5be97c6bf948145aa5eb9b",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_16.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 6.505862999999863,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_balanced.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 3.463824999999815,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    },
+    {
+      "name": "translate_eco.ycl9",
+      "magic": "YCL9",
+      "w": 96,
+      "h": 64,
+      "n": 30,
+      "bytes": 3086,
+      "ms": 3.560541999999714,
+      "hash": "37c82a73415ffd164c3fdd052618f117c0053da7bb7d4cacdd96b91afbdd78e4",
+      "gopModes": [
+        9
+      ]
+    }
+  ],
+  "enc": [
+    {
+      "profile": "eco",
+      "bytes": 3416,
+      "magic": "YCLA",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3780,
+          "ms": 489.7360649999996
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3425,
+          "ms": 25.319441000000552
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3416,
+          "ms": 6.144767000000684
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 3416,
+          "ms": 1.6958930000000692
+        }
+      ],
+      "metric": {
+        "psnr": 28.502928493545507,
+        "de": 7.665155811987111,
+        "temporal": 13.496710633212327
+      },
+      "hash": "720b2ca3d401b3b241fded295fae1f857fa88e46558077ba3d50426adaef8684"
+    },
+    {
+      "profile": "balanced",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 415.14261799999986
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 15.674842999999782
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.299969000000601
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 53.94190299999991
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 342.68298499999946
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    },
+    {
+      "profile": "high",
+      "bytes": 2339,
+      "magic": "YCLC",
+      "stages": [
+        {
+          "name": "YCL8 / math, layers, transforms",
+          "bytes": 3816,
+          "ms": 489.6203000000005
+        },
+        {
+          "name": "YCL9 / coefficient entropy",
+          "bytes": 3244,
+          "ms": 14.99300299999959
+        },
+        {
+          "name": "YCLA / dictionary",
+          "bytes": 3244,
+          "ms": 4.27194099999997
+        },
+        {
+          "name": "YCLB / multireference",
+          "bytes": 3244,
+          "ms": 33.47547599999962
+        },
+        {
+          "name": "YCLC / geometry",
+          "bytes": 2339,
+          "ms": 332.2722079999994
+        }
+      ],
+      "metric": {
+        "psnr": 28.654411717804827,
+        "de": 7.588933285285897,
+        "temporal": 13.278605128802749
+      },
+      "hash": "753be8cbc50242450443fd51068dabf817faf9d687901b07ceacb3f2a02224a5"
+    }
+  ]
+}
+t07_ycl OK
+EXIT:0
+==== tests/t08_ycl_geometry.js
+t08_ycl_geometry OK: 240 plane checks, 60 malformed q rejects; lossless YCL8→9→dictionary parity
+EXIT:0
+==== tests/t09_orc_tracker.js
+orch_opcode_0.orc3 48000 7200 [ 1, 1, 4 ]
+orch_opcode_1.orc3 48000 4800 [ 2, 3 ]
+orch_opcode_2.orc3 48000 2400 [ 0 ]
+Tracker chunk parity arcade
+Tracker chunk parity nocturne
+Tracker chunk parity orbit
+ORC3 roundtrip mdct 9913 [ 0 ] 0.7500498275853107
+ORC3 roundtrip auto 9913 [ 0 ] 0.7500498275853107
+PASS 3 ORC fixtures + tracker and container
+EXIT:0
+==== tests/t11_fortress.js
+AECV1+ORC3 full decode {"level":"decode","videoChunks":3,"audioChunks":3,"framesDecoded":72,"samplesDecoded":144000,"bytes":69355,"ms":107.81479100000001}
+raw YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":27.449522}
+wrapped YCLC full decode {"level":"decode","videoChunks":1,"audioChunks":0,"framesDecoded":19,"samplesDecoded":0,"bytes":104722,"ms":13.976339999999936}
+YCLC+ORC3 hybrid full decode {"level":"decode","videoChunks":1,"audioChunks":3,"framesDecoded":19,"samplesDecoded":144000,"bytes":131474,"ms":93.01608899999997}
+31 recomputed-CRC structural/packet attacks rejected; 10 invalid seeks; 25 exact clock cases; short-read and early index rejection; full decode integration PASS
+EXIT:0
+==== tests/t13_player.js
+P08 math 27 frame cases; YCL cached parity 1089 frames; 1038 cache hits; PASS
+EXIT:0
+==== tests/t14_turbo.js
+/mnt/data/p14_work/tests/t14_turbo.js:7
+for(const [w,h] of [[4,4],[6,10],[34,18],[64,36]]){const a=bytes(w*h),b=bytes(w*h),rgb=bytes(w*h*3);for(const mode of [0,1,2]){const p=ref.clPlanes(rgb,w,h,mode);eq(fast.clPlanes(rgb,w,h,mode),p);eq(fast.clRender(p,w,h,mode),ref.clRender(p,w,h,mode));color++;}for(const den of [4,8])for(const f of [0,1])for(let dx=-17;dx<=17;dx+=3)for(let dy=-17;dy<=17;dy+=3){eq(fast.hpPredict(a,w,h,dx,dy,den,f),ref.hpPredict(a,w,h,dx,dy,den,f));motion++;}for(let p=0;p<4;p++){eq(fast.hpSearch(a,b,w,h,p),ref.hpSearch(a,b,w,h,p));search++;}for(const q of [1,7,32,128]){eq(fast.clTransform(a,w,h,q),ref.clTransform(a,w,h,q));transform++;}}
+                                                                                                                                                                                                                                                                                                                                                                                 ^
+
+TypeError: fast.hpPredict is not a function
+    at Object.<anonymous> (/mnt/data/p14_work/tests/t14_turbo.js:7:370)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.16.0
+EXIT:1
+==== tests/t16_swarm.js
+SERIAL AECV1 ms 221
+PASS exact container AECV1 2 parts 4 peak 2 ms 300
+PASS exact container AECV1 4 parts 4 peak 2 ms 295
+PASS exact container AECV1 8 parts 4 peak 2 ms 294
+SERIAL YCL ms 1932
+PASS exact container YCL 2 parts 6 peak 2 ms 1308
+PASS exact container YCL 4 parts 6 peak 3 ms 1430
+PASS exact container YCL 8 parts 6 peak 3 ms 1451
+PASS cancel and close all lanes

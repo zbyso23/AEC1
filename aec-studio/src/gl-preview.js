@@ -1,0 +1,32 @@
+// P12: presentation only. Integer texture fetches preserve native 4:2:0 samples.
+// No readback in normal playback; CPU fallback keeps the last transferred frame.
+const GLPreview=(()=>{
+ const VS=`#version 300 es
+ void main(){vec2 p=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));gl_Position=vec4(p*2.0-1.0,0.,1.);}`;
+ const FS=`#version 300 es
+ precision highp float;precision highp int;precision highp usampler2D;
+ uniform usampler2D Y,U,V;uniform int H,mode;out vec4 color;
+ int rnd(int x){int q=x/1000000,r=x-q*1000000;return q+int(r>500000||(r==500000&&(q&1)!=0));}
+ void main(){ivec2 p=ivec2(int(gl_FragCoord.x),H-1-int(gl_FragCoord.y));uvec4 a=texelFetch(Y,p,0);ivec3 rgb;
+ if(mode==2){rgb=ivec3(a.rgb);}else{int y=int(a.r),u=int(texelFetch(U,p/2,0).r)-128,v=int(texelFetch(V,p/2,0).r)-128;
+ if(mode==1){rgb=(ivec3(y*256+128)+ivec3(359*v,-88*u-183*v,454*u))>>8;}
+ else{ivec3 q=ivec3(y*1000000)+ivec3(1402000*v,-344136*u-714136*v,1772000*u);rgb=ivec3(rnd(q.r),rnd(q.g),rnd(q.b));}}
+ color=vec4(vec3(clamp(rgb,0,255))/255.,1.);}`;
+ function validate(r){const {w,h,layout,buffer}=r,n=w*h;if(!Number.isSafeInteger(w)||!Number.isSafeInteger(h)||w<=0||h<=0||!Number.isSafeInteger(n)||!(buffer instanceof ArrayBuffer))throw Error('Invalid preview frame');if(![undefined,'i420','ycl420','rgb24'].includes(layout))throw Error('Unknown preview layout');const rgb=layout==='rgb24';if(!rgb&&(w%2||h%2))throw Error('Odd 4:2:0 frame');if(buffer.byteLength!==n*(rgb?3:1.5))throw Error('Preview buffer size mismatch');return rgb?2:layout==='ycl420'?1:0;}
+ function cpu(r,out){const mode=validate(r),a=new Uint8Array(r.buffer),n=r.w*r.h;if(out.length!==n*4)throw Error('RGBA size');if(mode===2){for(let i=0,j=0;i<a.length;i+=3,j+=4){out[j]=a[i];out[j+1]=a[i+1];out[j+2]=a[i+2];out[j+3]=255;}}else for(let y=0;y<r.h;y++)for(let x=0;x<r.w;x++){const i=y*r.w+x,j=(y>>1)*(r.w>>1)+(x>>1),Y=a[i],U=a[n+j]-128,V=a[n+n/4+j]-128,k=i*4;if(mode===1){out[k]=(Y*256+128+359*V)>>8;out[k+1]=(Y*256+128-88*U-183*V)>>8;out[k+2]=(Y*256+128+454*U)>>8;}else{out[k]=Y+1.402*V;out[k+1]=Y-.344136*U-.714136*V;out[k+2]=Y+1.772*U;}out[k+3]=255;}return out;}
+ function create(canvas){const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:false,stencil:false,preserveDrawingBuffer:false,powerPreference:'low-power'});if(!gl)throw Error('WebGL2 unavailable');let prog,vao,tex=[],size='',closed=false;
+ const destroy=()=>{if(closed)return;closed=true;for(const t of tex)gl.deleteTexture(t);if(vao)gl.deleteVertexArray(vao);if(prog)gl.deleteProgram(prog);};
+ function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){const e=gl.getShaderInfoLog(s);gl.deleteShader(s);throw Error(e);}return s;}
+ try{prog=gl.createProgram();const vs=shader(gl.VERTEX_SHADER,VS);let fs;try{fs=shader(gl.FRAGMENT_SHADER,FS);gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);}finally{gl.deleteShader(vs);if(fs)gl.deleteShader(fs);}if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));vao=gl.createVertexArray();gl.bindVertexArray(vao);gl.useProgram(prog);for(let i=0;i<3;i++){tex.push(gl.createTexture());gl.uniform1i(gl.getUniformLocation(prog,['Y','U','V'][i]),i);}gl.disable(gl.DITHER);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);}catch(e){destroy();throw e;}
+ const hLoc=gl.getUniformLocation(prog,'H'),mLoc=gl.getUniformLocation(prog,'mode'),max=gl.getParameter(gl.MAX_TEXTURE_SIZE),debug=gl.getExtension('WEBGL_debug_renderer_info');
+ const info={renderer:debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER),vendor:debug?gl.getParameter(debug.UNMASKED_VENDOR_WEBGL):gl.getParameter(gl.VENDOR),maxTextureSize:max};
+ function render(r){if(closed||gl.isContextLost())throw Error('GL context lost');const mode=validate(r),{w,h}=r;if(w>max||h>max)throw Error('GL texture limit');const a=new Uint8Array(r.buffer),n=w*h,key=`${w}x${h}/${mode===2?'rgb':'yuv'}`,realloc=size!==key;if(canvas.width!==w)canvas.width=w;if(canvas.height!==h)canvas.height=h;gl.viewport(0,0,w,h);gl.useProgram(prog);gl.bindVertexArray(vao);
+ function upload(i,ww,hh,fmt,internal,data){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]);if(realloc){gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texImage2D(gl.TEXTURE_2D,0,internal,ww,hh,0,fmt,gl.UNSIGNED_BYTE,data);}else gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,ww,hh,fmt,gl.UNSIGNED_BYTE,data);}
+ if(mode===2){upload(0,w,h,gl.RGB_INTEGER,gl.RGB8UI,a);if(realloc){const zero=new Uint8Array(1);upload(1,1,1,gl.RED_INTEGER,gl.R8UI,zero);upload(2,1,1,gl.RED_INTEGER,gl.R8UI,zero);}}else{upload(0,w,h,gl.RED_INTEGER,gl.R8UI,a.subarray(0,n));upload(1,w/2,h/2,gl.RED_INTEGER,gl.R8UI,a.subarray(n,n+n/4));upload(2,w/2,h/2,gl.RED_INTEGER,gl.R8UI,a.subarray(n+n/4));}size=key;gl.uniform1i(hLoc,h);gl.uniform1i(mLoc,mode);gl.drawArrays(gl.TRIANGLES,0,3);const err=gl.getError();if(err!==gl.NO_ERROR)throw Error('GL error '+err);return {bytes:a.byteLength,realloc};}
+ return {gl,info,render,destroy};
+ }
+ // Explicit diagnostic only: synchronous readback is never used by playback.
+ function selfTest(){const canvas=document.createElement('canvas'),g=create(canvas),results=[];let seed=0x12345678;const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed>>>24;};try{for(const layout of ['ycl420','i420','rgb24'])for(const [w,h] of [[2,2],[6,10],[160,96],[640,360],[1280,720]]){const n=w*h,buffer=Uint8Array.from({length:n*(layout==='rgb24'?3:1.5)},rand).buffer,r={w,h,layout,buffer},expected=cpu(r,new Uint8ClampedArray(n*4)),actual=new Uint8Array(n*4);for(let pass=0;pass<2;pass++){const t=performance.now();g.render(r);g.gl.readPixels(0,0,w,h,g.gl.RGBA,g.gl.UNSIGNED_BYTE,actual);const ms=performance.now()-t;let max=0,diff=0;for(let y=0;y<h;y++)for(let x=0;x<w*4;x++){const d=Math.abs(actual[(h-1-y)*w*4+x]-expected[y*w*4+x]);max=Math.max(max,d);diff+=+(d!==0);}results.push({layout,w,h,pass,max,diff,submitAndReadbackMs:ms,ok:max<=(layout==='i420'?1:0)});}}return {ok:results.every(r=>r.ok),info:g.info,results};}finally{g.destroy();}}
+ return {create,cpu,validate,selfTest};
+})();
+if(typeof module!=='undefined')module.exports=GLPreview;
