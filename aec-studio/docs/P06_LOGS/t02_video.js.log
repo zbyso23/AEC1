@@ -1,0 +1,7 @@
+  qp  8:   6156 B/frame  PSNR 51.27 dB  mb(intra/skip/inter)=157/0/1691
+  qp 20:   1167 B/frame  PSNR 42.90 dB  mb(intra/skip/inter)=157/0/1691
+  qp 32:    271 B/frame  PSNR 36.64 dB  mb(intra/skip/inter)=159/326/1363
+  qp 44:    101 B/frame  PSNR 29.29 dB  mb(intra/skip/inter)=208/1272/368
+  static: I=903 B, P=10 B, P2=8 B
+  fuzz: 154 decoded (garbage but safe), 146 typed errors, 0 crashes
+t02_video OK

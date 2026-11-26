@@ -1,0 +1,12 @@
+t01_util_rc.js EXIT=0
+t02_video.js EXIT=0
+t03_audio.js EXIT=0
+t04_container.js EXIT=0
+t05_infra.js EXIT=0
+t06_video_parity.js EXIT=0
+t07_ycl.js EXIT=0
+t08_ycl_geometry.js EXIT=0
+t09_orc_tracker.js EXIT=0
+t11_fortress.js EXIT=0
+t10 --quick EXIT=0
+t10 --ycl EXIT=0

@@ -1,0 +1,6 @@
+  stereo q30: 85.1 kbps, SNR L 8.9 dB R 9.0 dB, segments 9, M/S frames 0
+  stereo q60: 141.4 kbps, SNR L 9.4 dB R 9.3 dB, segments 9, M/S frames 0
+  stereo q90: 198.9 kbps, SNR L 13.3 dB R 13.4 dB, segments 9, M/S frames 0
+  identical channels: 17.6 kbps, SNR 10.2 dB, M/S frames 142
+  fuzz: 2 decoded safely, 298 typed errors
+t03_audio OK

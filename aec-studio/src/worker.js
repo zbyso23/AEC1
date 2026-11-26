@@ -17,8 +17,28 @@ async function getFrame(frame,trace){
  return {w,h,buffer:out.buffer,frame,video:{gop:i,key:cache.packets[target][0]===0,qp:cache.packets[target][1],packetBytes:cache.packets[target].length,decodedFrames:decoded,cacheHit:!!reuse,seekMs:performance.now()-start,inspection}};
  }catch(e){cache=null;throw e;}
 }
+// Fortress verification streams one indexed segment at a time. Full decode is
+// deliberately distinct from CRC/structure verification; no playback/cache mutation.
+async function fortress(deep, progress){
+ const start=performance.now(),result={level:deep?'decode':'structure',videoChunks:0,audioChunks:0,framesDecoded:0,samplesDecoded:0,bytes:0};
+ let done=0,total=rawYcl?rawYcl.entries.length:(reader?reader.video.length+reader.audio.length:0);
+ if(!total)throw new AEC.AecError('E_STATE','No open clip');
+ const tick=(track,index)=>{done++;if(done===total||done%16===0||done===1)progress({stage:`Fortress ${track} ${done}/${total}`,track,index,done,total});};
+ const checked=async(track,index,fn)=>{try{return await fn();}catch(e){throw new AEC.AecError(e.code||'E_PAYLOAD',`${track}[${index}]: ${e.message||e}`);}};
+ if(rawYcl){result.bytes=rawYcl.a.length;for(let i=0;i<total;i++){await checked('YCL',i,()=>{const e=rawYcl.entries[i],g=rawYcl.a.subarray(e.o,e.o+e.len);if(AEC.crc32(g)!==e.crc)throw new AEC.AecError('E_CHUNK_CRC','inner GOP CRC');if(deep){const frames=YCL.tgGroup(rawYcl,i);if(frames.length!==e.n)throw Error('frame count');result.framesDecoded+=frames.length;}});result.videoChunks++;tick('YCL',i);}}
+ else {
+  const h=reader.h;
+  for(let i=0;i<reader.video.length;i++){const e=reader.video[i];await checked('video',i,async()=>{
+   if(e.mode===1){const f=YCLBridge.parse(await reader.readYclSegment(i));if(f.w!==h.cropW||f.h!==h.cropH||f.n!==e.frameCount||f.fps*h.fpsDen!==h.fpsNum)throw Error('YCL segment metadata mismatch');for(let k=0;k<f.entries.length;k++){const q=f.entries[k];if(AEC.crc32(f.a.subarray(q.o,q.o+q.len))!==q.crc)throw Error('YCL GOP CRC');if(deep){const frames=YCL.tgGroup(f,k);if(frames.length!==q.n)throw Error('YCL frame count');result.framesDecoded+=frames.length;}}}
+   else {const pk=await reader.readGop(i);if(deep){if(h.cropW*h.cropH*4>32*1024*1024)throw new AEC.AecError('E_LIMIT','decode verification exceeds current frame budget');const dec=new AEC.VideoDecoder(h.cropW,h.cropH);for(const p of pk){dec.decode(p);result.framesDecoded++;}}}
+  });result.bytes+=e.size;result.videoChunks++;tick('video',i);}
+  for(let i=0;i<reader.audio.length;i++){const e=reader.audio[i];await checked('audio',i,async()=>{const a=await reader.readAudioSegment(i);let pcm;if(e.mode===1){const c=ORC.o293parse(a);if(!c.baseOnly||c.n!==e.sampleCount||c.nc!==h.channels||c.rate!==h.sampleRate)throw Error('ORC3 segment metadata mismatch');if(deep)pcm=ORC.o293decode(c);}else if(deep)pcm=new AEC.AudioDecoder(h.channels).decodeSegment(a,e.sampleCount);else {const d=new DataView(a.buffer,a.byteOffset,a.byteLength),n=d.getUint16(0,true);if(n!==Math.ceil(e.sampleCount/1024)+1||2+2*n>a.length)throw Error('audio frame table');let end=2+2*n;for(let j=0;j<n;j++){const z=d.getUint16(2+2*j,true);if(z<5||end+z>a.length||a[end]!==0)throw Error('audio packet table');end+=z;}if(end!==a.length)throw Error('audio trailing bytes');}if(deep){if(pcm.length!==h.channels||pcm.some(c=>c.length!==e.sampleCount||!c.every(Number.isFinite)))throw Error('invalid PCM');result.samplesDecoded+=e.sampleCount;}});result.bytes+=e.size;result.audioChunks++;tick('audio',i);}
+ }
+ return {...result,ms:performance.now()-start};
+}
 self.onmessage=async({data:m})=>{try{let result,transfer=[];
- if(m.cmd==='yclEncode'||m.cmd==='yclWrap'){
+ if(m.cmd==='verify'){result=await fortress(m.deep===true,p=>self.postMessage({id:m.id,progress:p}));}
+ else if(m.cmd==='yclEncode'||m.cmd==='yclWrap'){
  let a,encode=null;
  if(m.cmd==='yclWrap'){if(!m.blob||m.blob.size>YCLBridge.LIMIT)throw Error('YCL input cap');a=new Uint8Array(await m.blob.arrayBuffer());}
  else {const w=m.w,h=m.h,n=m.n,q=m.q,g=m.gop,fps=m.fps;YCL.kgParams(w,h,n,q,g,fps);if(w*h*n>2*1024*1024)throw Error('Studio YCL encoding cap: 2M luma samples per job');let frames;

@@ -60,11 +60,12 @@ var AEC = globalThis.AEC || (globalThis.AEC = {});
   class ByteReader {
     constructor(bytes, start, end) {
       this.b = bytes;
-      this.p = start | 0;
+      this.p = start === undefined ? 0 : start;
       this.end = end === undefined ? bytes.length : end;
+      if (!Number.isSafeInteger(this.p)||!Number.isSafeInteger(this.end)||this.p<0||this.end<this.p||this.end>bytes.length) throw new AecError('E_RANGE','invalid reader bounds');
     }
     _chk(n) {
-      if (this.p + n > this.end) throw new AecError('E_TRUNC', 'unexpected end of data');
+      if (!Number.isSafeInteger(n)||n<0||n>this.end-this.p) throw new AecError('E_TRUNC', 'unexpected end of data');
     }
     u8() { this._chk(1); return this.b[this.p++]; }
     u16() { this._chk(2); const v = this.b[this.p] | (this.b[this.p + 1] << 8); this.p += 2; return v; }

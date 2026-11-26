@@ -294,10 +294,10 @@
       const dv = new DataView(data.buffer, data.byteOffset, data.byteLength);
       const nf = dv.getUint16(0, true);
       if (nf < 2 || nf > 4096 || 2 + 2 * nf > data.length) throw new AecError('E_CORRUPT', 'bad audio frame count');
-      if (sampleCount > (nf - 1) * N || sampleCount < 0) throw new AecError('E_CORRUPT', 'sample count mismatch');
+      if (!Number.isSafeInteger(sampleCount)||sampleCount > (nf - 1) * N || sampleCount <= (nf - 2)*N) throw new AecError('E_CORRUPT', 'sample count mismatch');
       const sizes = []; let o = 2 + 2 * nf, sum = 0;
-      for (let i = 0; i < nf; i++) { const s = dv.getUint16(2 + 2 * i, true); sizes.push(s); sum += s; }
-      if (o + sum > data.length) throw new AecError('E_TRUNC', 'audio segment truncated');
+      for (let i = 0; i < nf; i++) { const s = dv.getUint16(2 + 2 * i, true); if(s<5)throw new AecError('E_CORRUPT','audio packet too short'); sizes.push(s); sum += s; }
+      if (o + sum !== data.length) throw new AecError('E_TRUNC', 'audio segment truncated');
       const st = this.state; st.reset();
       const ch = this.ch, out = []; for (let c = 0; c < ch; c++) out.push(new Float32Array((nf - 1) * N));
       const fr = { ms: 0, q: [], sf: [], last: [] };
